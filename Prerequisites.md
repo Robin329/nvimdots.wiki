@@ -1,4 +1,5 @@
-1. Neovim base installation for archlinux.
+## Neovim base installation for archlinux
+
 ```shell
 # gitui required by tui git operations
 # ripgrep required by telescope word search engine
@@ -22,15 +23,20 @@ git clone https://github.com/ayamir/nvimdots ~/.config/nvim
 # sync plugins(maybe need multiple times)
 nvim +PackerSync
 ```
-2. Recommended Terminals: [alacritty](https://github.com/alacritty/alacritty), [kitty](https://sw.kovidgoyal.net/kitty/), [wezterm](https://wezfurlong.org/wezterm//)
+## Recommended Terminals
+[alacritty](https://github.com/alacritty/alacritty), [kitty](https://sw.kovidgoyal.net/kitty/), [wezterm](https://wezfurlong.org/wezterm//)
+
 ```shell
 sudo pacman -S alacritty kitty wezterm
 ```
-3. Recommended GUI apps: [neovide](https://github.com/neovide/neovide), [goneovim](https://github.com/akiyosi/goneovim), [nvui](https://github.com/rohit-px2/nvui)
+
+## Recommended GUI apps
+[neovide](https://github.com/neovide/neovide), [goneovim](https://github.com/akiyosi/goneovim), [nvui](https://github.com/rohit-px2/nvui)
+
 ```shell
 paru -S neovide goneovim-git nvui
 ```
-4. Tools for plugins
+## Tools for plugins
 
 - For [nvim-lsp-installer](https://github.com/williamboman/nvim-lsp-installer#available-lsps), you
   need to install corresponding language server use it.
