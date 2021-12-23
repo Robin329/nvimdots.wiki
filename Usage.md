@@ -30,32 +30,24 @@ directory.
 
   2. Add a list item in corresponding `plugins.lua`.
 
-     For example, I want to add [rmagatti/auto-session](https://github.com/rmagatti/auto-session) to `editor` category.
+     For example, I want to add [edluffy/specs.nvim](https://github.com/edluffy/specs.nvim) to `editor` category.
 
      Then I need to modify `lua/modules/editor/plugins.lua`:
 
-     ![add_plugin](https://github.com/ayamir/nvimdots/blob/main/shots/add_plugin.png?raw=true)
+     ![add_plugin](https://s2.loli.net/2021/12/23/YfStnNgDjOWMJIB.png)
 
      (You should learn how to use [packer.nvim](https://github.com/wbthomason/packer.nvim) install and configure plugin on
      your own)
 
      I also need to modify `lua/modules/editor/config.lua`:
 
-     ![add_config](https://github.com/ayamir/nvimdots/blob/main/shots/add_config.png?raw=true)
+     ![add_config](https://s2.loli.net/2021/12/23/XTm3vGl1dxhSsty.png)
 
      Then press `<leader>ps`:
 
-     ![packer_sync](https://github.com/ayamir/nvimdots/blob/main/shots/packer_sync.png?raw=true)
+     ![packer_sync](https://raw.githubusercontent.com/ayamir/blog-imgs/main/20211223162209.png)
 
-     Then try its command: `SaveSession`
-
-     ![sync_success1](https://github.com/ayamir/nvimdots/blob/main/shots/sync_success1.png?raw=true)
-
-     Then restart nvim and execute `RestoreSession`.
-
-     ![sync_success2](https://github.com/ayamir/nvimdots/blob/main/shots/sync_success2.png?raw=true)
-
-     So this plugin is added successfully!
+     Then restart nvim to check this new plugin's effect.
 
 - Remove plugin
 
