@@ -21,7 +21,7 @@ The default **leader** key is `,`.
 |               move current buffer to right                |           `<A-S-k>`            |
 |                move current buffer to left                |           `<A-S-k>`            |
 |                   close current buffer                    |            `<A-q>`             |
-|                force close current buffer                 |           `<A-S-q>`            |
+|                   close current window                    |           `<A-S-q>`            |
 |                  split buffer vertically                  |            `<C-w>v`            |
 |                 split buffer horizontally                 |            `<C-w>s`            |
 |                       navigate down                       |            `<C-j>`             |
