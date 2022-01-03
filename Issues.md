@@ -42,3 +42,18 @@ So you need add your snippets follow these steps:
 3. Finally, check the new snippets!
 
 ![result](https://raw.githubusercontent.com/ayamir/blog-imgs/main/20211223170622.png)
+
+## Sqlite on windows
+
+On windows system, sqlite.lua failed to load because of lack of sqlite3.dll. To solve this problem, one can change the line locate in `lua/modules/tools/config.lua`:
+```lua
+vim.cmd [[packadd sqlite.lua]]
+```
+to:
+```lua
+vim.cmd [[
+    let g:sqlite_clib_path = 'path/to/sqlite3.dll'
+    packadd sqlite.lua
+]]
+```
++ NOTE: You can download precompiled sqlite from [here](https://www.sqlite.org/download.html)
