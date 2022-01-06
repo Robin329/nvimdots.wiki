@@ -19,7 +19,7 @@ The default **leader** key is `,`.
 |                       right buffer                        |            `<A-j>`             |
 |                        left buffer                        |            `<A-k>`             |
 |               move current buffer to right                |           `<A-S-k>`            |
-|                move current buffer to left                |           `<A-S-k>`            |
+|                move current buffer to left                |           `<A-S-j>`            |
 |                   close current buffer                    |            `<A-q>`             |
 |                   close current window                    |           `<A-S-q>`            |
 |                  split buffer vertically                  |            `<C-w>v`            |
@@ -87,10 +87,6 @@ The default **leader** key is `,`.
 |                    prev function begin                    |              `[[`              |
 |                     next function end                     |              `]]`              |
 |                     prev function end                     |              `[]`              |
-|              mark current place with mark`x`              |              `mx`              |
-|                      delete mark`x`                       |             `dmx`              |
-|                         next mark                         |              `m]`              |
-|                         prev mark                         |              `m[`              |
 |                   next unstage git hunk                   |              `]g`              |
 |                   prev unstage git hunk                   |              `[g`              |
 |                   next code diagnostics                   |              `g]`              |
