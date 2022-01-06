@@ -107,3 +107,13 @@ cp ./bak_compiled.lua ./_compiled.lua
 ```
 
 Then you can figure out what modification makes error.
+
+## Operation manual
+
++ Find word
+
+[![hop to find word](https://s2.loli.net/2022/01/06/WZKjvaF8qGEYP5R.png)](https://youtu.be/Otz09Gdk4NA)
+
++ Region operation
+
+[![region operation](https://s2.loli.net/2022/01/06/PzcmOIksQNbeEpA.png)](https://youtu.be/4esdUMHXNTo)
