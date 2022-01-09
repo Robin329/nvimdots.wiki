@@ -42,6 +42,7 @@
 | [terrortylor/nvim-comment](https://github.com/terrortylor/nvim-comment) | Comment code quickly |
 | [simrat39/symbols-outline.nvim](https://github.com/simrat39/symbols-outline.nvim) | Display code structure |
 | [nvim-treesitter/nvim-treesitter](https://github.com/nvim-treesitter/nvim-treesitter) | Super powerful code highlighter |
+| [nvim-treesitter/nvim-treesitter-textobjects](https://github.com/nvim-treesitter/nvim-treesitter-textobjects) | Move between textobjects |
 | [romgrk/nvim-treesitter-context](https://github.com/romgrk/nvim-treesitter-context) | Show current context |
 | [p00f/nvim-ts-rainbow](https://github.com/p00f/nvim-ts-rainbow) | Rainbow brackets |
 | [JoosepAlviste/nvim-ts-context-commentstring](https://github.com/JoosepAlviste/nvim-ts-context-commentstring) | Context comment |
