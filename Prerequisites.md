@@ -71,7 +71,10 @@ rustup component add rustfmt
 # on the nightly toolchain
 rustup component add rustfmt --toolchain nightly
 # prettier for markdown/html/css/yaml etc
-sudo pacman -S prettier
+# eslint for js/ts
+sudo pacman -S prettier eslint
 # shellcheck shfmt for shell
 sudo pacman -S shellcheck shfmt
+# vint for vimscript
+pip install vim-vint
 ```
