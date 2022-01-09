@@ -76,5 +76,5 @@ sudo pacman -S prettier eslint
 # shellcheck shfmt for shell
 sudo pacman -S shellcheck shfmt
 # vint for vimscript
-pip install vim-vint
+pip install vim-vint --user
 ```
