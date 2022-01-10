@@ -69,7 +69,8 @@
 
 |                                            Name                                             |                       Effect                       |
 | :-----------------------------------------------------------------------------------------: | :------------------------------------------------: |
-| [neovim/nvim-lspconfig](https://github.com/neovim/nvim-lspconfig) | Neovim native LSP configuration |      
+| [neovim/nvim-lspconfig](https://github.com/neovim/nvim-lspconfig) | Neovim native LSP configuration |     
+| [creativenull/efmls-configs-nvim](https://github.com/creativenull/efmls-configs-nvim) | `efm-langserver` config set |
 | [williamboman/nvim-lsp-installer](https://github.com/williamboman/nvim-lsp-installer) | Manage each LSP engine |
 | [RishabhRD/nvim-lsputils](https://github.com/RishabhRD/nvim-lsputils) | Better lsp function |
 | [tami5/lspsaga.nvim](https://github.com/tami5/lspsaga.nvim) | Better lsp function |
