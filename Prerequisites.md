@@ -50,20 +50,17 @@ npm i -g vscode-html-languageserver-bin
 
 - For [nvim-treesitter](https://github.com/nvim-treesitter/nvim-treesitter#supported-languages), all maintained parser will be installed by default.
 
-- For [efm-langserver](https://github.com/mattn/efm-langserver#installation), you need to install itself and format tools manually:
+- For [format.nvim](https://github.com/sbdchd/neoformat#supported-filetypes), you need to install format tools manually:
 
 ```shell
-# efm itself
-go install github.com/mattn/efm-langserver@latest
 # clangformat for c/cpp etc
 sudo pacman -S clang
-# goimports, staticcheck for golang
+# goimports for golang
 go install golang.org/x/tools/...@latest
-sudo pacman -S staticcheck
 # lua-format for lua
 paru -S lua-format-git
-# black, isort, flake8, mypy for python
-pip install black isort flake8 mypy --user
+# autopep8 for python
+pip install autopep8 --user
 # rustfmt
 sudo pacman -S rustup
 # on the stable toolchain
@@ -71,10 +68,7 @@ rustup component add rustfmt
 # on the nightly toolchain
 rustup component add rustfmt --toolchain nightly
 # prettier for markdown/html/css/yaml etc
-# eslint for js/ts
-sudo pacman -S prettier eslint
+sudo pacman -S prettier
 # shellcheck shfmt for shell
-sudo pacman -S shellcheck shfmt
-# vint for vimscript
-pip install vim-vint --user
+sudo pacman -S shfmt
 ```
