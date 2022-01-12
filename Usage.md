@@ -92,7 +92,7 @@ directory.
 ```
 
 You need to execute `PackerSync` or just press `<leader>ps` to compile the latest config if you modify the
-any config in `lua` directory.
+any config named by `config.lua` and `plugins.lua` in `lua` directory.
 
 Don't worry if you meet any error for your new config.
 
