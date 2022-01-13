@@ -58,6 +58,6 @@ vim.cmd [[
 ```
 + NOTE: You can download precompiled sqlite from [here](https://www.sqlite.org/download.html)
 
-## Node version on Ubuntu 20.04
+## LSP server start failed
 
 You need to use the latest LTS version (such as `v16.13.2`) to make sure `LSP` installed from `npm` works normally.
