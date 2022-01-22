@@ -78,6 +78,15 @@ directory.
 
   modify `lua/core/options.lua`
 
+- Switch color scheme
+
+  modify `lua/core/init.lua` [this line](https://github.com/ayamir/nvimdots/blob/7376570a2463cfaf8217b7a4f9be7e942e8c74b1/lua/core/init.lua#L157)
+
+  `lualine`'s color scheme:
+
+  1. check the scheme whether support `lualine` or not.
+  2. modify `lua/modules/ui/config.lua`'s `lualine` section: [this line](https://github.com/ayamir/nvimdots/blob/7376570a2463cfaf8217b7a4f9be7e942e8c74b1/lua/modules/ui/config.lua#L106)
+
 - Switch light/dark theme(if you use `edge` theme)
 
 ```shell
