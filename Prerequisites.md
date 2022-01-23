@@ -80,5 +80,6 @@ paru -S shellcheck-bin
 # vint for vim
 sudo pacman -S vint
 ```
-
 You can use `:checkhealth` command to check whether all modules works or not.
+
+Please ensure all of tools installed above can be found in `PATH`.
