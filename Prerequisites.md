@@ -61,8 +61,8 @@ sudo pacman -S clang
 # goimports, staticcheck for golang
 go install golang.org/x/tools/...@latest
 sudo pacman -S staticcheck
-# lua-format for lua
-paru -S lua-format-git
+# stylua for lua
+paru -S stylua
 # black flake8 for python
 sudo pacman -S python-black flake8
 # rustfmt
