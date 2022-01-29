@@ -67,6 +67,9 @@ The default **leader** key is `,`.
 |                    Navigate in snippet                    |                                |
 |                   next snippet's block                    |            `<C-l>`             |
 |                   prev snippet's block                    |            `<C-h>`             |
+|              Navigate in quote or bracket                 |                                |
+|                     jump to quote end                     |            `<A-l>`             |
+|                    back to quote begin                    |            `<A-h>`             |
 |                      Code selection                       |                                |
 |                   select block manually                   |              `vm`              |
 |                 select current `()` block                 |             `vab`              |
