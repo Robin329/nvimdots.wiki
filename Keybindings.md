@@ -103,7 +103,7 @@ The default **leader** key is `,`.
 |                   Save current session                    |          `<leader>ss`          |
 |                   Restore last session                    |          `<leader>sr`          |
 |                    Delete last session                    |          `<leader>sd`          |
-|        Debug mode(only supports golang&python now)        |                                |
+|     Debug mode(supports c&cpp&rustgolang&python now)      |                                |
 |                    Debug continue(run)                    |       `<leader>dr`/`F6`        |
 |                      Debug run last                       |         `<leader>drl`          |
 |                    Debug run to cursor                    |         `<leader>drc`          |
