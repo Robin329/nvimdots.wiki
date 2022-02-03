@@ -83,3 +83,29 @@ sudo pacman -S vint
 You can use `:checkhealth` command to check whether all modules works or not.
 
 **Please ensure all of tools installed above can be found in `PATH`**.
+
+Recommanded way to set **PATH** variable is export it in your `~/.profile` like this:
+
+```shell
+export LOCAL_BIN="$HOME/.local/bin"
+
+export GOROOT="/usr/lib/go"
+export GOPATH="$HOME/go"
+export GOBIN="$HOME/go/bin"
+
+export HS_BIN="$HOME/.cabal/bin"
+
+export NPM_BIN="$HOME/.npm-global/bin"
+
+export KT_BIN="$HOME/.kotlin/bin"
+
+export RS_BIN="$HOME/.cargo/bin"
+
+export JAVA_HOME="/usr/lib/jvm/default"
+
+export BENTO_BIN="$HOME/.local/share/bento4/bin"
+
+export ROFI_BIN="$HOME/.config/rofi/bin"
+
+export PATH=$LOCAL_BIN:$GOBIN:$HS_BIN:$NPM_BIN:$RS_BIN:$JAVA_HOME:$BENTO_BIN:$ROFI_BIN:$PATH
+```
