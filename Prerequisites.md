@@ -1,3 +1,13 @@
+## SSH key configuration for github
+1. Add your ssh key to github account: [adding-a-new-ssh-key-to-your-github-account](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account)
+2. Configure your ssh key, add follow content to `~/.ssh/config`
+```
+Host github
+    Hostname github.com
+    User git
+    IdentityFile ~/.ssh/id_rsa.pub # your SSH public key file
+```
+
 ## Neovim base installation for archlinux
 
 ```shell
