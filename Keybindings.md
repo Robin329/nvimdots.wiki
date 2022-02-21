@@ -49,7 +49,6 @@ The default **leader** key is `,`.
 |                      delete project                       |    `<leader>fp`then`<C-D>`     |
 |                                                           |                                |
 |                    escape insert mode                     |              `jk`              |
-|                      format manually                      |           `<C-A-l>`            |
 |                back to last cursor's place                |            `<C-O>`             |
 |                    preview definition                     |              `gd`              |
 |                    jump to definition                     |              `gD`              |
