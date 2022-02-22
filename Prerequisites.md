@@ -18,7 +18,8 @@ Host github
 # fd required by telescope file search engine
 # yarn required by markdown preview
 # nerd-fonts-ibm-plex-mono required by devicons
-sudo pacman -S git gitui zoxide ripgrep sqlite fd yarn nerd-fonts-ibm-plex-mono
+# code-minimap required by minimap.vim
+sudo pacman -S git gitui zoxide ripgrep sqlite fd yarn nerd-fonts-ibm-plex-mono code-minimap
 
 # nodejs, neovim-git required by github-copilot
 # node version should be latest LTS
