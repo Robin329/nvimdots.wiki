@@ -8,6 +8,7 @@ The default **leader** key is `,`.
 |                       clean plugins                       |          `<leader>pc`          |
 |                     toggle nvim-tree                      |            `<C-n>`             |
 |                       toggle tagbar                       |            `<A-t>`             |
+|                      toggle minimap                       |            `<A-n>`             |
 |                         Terminal                          |                                |
 |                  open vertical terminal                   |       `<C-w>t` or `<F5>`       |
 |                toggle horizontal terminal                 |            `<C-\>`             |
