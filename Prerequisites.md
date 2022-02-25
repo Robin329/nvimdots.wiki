@@ -95,6 +95,8 @@ You can use `:checkhealth` command to check whether all modules works or not.
 
 **Please ensure all of tools installed above can be found in `PATH`**.
 
+You can configure these tools in your own habit like `.eslintrc.js` and `.prettierrc.json`.
+
 Recommanded way to set **PATH** variable is export it in your `~/.profile` like this:
 
 ```shell
