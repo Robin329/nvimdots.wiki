@@ -30,7 +30,7 @@ yay -S nodejs neovim-git
 pip install neovim --user
 
 # clone
-git clone https://github.com/ayamir/nvimdots ~/.config/nvim
+git clone git@github.com:ayamir/nvimdots.git ~/.config/nvim
 
 # sync plugins(maybe need multiple times)
 nvim +PackerSync
