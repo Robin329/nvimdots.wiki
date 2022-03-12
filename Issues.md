@@ -68,3 +68,10 @@ You need to use the latest LTS version (such as `v16.13.2`) to make sure `LSP` i
 2. Use [ascii-image-converter](https://github.com/TheZoraiz/ascii-image-converter) convert it to ascii image.
 3. Copy output to `lua/core/init.lua`'s `vim.g.dashboard_custom_header`.
 4. Restart neovim.
+
+## Remove `nvimdots`
+
+```shell
+rm -rf ~/.config/nvimdots
+rm -rf ~/.local/share/nvim
+```
