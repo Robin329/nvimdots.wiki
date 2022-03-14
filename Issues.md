@@ -62,6 +62,10 @@ vim.cmd [[
 
 You need to use the latest LTS version (such as `v16.13.2`) to make sure `LSP` installed from `npm` works normally.
 
+Relevant debug info is located in `~/.cache/nvim/lsp.log`.
+
+You can use `tail ~/.cache/nvim/lsp.log` to check latest error info.
+
 ## Change dashboard startup image
 
 1. Prepare your original image.
@@ -72,6 +76,6 @@ You need to use the latest LTS version (such as `v16.13.2`) to make sure `LSP` i
 ## Remove `nvimdots`
 
 ```shell
-rm -rf ~/.config/nvimdots
+rm -rf ~/.config/nvim
 rm -rf ~/.local/share/nvim
 ```
