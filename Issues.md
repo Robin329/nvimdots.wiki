@@ -17,6 +17,31 @@ For example (gopls):
 Your root directory need a `go.mod` and your `.go` file need to be created
 first. Then LSP will autostart when you edit `.go` file next time.
 
+## Use `Tab` and `S-Tab` to jump in snippets instead of `<C-l>` and `<C-h>`
+
+Modify https://github.com/ayamir/nvimdots/blob/main/lua/modules/completion/config.lua#L265-L294 to following then execute `PackerSync`
+
+```lua
+			["<Tab>"] = cmp.mapping(function(fallback)
+				if cmp.visible() then
+					cmp.select_next_item()
+				elseif require("luasnip").jumpable(-1) then
+					vim.fn.feedkeys(t("<Plug>luasnip-expand-or-jump"), "")
+				else
+					fallback()
+				end
+			end, { "i", "s" }),
+			["<S-Tab>"] = cmp.mapping(function(fallback)
+				if cmp.visible() then
+					cmp.select_prev_item()
+				elseif require("luasnip").expand_or_jumpable() then
+					vim.fn.feedkeys(t("<Plug>luasnip-jump-prev"), "")
+				else
+					fallback()
+				end
+			end, { "i", "s" }),
+```
+
 ## Copilot setup.
 
 Make sure your github account is signed up for [copilot](https://copilot.github.com/).
