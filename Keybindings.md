@@ -71,8 +71,10 @@ The default **leader** key is `,`.
 |                   next snippet's block                    |            `<C-l>`             |
 |                   prev snippet's block                    |            `<C-h>`             |
 |              Navigate in quote or bracket                 |                                |
-|                     jump to quote end                     |            `<A-l>`             |
-|                    back to quote begin                    |            `<A-h>`             |
+|               jump to one line quote end                  |            `<A-l>`             |
+|              back to one line quote begin                 |            `<A-h>`             |
+|              jump to multi line quote end                 |            `<A-o>`             |
+|             back to multi line quote begin                |            `<A-i>`             |
 |                      Code selection                       |                                |
 |                   select block manually                   |              `vm`              |
 |                 select current `()` block                 |             `vab`              |
@@ -129,3 +131,8 @@ The default **leader** key is `,`.
 |                        Blame hunk                         |          `<leader>hb`          |
 
 You can see more keybindings in `lua/core/mapping.lua` and `lua/keymap/init.lua`.
+
+Note:
+1. Put your cursor begin of the begin quote or bracket then press `<A-l>` you will jump to the end of the end quote or bracket.
+2. Put your cursor end of the end quote or bracket then press `<A-h>` you will jump to the begin of the begin quote or bracket.
+3. Above 2 points also applies to `<A-o>` and `<A-i>` when jump between multi-lines.
