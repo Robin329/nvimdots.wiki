@@ -98,6 +98,11 @@ You can use `tail ~/.cache/nvim/lsp.log` to check latest error info.
 3. Copy output to `lua/core/init.lua`'s `vim.g.dashboard_custom_header`.
 4. Restart neovim.
 
+## Stop auto change directory
+
+comment this line then restart nvim.
+https://github.com/ayamir/nvimdots/blob/main/lua/core/event.lua#L37
+
 ## Remove `nvimdots`
 
 ```shell
