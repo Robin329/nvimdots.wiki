@@ -19,7 +19,8 @@ Host github
 # yarn required by markdown preview
 # nerd-fonts-ibm-plex-mono required by devicons
 # code-minimap required by minimap.vim
-sudo pacman -S git gitui zoxide ripgrep sqlite fd yarn nerd-fonts-ibm-plex-mono code-minimap
+# bat for code preview and highlight
+sudo pacman -S git gitui zoxide ripgrep sqlite fd yarn nerd-fonts-ibm-plex-mono code-minimap bat
 
 # nodejs, neovim-git required by github-copilot
 # node version should be latest LTS
