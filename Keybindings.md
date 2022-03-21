@@ -121,6 +121,8 @@ The default **leader** key is `,`.
 |                      Git management                       |                                |
 |             open `gitui` in current directory             |          `<leader>g`           |
 |                    Enter vim-fugitive                     |          `<leader>G`           |
+|                    Enter git diff view                    |          `<leader>D`           |
+|                    Close git diff view                    |       `<leader><leader>D`      |
 |                        Stage hunk                         | `<leader>hs`(`n` and `v` mode) |
 |                        Reset hunk                         | `<leader>hr`(`n` and `v` mode) |
 |                      Undo stage hunk                      |          `<leader>hu`          |
