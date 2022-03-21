@@ -23,7 +23,7 @@ first. Then LSP will autostart when you edit `.go` file next time.
 
 If the `lsp` server you installed has format function and the corresponding `efmls` is also configured, you will see formatter choice when you save file.
 
-There are 2 choice:
+There are 2 choices:
 
 1. If you want to use the `lsp` server's function, you can comment corresponding `efmls` configuration to disable it like this: https://github.com/ayamir/nvimdots/blob/5177255cb8d07117cd414cad08b01ca255a708c5/lua/modules/completion/lsp.lua#L315.
 
