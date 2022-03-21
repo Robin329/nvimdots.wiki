@@ -70,6 +70,7 @@
 | [famiu/bufdelete.nvim](https://github.com/famiu/bufdelete.nvim) | close buffer gently |
 | [edluffy/specs.nvim](https://github.com/edluffy/specs.nvim) | Hint cursor place when jump multiple lines |
 | [abecodes/tabout.nvim](https://github.com/abecodes/tabout.nvim) | Tabout between bracket |
+| [sindrets/diffview.nvim](https://github.com/sindrets/diffview.nvim) | Git diff view |
 
 ## Completion
 
