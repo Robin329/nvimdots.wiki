@@ -100,7 +100,7 @@ directory.
     nvim +PackerSync
 ```
 
-You need to execute `PackerSync` or just press `<leader>ps` to compile the latest config if you modify the
+You need to execute `PackerSync` or `PackerCompile` to compile the latest config if you modify the
 any config named by `config.lua` and `plugins.lua` in `lua` directory.
 
 Don't worry if you meet any error for your new config.
