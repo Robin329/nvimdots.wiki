@@ -115,6 +115,10 @@ You can use `tail ~/.cache/nvim/lsp.log` to check latest error info.
 comment this line then restart nvim.
 https://github.com/ayamir/nvimdots/blob/main/lua/core/event.lua#L37
 
+## Debug for c/cpp
+
+Make sure first use `g++` or `clang++` with `-g` flag to get executable `a.out` file.
+
 ## Remove `nvimdots`
 
 ```shell
