@@ -25,7 +25,7 @@ sudo pacman -S git gitui zoxide ripgrep sqlite fd yarn nerd-fonts-ibm-plex-mono 
 
 # nodejs, neovim-git required by github-copilot
 # node version should be latest LTS
-# neovim version >= 0.6
+# neovim version >= 0.7
 yay -S nodejs neovim-git
 
 # for neovim python module
