@@ -20,6 +20,7 @@ Host github
 # nerd-fonts-ibm-plex-mono required by devicons
 # code-minimap required by minimap.vim
 # bat for code preview and highlight
+# lldb for lldb-vscode required by debug c/cpp/rust program
 sudo pacman -S git gitui zoxide ripgrep sqlite fd yarn nerd-fonts-ibm-plex-mono code-minimap bat
 
 # nodejs, neovim-git required by github-copilot
