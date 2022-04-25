@@ -73,11 +73,10 @@ go install github.com/mattn/efm-langserver@latest
 sudo pacman -S clang
 # goimports, staticcheck for golang
 go install golang.org/x/tools/...@latest
-sudo pacman -S staticcheck
 # stylua for lua
 paru -S stylua
-# black flake8 for python
-sudo pacman -S python-black flake8
+# black for python
+sudo pacman -S python-black
 # rustfmt
 sudo pacman -S rustup
 # on the stable toolchain
