@@ -21,12 +21,13 @@ Host github
 # code-minimap required by minimap.vim
 # bat for code preview and highlight
 # lldb for lldb-vscode required by debug c/cpp/rust program
-sudo pacman -S git gitui zoxide ripgrep sqlite fd yarn nerd-fonts-ibm-plex-mono code-minimap bat
+# neovim version >= 0.7
+sudo pacman -S git gitui zoxide ripgrep sqlite fd yarn nerd-fonts-ibm-plex-mono code-minimap bat neovim
 
 # nodejs, neovim-git required by github-copilot
 # node version should be latest LTS
-# neovim version >= 0.7
-yay -S nodejs neovim-git
+
+yay -S nodejs
 
 # for neovim python module
 pip install neovim --user
