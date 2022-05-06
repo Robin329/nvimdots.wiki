@@ -22,7 +22,7 @@ Host github
 # bat for code preview and highlight
 # lldb for lldb-vscode required by debug c/cpp/rust program
 # neovim version >= 0.7
-sudo pacman -S git gitui zoxide ripgrep sqlite fd yarn nerd-fonts-ibm-plex-mono code-minimap bat neovim
+sudo pacman -S git gitui zoxide ripgrep sqlite fd yarn nerd-fonts-ibm-plex-mono code-minimap bat lldb neovim
 
 # nodejs required by github-copilot
 # node version should be latest LTS
