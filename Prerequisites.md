@@ -24,7 +24,7 @@ Host github
 # neovim version >= 0.7
 sudo pacman -S git gitui zoxide ripgrep sqlite fd yarn nerd-fonts-ibm-plex-mono code-minimap bat neovim
 
-# nodejs, neovim-git required by github-copilot
+# nodejs required by github-copilot
 # node version should be latest LTS
 
 yay -S nodejs
