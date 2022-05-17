@@ -4,18 +4,18 @@
 | :--------------------: | :-----------------: |
 | [sainnhe/edge](https://github.com/sainnhe/edge) | My light/dark theme |
 | [catppuccin/nvim](https://github.com/catppuccin/nvim) | A soothing pastel dark theme |
-| [rebelot/kanagawa.nvim](https://github.com/rebelot/kanagawa.nvim) | Another dark theme |
+| [shaunsingh/nord.nvim](https://github.com/shaunsingh/nord.nvim) | nord theme |
 | [kyazdani42/nvim-web-devicons](https://github.com/kyazdani42/nvim-web-devicons) | Provide icons |
+| [rcarriga/nvim-notify](https://github.com/rcarriga/nvim-notify) | notify with animation |
 | [hoob3rt/lualine.nvim](https://github.com/hoob3rt/lualine.nvim) | Minimal, fast but customizable line |
 | [arkav/lualine-lsp-progress](https://github.com/arkav/lualine-lsp-progress) | Show lsp progress in `lualine` |
 | [SmiteshP/nvim-gps](https://github.com/SmiteshP/nvim-gps) |  Show current context in `lualine` |
-| [glepnir/dashboard-nvim](https://github.com/glepnir/dashboard-nvim) | Dashboard for Neovim |
+| [goolord/alpha-nvim](https://github.com/goolord/alpha-nvim) | Dashboard for Neovim |
 | [kyazdani42/nvim-tree.lua](https://github.com/kyazdani42/nvim-tree.lua) | Replacement of `Nerdtree` |
 | [lewis6991/gitsigns.nvim](https://github.com/lewis6991/gitsigns.nvim) | Show git status in nvim |
 | [lukas-reineke/indent-blankline.nvim](https://github.com/lukas-reineke/indent-blankline.nvim) | Show indent with different level |
 | [akinsho/bufferline.nvim](https://github.com/akinsho/bufferline.nvim) | Tab and buffer management |
-| [petertriho/nvim-scrollbar](https://github.com/Xuyuanp/scrollbar.nvim) | Show scrollbar and diagnotics in it |
-| [wfxr/minimap.vim](https://github.com/wfxr/minimap.vim) | Show scrollable minimap and git info in it |
+| [dstein64/nvim-scrollview](https://github.com/dstein64/nvim-scrollview) | scrollable scrollbar |
 | [mbbill/undotree](https://github.com/mbbill/undotree) | Show visible undo history and manage it |
 
 ## Tools
@@ -42,7 +42,7 @@
 | Name | Effect |
 | :------: | :----------: |
 | [junegunn/vim-easy-align](https://github.com/junegunn/vim-easy-align) | Easy alignment |
-| [itchyny/vim-cursorword](https://github.com/itchyny/vim-cursorword) | Highlight cursor word |
+| [RRethy/vim-illuminate](https://github.com/RRethy/vim-illuminate) | Highlight cursor word |
 | [terrortylor/nvim-comment](https://github.com/terrortylor/nvim-comment) | Comment code quickly |
 | [nvim-treesitter/nvim-treesitter](https://github.com/nvim-treesitter/nvim-treesitter) | Super powerful code highlighter |
 | [nvim-treesitter/nvim-treesitter-textobjects](https://github.com/nvim-treesitter/nvim-treesitter-textobjects) | Move between textobjects |
@@ -79,7 +79,7 @@
 | [neovim/nvim-lspconfig](https://github.com/neovim/nvim-lspconfig) | Neovim native LSP configuration |     
 | [creativenull/efmls-configs-nvim](https://github.com/creativenull/efmls-configs-nvim) | `efm-langserver` config set |
 | [williamboman/nvim-lsp-installer](https://github.com/williamboman/nvim-lsp-installer) | Manage each LSP engine |
-| [RishabhRD/nvim-lsputils](https://github.com/RishabhRD/nvim-lsputils) | Better lsp function |
+| [kevinhwang91/nvim-bqf](https://github.com/kevinhwang91/nvim-bqf) | Better lsp function |
 | [tami5/lspsaga.nvim](https://github.com/tami5/lspsaga.nvim) | Better lsp function |
 | [stevearc/aerial.nvim](https://github.com/stevearc/aerial.nvim) | Show code structure |
 | [kosayoda/nvim-lightbulb](https://github.com/kosayoda/nvim-lightbulb) | Show light bulb for code action |
