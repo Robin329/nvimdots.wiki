@@ -9,8 +9,6 @@ The default **leader** key is `,`.
 |                     toggle nvim-tree                      |            `<C-n>`             |
 |                    refresh nvim-tree                      |          `<leader>rn`          |
 |                       toggle tagbar                       |            `<A-t>`             |
-|                      toggle minimap                       |            `<A-n>`             |
-|                     refresh minimap                       |            `<A-r>`             |
 |                      toggle undotree                      |          `<leader>u`           |
 |                         Terminal                          |                                |
 |                  open vertical terminal                   |       `<C-w>t` or `<F5>`       |
@@ -53,6 +51,8 @@ The default **leader** key is `,`.
 |                      delete project                       |    `<leader>fp`then`<C-D>`     |
 |                                                           |                                |
 |                    escape insert mode                     |              `jk`              |
+|                   fold current block                      |            `<Tab>`             |
+|                  unfold current block                     |           `<S-Tab>`            |
 |                back to last cursor's place                |            `<C-O>`             |
 |                    preview definition                     |              `gd`              |
 |                    jump to definition                     |              `gD`              |
