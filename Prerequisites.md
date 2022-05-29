@@ -20,12 +20,12 @@ Host github
 # nerd-fonts-ibm-plex-mono required by devicons
 # lldb for lldb-vscode required by debug c/cpp/rust program
 # neovim version >= 0.7
-sudo pacman -S git gitui zoxide ripgrep sqlite fd yarn nerd-fonts-ibm-plex-mono lldb neovim
+paru -S git gitui zoxide ripgrep sqlite fd yarn nerd-fonts-jetbrains-mono lldb neovim
 
 # nodejs required by github-copilot
 # node version should be latest LTS
 
-yay -S nodejs
+paru -S nodejs
 
 # for neovim python module
 pip install neovim --user
