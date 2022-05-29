@@ -17,7 +17,7 @@ Host github
 # sqlite required by telescope-frecency
 # fd required by telescope file search engine
 # yarn required by markdown preview
-# nerd-fonts-ibm-plex-mono required by devicons
+# nerd-fonts-jetbrains-mono required by devicons and neovide font
 # lldb for lldb-vscode required by debug c/cpp/rust program
 # neovim version >= 0.7
 paru -S git gitui zoxide ripgrep sqlite fd yarn nerd-fonts-jetbrains-mono lldb neovim
