@@ -91,6 +91,10 @@ paru -S shellcheck-bin
 # vint for vim
 sudo pacman -S vint
 ```
+You can use `FormatToggle` command to enable/disable format-on-save which is enabled by default.
+
+Also, you can disable format-on-save for specific workspace by add its absolute path in `format_disabled_dirs.txt` in new line.
+
 You can use `:checkhealth` command to check whether all modules works or not.
 
 **Please ensure all of tools installed above can be found in `PATH`**.
