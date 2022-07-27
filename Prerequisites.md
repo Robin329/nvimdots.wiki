@@ -11,7 +11,7 @@ Host github
 ## Neovim base installation for archlinux
 
 ```shell
-# gitui required by tui git operations
+# lazygit required by tui git operations
 # ripgrep required by telescope word search engine
 # ripgrep required by telescope-zoxide
 # sqlite required by telescope-frecency
@@ -20,7 +20,7 @@ Host github
 # nerd-fonts-jetbrains-mono required by devicons and neovide font
 # lldb for lldb-vscode required by debug c/cpp/rust program
 # neovim version >= 0.7
-paru -S git gitui zoxide ripgrep sqlite fd yarn nerd-fonts-jetbrains-mono lldb neovim
+paru -S git lazygit zoxide ripgrep sqlite fd yarn nerd-fonts-jetbrains-mono lldb neovim
 
 # nodejs required by github-copilot
 # node version should be latest LTS
@@ -66,30 +66,10 @@ npm i -g vscode-html-languageserver-bin
 - For [efm-langserver](https://github.com/mattn/efm-langserver), you need to install itself and format/lint tools manually.
 
 ```shell
-# efm-langserver itself
-go install github.com/mattn/efm-langserver@latest
 # clangformat for c/cpp etc
 sudo pacman -S clang
 # goimports, staticcheck for golang
 go install golang.org/x/tools/...@latest
-# stylua for lua
-paru -S stylua
-# black for python
-sudo pacman -S python-black
-# rustfmt
-sudo pacman -S rustup
-# on the stable toolchain
-rustup component add rustfmt
-# on the nightly toolchain
-rustup component add rustfmt --toolchain nightly
-# prettier, eslint for markdown/html/css/yaml etc
-sudo pacman -S prettier
-sudo pacman -S eslint
-# shellcheck shfmt for shell
-sudo pacman -S shfmt
-paru -S shellcheck-bin
-# vint for vim
-sudo pacman -S vint
 ```
 You can use `FormatToggle` command to enable/disable format-on-save which is enabled by default.
 
