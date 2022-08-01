@@ -66,6 +66,8 @@ npm i -g vscode-html-languageserver-bin
 - For [efm-langserver](https://github.com/mattn/efm-langserver), you need to install itself and format/lint tools manually.
 
 ```shell
+# eslint for js/ts
+sudo pacman -S eslint
 # clangformat for c/cpp etc
 sudo pacman -S clang
 # goimports, staticcheck for golang
