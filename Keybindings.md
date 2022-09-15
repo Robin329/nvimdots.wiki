@@ -68,8 +68,8 @@ The default **leader** key is `,`.
 |                   toggle code quickfix                    |          `<leader>cq`          |
 |                    toggle code loclist                    |          `<leader>cl`          |
 |                    Navigate in snippet                    |                                |
-|                   next snippet's block                    |            `<C-l>`             |
-|                   prev snippet's block                    |            `<C-h>`             |
+|                   next snippet's block                    |            `<Tab>`             |
+|                   prev snippet's block                    |           `<S-Tab>`            |
 |              Navigate in quote or bracket                 |                                |
 |                    jump to quote end                      |            `<A-l>`             |
 |                   back to quote begin                     |            `<A-h>`             |
