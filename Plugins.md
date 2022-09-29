@@ -2,14 +2,13 @@
 
 |        Name       |          Effect          |
 | :--------------------: | :-----------------: |
+| [kyazdani42/nvim-web-devicons](https://github.com/kyazdani42/nvim-web-devicons) | Provide icons |
+| [shaunsingh/nord.nvim](https://github.com/shaunsingh/nord.nvim) | nord theme |
 | [sainnhe/edge](https://github.com/sainnhe/edge) | My light/dark theme |
 | [catppuccin/nvim](https://github.com/catppuccin/nvim) | A soothing pastel dark theme |
-| [shaunsingh/nord.nvim](https://github.com/shaunsingh/nord.nvim) | nord theme |
-| [kyazdani42/nvim-web-devicons](https://github.com/kyazdani42/nvim-web-devicons) | Provide icons |
 | [rcarriga/nvim-notify](https://github.com/rcarriga/nvim-notify) | notify with animation |
 | [hoob3rt/lualine.nvim](https://github.com/hoob3rt/lualine.nvim) | Minimal, fast but customizable line |
-| [arkav/lualine-lsp-progress](https://github.com/arkav/lualine-lsp-progress) | Show lsp progress in `lualine` |
-| [SmiteshP/nvim-gps](https://github.com/SmiteshP/nvim-gps) |  Show current context in `lualine` |
+| [SmiteshP/nvim-navic](https://github.com/SmiteshP/nvim-navic) |  Show current context in `lualine` via `lsp` |
 | [goolord/alpha-nvim](https://github.com/goolord/alpha-nvim) | Dashboard for Neovim |
 | [kyazdani42/nvim-tree.lua](https://github.com/kyazdani42/nvim-tree.lua) | Replacement of `Nerdtree` |
 | [lewis6991/gitsigns.nvim](https://github.com/lewis6991/gitsigns.nvim) | Show git status in nvim |
