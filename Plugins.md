@@ -16,7 +16,7 @@
 | [akinsho/bufferline.nvim](https://github.com/akinsho/bufferline.nvim) | Tab and buffer management |
 | [dstein64/nvim-scrollview](https://github.com/dstein64/nvim-scrollview) | scrollable scrollbar |
 | [mbbill/undotree](https://github.com/mbbill/undotree) | Show visible undo history and manage it |
-| [j-hui/fidget.nvim] | Show lsp real-time status |
+| [j-hui/fidget.nvim](https://github.com/j-hui/fidget.nvim) | Show lsp real-time status |
 
 ## Tools
 
