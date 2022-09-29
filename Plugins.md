@@ -47,17 +47,16 @@
 | [nvim-treesitter/nvim-treesitter](https://github.com/nvim-treesitter/nvim-treesitter) | Super powerful code highlighter |
 | [nvim-treesitter/nvim-treesitter-textobjects](https://github.com/nvim-treesitter/nvim-treesitter-textobjects) | Move between textobjects |
 | [p00f/nvim-ts-rainbow](https://github.com/p00f/nvim-ts-rainbow) | Rainbow brackets |
-| [romgrk/nvim-treesitter-context](https://github.com/romgrk/nvim-treesitter-context) | Show current context |
 | [JoosepAlviste/nvim-ts-context-commentstring](https://github.com/JoosepAlviste/nvim-ts-context-commentstring) | Context comment |
 | [mfussenegger/nvim-ts-hint-textobject](https://github.com/mfussenegger/nvim-ts-hint-textobject) | Select textobject like `hop.nvim` |
 | [windwp/nvim-ts-autotag](https://github.com/windwp/nvim-ts-autotag) | Faster `vim-closetag` |
 | [andymass/vim-matchup](https://github.com/andymass/vim-matchup) | Better matchup for `%` |
-| [rhysd/accelerated-jk](https://github.com/rhysd/accelerated-jk) | Accelerated `j`/`k` |
+| [rainbowhxch/accelerated-jk.nvim](https://github.com/rainbowhxch/accelerated-jk.nvim) | Accelerated `j`/`k` |
 | [hrsh7th/vim-eft](https://github.com/hrsh7th/vim-eft) | Enhanced `f`/`t` |
 | [romainl/vim-cool](https://github.com/romainl/vim-cool) | Auto clear highlight after search |
 | [phaazon/hop.nvim](https://github.com/phaazon/hop.nvim) | `easymotion`'s replacement |
 | [karb94/neoscroll.nvim](https://github.com/karb94/neoscroll.nvim) | smooth scroll |
-| [akinsho/nvim-toggleterm.lua](https://github.com/akinsho/nvim-toggleterm.lua) | Toggled terminal |
+| [akinsho/toggleterm.nvim](https://github.com/akinsho/toggleterm.nvim) | Toggled terminal |
 | [norcalli/nvim-colorizer.lua](https://github.com/norcalli/nvim-colorizer.lua) | Display detected color |
 | [rmagatti/auto-session](https://github.com/rmagatti/auto-session) | Session management |
 | [max397574/better-escape.nvim](https://github.com/max397574/better-escape.nvim) | Replace `esc` with `jk` |
