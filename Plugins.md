@@ -16,6 +16,7 @@
 | [akinsho/bufferline.nvim](https://github.com/akinsho/bufferline.nvim) | Tab and buffer management |
 | [dstein64/nvim-scrollview](https://github.com/dstein64/nvim-scrollview) | scrollable scrollbar |
 | [mbbill/undotree](https://github.com/mbbill/undotree) | Show visible undo history and manage it |
+| [j-hui/fidget.nvim] | Show lsp real-time status |
 
 ## Tools
 
@@ -30,8 +31,8 @@
 | [nvim-telescope/telescope-frecency.nvim](https://github.com/nvim-telescope/telescope-frecency.nvim) | Frequent and recent file jump |
 | [nvim-telescope/telescope-zoxide](https://github.com/nvim-telescope/telescope-zoxide) | Jump to directory recorded by `zoxide` |
 | [michaelb/sniprun](https://github.com/michaelb/sniprun) | Run code snippet quickly |
-| [folke/trouble.nvim](https://github.com/folke/trouble.nvim) | Show code troubles etc |
 | [folke/which-key.nvim](https://github.com/folke/which-key.nvim) | Help you learn keybindings |
+| [folke/trouble.nvim](https://github.com/folke/trouble.nvim) | Show code troubles etc |
 | [dstein64/vim-startuptime](https://github.com/dstein64/vim-startuptime) | Profiling starup time quickly    |
 | [gelguy/wilder.nvim](https://github.com/gelguy/wilder.nvim) | More useful wild menu |
 | [nathom/filetype.nvim](https://github.com/nathom/filetype.nvim) | Faster `filetype.vim` |
@@ -45,8 +46,8 @@
 | [terrortylor/nvim-comment](https://github.com/terrortylor/nvim-comment) | Comment code quickly |
 | [nvim-treesitter/nvim-treesitter](https://github.com/nvim-treesitter/nvim-treesitter) | Super powerful code highlighter |
 | [nvim-treesitter/nvim-treesitter-textobjects](https://github.com/nvim-treesitter/nvim-treesitter-textobjects) | Move between textobjects |
-| [romgrk/nvim-treesitter-context](https://github.com/romgrk/nvim-treesitter-context) | Show current context |
 | [p00f/nvim-ts-rainbow](https://github.com/p00f/nvim-ts-rainbow) | Rainbow brackets |
+| [romgrk/nvim-treesitter-context](https://github.com/romgrk/nvim-treesitter-context) | Show current context |
 | [JoosepAlviste/nvim-ts-context-commentstring](https://github.com/JoosepAlviste/nvim-ts-context-commentstring) | Context comment |
 | [mfussenegger/nvim-ts-hint-textobject](https://github.com/mfussenegger/nvim-ts-hint-textobject) | Select textobject like `hop.nvim` |
 | [windwp/nvim-ts-autotag](https://github.com/windwp/nvim-ts-autotag) | Faster `vim-closetag` |
@@ -56,22 +57,19 @@
 | [romainl/vim-cool](https://github.com/romainl/vim-cool) | Auto clear highlight after search |
 | [phaazon/hop.nvim](https://github.com/phaazon/hop.nvim) | `easymotion`'s replacement |
 | [karb94/neoscroll.nvim](https://github.com/karb94/neoscroll.nvim) | smooth scroll |
-| [vimlab/split-term](https://github.com/vimlab/split-term.vim) | Utilites around neovim's `:terminal` |
 | [akinsho/nvim-toggleterm.lua](https://github.com/akinsho/nvim-toggleterm.lua) | Toggled terminal |
-| [numtostr/FTerm.nvim](https://github.com/numtostr/FTerm.nvim) | Float terminal |
 | [norcalli/nvim-colorizer.lua](https://github.com/norcalli/nvim-colorizer.lua) | Display detected color |
 | [rmagatti/auto-session](https://github.com/rmagatti/auto-session) | Session management |
-| [jdhao/better-escape.vim](https://github.com/jdhao/better-escape.vim) | Replace `esc` with `jk` |
-| [rcarriga/nvim-dap-ui](https://github.com/rcarriga/nvim-dap-ui) | UI for dap mode |
+| [max397574/better-escape.nvim](https://github.com/max397574/better-escape.nvim) | Replace `esc` with `jk` |
 | [mfussenegger/nvim-dap](https://github.com/mfussenegger/nvim-dap) | Dap mode |
-| [williamboman/mason.nvim](https://github.com/williamboman/mason.nvim) | Package manager for LSP, DAP servers, linters and formatters |
-| [williamboman/mason-lspconfig.nvim](https://github.com/williamboman/mason-lspconfig.nvim) | Use lspconfig with mason.nvim |
-| [WhoIsSethDaniel/mason-tool-installer.nvim](https://github.com/WhoIsSethDaniel/mason-tool-installer.nvim) | Install and upgrade third party tools automatically |
+| [rcarriga/nvim-dap-ui](https://github.com/rcarriga/nvim-dap-ui) | UI for dap mode |
 | [tpope/vim-fugitive](https://github.com/tpope/vim-fugitive) | Git operations inside neovim |
 | [famiu/bufdelete.nvim](https://github.com/famiu/bufdelete.nvim) | close buffer gently |
 | [edluffy/specs.nvim](https://github.com/edluffy/specs.nvim) | Hint cursor place when jump multiple lines |
 | [abecodes/tabout.nvim](https://github.com/abecodes/tabout.nvim) | Tabout between bracket |
 | [sindrets/diffview.nvim](https://github.com/sindrets/diffview.nvim) | Git diff view |
+| [luukvbaal/stabilize.nvim](https://github.com/luukvbaal/stabilize.nvim) | Stabilize buffer content on window toggle events |
+
 
 ## Completion
 
@@ -79,11 +77,10 @@
 | :-----------------------------------------------------------------------------------------: | :------------------------------------------------: |
 | [neovim/nvim-lspconfig](https://github.com/neovim/nvim-lspconfig) | Neovim native LSP configuration |     
 | [creativenull/efmls-configs-nvim](https://github.com/creativenull/efmls-configs-nvim) | `efm-langserver` config set |
-| [williamboman/nvim-lsp-installer](https://github.com/williamboman/nvim-lsp-installer) | Manage each LSP engine |
-| [kevinhwang91/nvim-bqf](https://github.com/kevinhwang91/nvim-bqf) | Better lsp function |
-| [tami5/lspsaga.nvim](https://github.com/tami5/lspsaga.nvim) | Better lsp function |
-| [stevearc/aerial.nvim](https://github.com/stevearc/aerial.nvim) | Show code structure |
-| [kosayoda/nvim-lightbulb](https://github.com/kosayoda/nvim-lightbulb) | Show light bulb for code action |
+| [williamboman/mason.nvim](https://github.com/williamboman/mason.nvim) | Package manager for LSP, DAP servers, linters and formatters |
+| [williamboman/mason-lspconfig.nvim](https://github.com/williamboman/mason-lspconfig.nvim) | Use lspconfig with mason.nvim |
+| [WhoIsSethDaniel/mason-tool-installer.nvim](https://github.com/WhoIsSethDaniel/mason-tool-installer.nvim) | Install and upgrade third party tools automatically |
+| [glepnir/lspsaga.nvim](https://github.com/glepnir/lspsaga.nvim) | Better lsp function |
 | [ray-x/lsp_signature.nvim](https://github.com/ray-x/lsp_signature.nvim) | Show signature when completing function parameters |
 | [hrsh7th/nvim-cmp](https://github.com/hrsh7th/nvim-cmp) | Auto completion plugin for nvim |
 | [lukas-reineke/cmp-under-comparator](https://github.com/lukas-reineke/cmp-under-comparator) | more underline completion for `nvim-cmp` |
