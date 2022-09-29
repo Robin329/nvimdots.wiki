@@ -64,7 +64,9 @@
 | [jdhao/better-escape.vim](https://github.com/jdhao/better-escape.vim) | Replace `esc` with `jk` |
 | [rcarriga/nvim-dap-ui](https://github.com/rcarriga/nvim-dap-ui) | UI for dap mode |
 | [mfussenegger/nvim-dap](https://github.com/mfussenegger/nvim-dap) | Dap mode |
-| [Pocco81/DAPInstall.nvim](https://github.com/Pocco81/DAPInstall.nvim) | Daper install manager |
+| [williamboman/mason.nvim](https://github.com/williamboman/mason.nvim) | Package manager for LSP, DAP servers, linters and formatters |
+| [williamboman/mason-lspconfig.nvim](https://github.com/williamboman/mason-lspconfig.nvim) | Use lspconfig with mason.nvim |
+| [WhoIsSethDaniel/mason-tool-installer.nvim](https://github.com/WhoIsSethDaniel/mason-tool-installer.nvim) | Install and upgrade third party tools automatically |
 | [tpope/vim-fugitive](https://github.com/tpope/vim-fugitive) | Git operations inside neovim |
 | [famiu/bufdelete.nvim](https://github.com/famiu/bufdelete.nvim) | close buffer gently |
 | [edluffy/specs.nvim](https://github.com/edluffy/specs.nvim) | Hint cursor place when jump multiple lines |
