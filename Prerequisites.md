@@ -19,13 +19,14 @@ Host github
 # yarn required by markdown preview
 # nerd-fonts-jetbrains-mono required by devicons and neovide font
 # lldb for lldb-vscode required by debug c/cpp/rust program
+# nvm for node version manager
 # neovim version >= 0.7
-paru -S git lazygit zoxide ripgrep sqlite fd yarn nerd-fonts-jetbrains-mono lldb neovim
+paru -S git lazygit zoxide ripgrep sqlite fd yarn nerd-fonts-jetbrains-mono lldb nvm neovim
 
 # nodejs required by github-copilot
 # node version should be latest LTS (version < 18)
-
-paru -S nodejs
+nvm install --lts
+nvm use --lts
 
 # for neovim python module
 pip install neovim --user
