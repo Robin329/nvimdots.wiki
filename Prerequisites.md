@@ -23,7 +23,7 @@ Host github
 paru -S git lazygit zoxide ripgrep sqlite fd yarn nerd-fonts-jetbrains-mono lldb neovim
 
 # nodejs required by github-copilot
-# node version should be latest LTS
+# node version should be latest LTS (version < 18)
 
 paru -S nodejs
 
