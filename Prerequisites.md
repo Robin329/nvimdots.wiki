@@ -33,9 +33,9 @@ pip install neovim --user
 
 # clone repo and switch to correct branch
 if command -v curl >/dev/null 2>&1; then
-    bash <(curl -fsSL https://raw.githubusercontent.com/ayamir/nvimdots/0.8/install.sh)
+    bash <(curl -fsSL https://raw.githubusercontent.com/ayamir/nvimdots/0.8/install/install.sh)
 else
-    bash <(wget -O- https://raw.githubusercontent.com/ayamir/nvimdots/0.8/install.sh)
+    bash <(wget -O- https://raw.githubusercontent.com/ayamir/nvimdots/0.8/install/install.sh)
 fi
 ```
 ## Recommended Terminals
