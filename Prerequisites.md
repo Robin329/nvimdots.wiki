@@ -36,7 +36,7 @@ if command -v curl >/dev/null 2>&1; then
     bash <(curl -fsSL https://raw.githubusercontent.com/ayamir/nvimdots/0.8/install.sh)
 else
     bash <(wget -O- https://raw.githubusercontent.com/ayamir/nvimdots/0.8/install.sh)
-if
+fi
 ```
 ## Recommended Terminals
 [alacritty](https://github.com/alacritty/alacritty), [kitty](https://sw.kovidgoyal.net/kitty/), [wezterm](https://wezfurlong.org/wezterm//)
