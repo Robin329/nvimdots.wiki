@@ -7,7 +7,7 @@ The default **leader** key is `,`.
 |                      update plugins                       |          `<leader>pu`          |
 |                       clean plugins                       |          `<leader>pc`          |
 |                     toggle nvim-tree                      |            `<C-n>`             |
-|                    refresh nvim-tree                      |          `<leader>rn`          |
+|                    refresh nvim-tree                      |          `<leader>nr`          |
 |                       toggle tagbar                       |            `<A-t>`             |
 |                      toggle undotree                      |          `<leader>u`           |
 |                         Terminal                          |                                |
