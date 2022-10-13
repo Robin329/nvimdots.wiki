@@ -4,7 +4,6 @@ The default **leader** key is `,`.
 | :-------------------------------------------------------: | :----------------------------: |
 |                  sync config and compile                  |          `<leader>ps`          |
 |                      install plugins                      |          `<leader>pi`          |
-|                      update plugins                       |          `<leader>pu`          |
 |                       clean plugins                       |          `<leader>pc`          |
 |                     toggle nvim-tree                      |            `<C-n>`             |
 |                    refresh nvim-tree                      |          `<leader>nr`          |
