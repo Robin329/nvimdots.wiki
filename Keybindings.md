@@ -3,7 +3,7 @@ The default **leader** key is `,`.
 |                          Effect                           |            shortcut            |
 | :-------------------------------------------------------: | :----------------------------: |
 |                  sync config and compile                  |          `<leader>ps`          |
-|             compile config with plugins update            |          `<leader>pc`          |
+|                compile without plugins update             |          `<leader>pc`          |
 |                     toggle nvim-tree                      |            `<C-n>`             |
 |                    refresh nvim-tree                      |          `<leader>nr`          |
 |                       toggle tagbar                       |            `<A-t>`             |
