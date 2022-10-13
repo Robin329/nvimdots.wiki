@@ -27,36 +27,11 @@ There are 2 choices:
 
 2. If you want to use the configured `efmls` tool's function, you can disable corresponding `lsp` server's format function like this: https://github.com/ayamir/nvimdots/blob/5177255cb8d07117cd414cad08b01ca255a708c5/lua/modules/completion/lsp.lua#L203-L209.
 
-## Use `Tab` and `S-Tab` to jump in snippets instead of `<C-l>` and `<C-h>`
-
-Modify https://github.com/ayamir/nvimdots/blob/main/lua/modules/completion/config.lua#L265-L294 to following then execute `PackerSync`
-
-```lua
-			["<Tab>"] = cmp.mapping(function(fallback)
-				if cmp.visible() then
-					cmp.select_next_item()
-				elseif require("luasnip").jumpable(-1) then
-					vim.fn.feedkeys(t("<Plug>luasnip-expand-or-jump"), "")
-				else
-					fallback()
-				end
-			end, { "i", "s" }),
-			["<S-Tab>"] = cmp.mapping(function(fallback)
-				if cmp.visible() then
-					cmp.select_prev_item()
-				elseif require("luasnip").expand_or_jumpable() then
-					vim.fn.feedkeys(t("<Plug>luasnip-jump-prev"), "")
-				else
-					fallback()
-				end
-			end, { "i", "s" }),
-```
-
 ## Copilot setup.
 
 Make sure your github account is signed up for [copilot](https://copilot.github.com/).
 
-Then use `Copilot setup` command to setup.
+Then use `CopilotAuth` command to setup.
 
 ## Add snippets
 
