@@ -31,7 +31,7 @@ nvm use --lts
 # for neovim python module
 pip install neovim --user
 
-# clone repo and switch to correct branch
+# install
 if command -v curl >/dev/null 2>&1; then
     bash -c "$(curl -fsSL https://raw.githubusercontent.com/ayamir/nvimdots/HEAD/install/install.sh)"
 else
