@@ -3,8 +3,7 @@ The default **leader** key is `,`.
 |                          Effect                           |            shortcut            |
 | :-------------------------------------------------------: | :----------------------------: |
 |                  sync config and compile                  |          `<leader>ps`          |
-|                      install plugins                      |          `<leader>pi`          |
-|                       clean plugins                       |          `<leader>pc`          |
+|             compile config with plugins update            |          `<leader>pc`          |
 |                     toggle nvim-tree                      |            `<C-n>`             |
 |                    refresh nvim-tree                      |          `<leader>nr`          |
 |                       toggle tagbar                       |            `<A-t>`             |
@@ -14,7 +13,6 @@ The default **leader** key is `,`.
 |                toggle horizontal terminal                 |            `<C-\>`             |
 |                       quit terminal                       |            `<C-d>`             |
 |                 toggle floating terminal                  |            `<A-d>`             |
-|               force quit floating terminal                |           `<A-S-d>`            |
 |                     Buffer navigation                     |                                |
 |               pick buffer `n`(`n`means No)                |            `<A-n>`             |
 |                       right buffer                        |            `<A-j>`             |
