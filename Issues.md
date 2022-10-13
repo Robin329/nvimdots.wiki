@@ -2,8 +2,6 @@
 
 Please refer to [it](https://github.com/neovim/neovim/wiki/FAQ#how-to-use-the-windows-clipboard-from-wsl) and add `win32yank.exe` to your path.
 
-Then uncomment [this line](https://github.com/ayamir/nvimdots/blob/4ed10ccc71937cc86460f23da5ec646eec32125f/lua/core/init.lua#L147).
-
 ## Wrong configuration may invoke the dialog asking for deleting all plugins
 
 Input `n` and `<CR>`
