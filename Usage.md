@@ -31,9 +31,32 @@ directory.
 
     3. create `plugins.lua` and `config.lua` in `user` dir.
 
-    4. add new plugin follow the format that other plugins are configured in `plugins.lua` and `config.lua`. 
-       
-       If you need help, feel free to open issue.
+    4. add new plugin follow the format that other plugins are configured in `plugins.lua` and `config.lua`. If you need help, feel free to open issue. Here is a example:
+
+`lua/modules/editor/user/plugins.lua`
+```lua
+local custom = {}
+local conf = require("modules.editor.user.config")
+
+custom["folke/todo-comments.nvim"] = {
+	opt = true,
+	event = "BufRead",
+	config = conf.todo,
+}
+
+return custom
+```
+
+`lua/modules/editor/user/config.lua`
+```lua
+local config = {}
+
+function config.todo()
+	require("todo-comments").setup()
+end
+
+return config
+```
 
 - Remove plugin
 
