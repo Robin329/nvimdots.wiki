@@ -9,7 +9,7 @@ directory.
 
   - `keymap` directory contains keybindings of plugins.
 
-  - `modules` directory contains 5 parts.
+  - `modules` directory contains 6 parts.
 
     - `completion` directory contains code completion's configuration.
 
@@ -21,33 +21,13 @@ directory.
 
     - `ui` directory contains plugins' configuration about ui.
 
+    - `custom` directory contains plugins' configuration for yourself which won't be tracked by git.
+
 ## How to customize
 
-- Add plugin
+- Add new plugin
 
-  1. Determine this plugin belongs to what kind(completion, editor, lang, tools,
-     ui).
-
-  2. Add a list item in corresponding `plugins.lua`.
-
-     For example, I want to add [edluffy/specs.nvim](https://github.com/edluffy/specs.nvim) to `editor` category.
-
-     Then I need to modify `lua/modules/editor/plugins.lua`:
-
-     ![add_plugin](https://s2.loli.net/2021/12/23/YfStnNgDjOWMJIB.png)
-
-     (You should learn how to use [packer.nvim](https://github.com/wbthomason/packer.nvim) install and configure plugin on
-     your own)
-
-     I also need to modify `lua/modules/editor/config.lua`:
-
-     ![add_config](https://s2.loli.net/2021/12/23/XTm3vGl1dxhSsty.png)
-
-     Then press `<leader>ps`:
-
-     ![packer_sync](https://raw.githubusercontent.com/ayamir/blog-imgs/main/20211223162209.png)
-
-     Then restart nvim to check this new plugin's effect.
+  I have add a example in `lua/modules/custom/plugins.lua` and `lua/modules/custom/config.lua`, so you can follow its format to add any plugins you want.
 
 - Remove plugin
 
@@ -86,19 +66,6 @@ directory.
 
   1. check the scheme whether support `lualine` or not.
   2. modify `lua/modules/ui/config.lua`'s `lualine` section: [this line](https://github.com/ayamir/nvimdots/blob/7376570a2463cfaf8217b7a4f9be7e942e8c74b1/lua/modules/ui/config.lua#L106)
-
-- Switch light/dark theme(if you use `edge` theme)
-
-```shell
-# To light
-    sed -i "s/\=dark/\=light/g" ~/.config/nvim/lua/modules/ui/config.lua
-    sed -i "s/onedark/onelight/g" ~/.config/nvim/lua/modules/ui/config.lua
-    nvim +PackerSync
-# To Dark
-    sed -i "s/\=light/\=dark/g" ~/.config/nvim/lua/modules/ui/config.lua
-    sed -i "s/onelight/onedark/g" ~/.config/nvim/lua/modules/ui/config.lua
-    nvim +PackerSync
-```
 
 You need to execute `PackerSync` or `PackerCompile` to compile the latest config if you modify the
 any config named by `config.lua` and `plugins.lua` in `lua` directory.
