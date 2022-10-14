@@ -77,7 +77,7 @@ go install golang.org/x/tools/...@latest
 ```
 You can use `FormatToggle` command to enable/disable format-on-save which is enabled by default.
 
-Also, you can disable format-on-save for specific workspace by add its absolute path in `format_disabled_dirs.txt` in new line.
+Also, you can disable format-on-save for specific workspace by add its absolute path in `lua/core/settings.lua`.
 
 You can use `:checkhealth` command to check whether all modules works or not.
 
