@@ -9,7 +9,7 @@ directory.
 
   - `keymap` directory contains keybindings of plugins.
 
-  - `modules` directory contains 6 parts.
+  - `modules` directory contains 5 parts.
 
     - `completion` directory contains code completion's configuration.
 
@@ -21,13 +21,19 @@ directory.
 
     - `ui` directory contains plugins' configuration about ui.
 
-    - `custom` directory contains plugins' configuration for yourself which won't be tracked by git.
-
 ## How to customize
 
 - Add new plugin
 
-  I have add a example in `lua/modules/custom/plugins.lua` and `lua/modules/custom/config.lua`, so you can follow its format to add any plugins you want.
+    1. determine this plugin belongs to what kind(completion, editor, lang, tools, ui).
+
+    2. make a sub-directory called `user` under corresponding modules.
+
+    3. create `plugins.lua` and `config.lua` in `user` dir.
+
+    4. add new plugin follow the format that other plugins are configured in `plugins.lua` and `config.lua`. 
+       
+       If you need help, feel free to open issue.
 
 - Remove plugin
 
