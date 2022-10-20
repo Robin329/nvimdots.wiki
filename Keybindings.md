@@ -17,8 +17,8 @@ The default **leader** key is `,`.
 |               pick buffer `n`(`n`means No)                |            `<A-n>`             |
 |                       right buffer                        |            `<A-j>`             |
 |                        left buffer                        |            `<A-k>`             |
-|               move current buffer to right                |           `<A-S-k>`            |
-|                move current buffer to left                |           `<A-S-j>`            |
+|               move current buffer to right                |           `<A-S-j>`            |
+|                move current buffer to left                |           `<A-S-k>`            |
 |                   close current buffer                    |            `<A-q>`             |
 |                   close current window                    |           `<A-S-q>`            |
 |                  split buffer vertically                  |            `<C-w>v`            |
