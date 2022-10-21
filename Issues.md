@@ -80,8 +80,8 @@ You can use `tail ~/.cache/nvim/lsp.log` to check latest error info.
 
 1. Prepare your original image.
 2. Use [ascii-image-converter](https://github.com/TheZoraiz/ascii-image-converter) convert it to ascii image.
-3. Copy output to `lua/core/init.lua`'s `vim.g.dashboard_custom_header`.
-4. Restart neovim.
+3. Copy output to here: https://github.com/ayamir/nvimdots/blob/b2547773e27d65b1c81f564e58f55c50bd2a75ad/lua/modules/ui/config.lua#L7
+4. Execute PackerCompile Restart neovim.
 
 ## Stop auto change directory
 
