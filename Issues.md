@@ -80,8 +80,8 @@ You can use `tail ~/.cache/nvim/lsp.log` to check latest error info.
 
 1. Prepare your original image.
 2. Use [ascii-image-converter](https://github.com/TheZoraiz/ascii-image-converter) convert it to ascii image.
-3. Copy output to here: https://github.com/ayamir/nvimdots/blob/b2547773e27d65b1c81f564e58f55c50bd2a75ad/lua/modules/ui/config.lua#L7
-4. Execute PackerCompile then restart neovim.
+3. Replace content of `dashboard.section.header.val` defined in `lua/modules/ui/config.lua` with your ascii image.
+4. Execute `PackerCompile` then restart neovim.
 
 ## Stop auto change directory
 
