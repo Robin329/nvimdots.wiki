@@ -15,18 +15,6 @@ For example (gopls):
 Your root directory need a `go.mod` and your `.go` file need to be created
 first. Then LSP will autostart when you edit `.go` file next time.
 
-## Formatter choice when save file
-
-![图片](https://user-images.githubusercontent.com/61657399/159196234-26cf7c31-63a7-4d07-94d1-5915ecc81389.png)
-
-If the `lsp` server you installed has format function and the corresponding `efmls` is also configured, you will see formatter choice when you save file.
-
-There are 2 choices:
-
-1. If you want to use the `lsp` server's function, you can comment corresponding `efmls` configuration to disable it like this: https://github.com/ayamir/nvimdots/blob/5177255cb8d07117cd414cad08b01ca255a708c5/lua/modules/completion/lsp.lua#L315.
-
-2. If you want to use the configured `efmls` tool's function, you can disable corresponding `lsp` server's format function like this: https://github.com/ayamir/nvimdots/blob/5177255cb8d07117cd414cad08b01ca255a708c5/lua/modules/completion/lsp.lua#L203-L209.
-
 ## Copilot setup.
 
 Make sure your github account is signed up for [copilot](https://copilot.github.com/).
