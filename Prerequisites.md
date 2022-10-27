@@ -58,13 +58,16 @@ paru -S neovide goneovim-git nvui
 
 - For [mason](https://github.com/williamboman/mason.nvim/blob/main/PACKAGES.md), you need to install corresponding language server use it.
 
++ `:MasonInstall rust-analyzer` for `rust`
++ `:MasonInstall json-lsp` for `json`
+
 The default html server has bug which does not support embeded javascript completion. So you need to install another server manually which will be started when you open `html` file.
 
 ```
 npm i -g vscode-html-languageserver-bin
 ```
 
-- For [nvim-treesitter](https://github.com/nvim-treesitter/nvim-treesitter#supported-languages), ensure installed parsers are configured [here](https://github.com/ayamir/nvimdots/blob/f593682b349f69a468bfeb6cd1eb87f810b8a37f/lua/modules/editor/config.lua#L19-L37), you can add or remove parsers on your own demand.
+- For [nvim-treesitter](https://github.com/nvim-treesitter/nvim-treesitter#supported-languages), ensure installed parsers are configured at `lua/modules/editor/config.lua/config.nvim_treesitter()`, you can add or remove parsers on your own demand.
 
 - For [efm-langserver](https://github.com/mattn/efm-langserver), you need to install itself and format/lint tools manually.
 
