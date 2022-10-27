@@ -23,8 +23,9 @@ Host github
 # nerd-fonts-jetbrains-mono required by devicons and neovide font
 # lldb for lldb-vscode required by debug c/cpp/rust program
 # nvm for node version manager
+# go required by efm installation
 # neovim version >= 0.7
-paru -S git lazygit zoxide ripgrep sqlite fd yarn nerd-fonts-jetbrains-mono lldb nvm neovim
+paru -S git lazygit zoxide ripgrep sqlite fd yarn nerd-fonts-jetbrains-mono lldb nvm go neovim
 
 # nodejs required by github-copilot
 # node version should be latest LTS (version < 18)
@@ -62,6 +63,7 @@ paru -S neovide goneovim-git nvui
 + `:MasonInstall json-lsp` for `json`
 
 The default html server has bug which does not support embeded javascript completion. 
+
 So you need to install [vscode-html-languageserver-bin](https://github.com/vscode-langservers/vscode-html-languageserver-bin) manually which will be started when you open `html` file.
 
 ```
@@ -75,6 +77,7 @@ npm i -g vscode-html-languageserver-bin
 All of format/lint tools is configured [here](https://github.com/ayamir/nvimdots/blob/main/lua/modules/completion/lsp.lua#L265).
 You can use `:MasonInstall` to install them easily.
 
++ `:MasonInstall efm` for `efm`
 + `:MasonInstall vint` for `vimscript`
 + `:MasonInstall stylua` for `lua`
 + `:MasonInstall clang-format` for `c/cpp`
