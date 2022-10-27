@@ -56,8 +56,7 @@ paru -S neovide goneovim-git nvui
 ```
 ## Tools for plugins
 
-- For [mason](https://github.com/williamboman/mason.nvim/blob/main/PACKAGES.md), you
-  need to install corresponding language server use it.
+- For [mason](https://github.com/williamboman/mason.nvim/blob/main/PACKAGES.md), you need to install corresponding language server use it.
 
 The default html server has bug which does not support embeded javascript completion. So you need to install another server manually which will be started when you open `html` file.
 
