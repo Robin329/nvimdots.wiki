@@ -61,7 +61,8 @@ paru -S neovide goneovim-git nvui
 + `:MasonInstall rust-analyzer` for `rust`
 + `:MasonInstall json-lsp` for `json`
 
-The default html server has bug which does not support embeded javascript completion. So you need to install another server manually which will be started when you open `html` file.
+The default html server has bug which does not support embeded javascript completion. 
+So you need to install [vscode-html-languageserver-bin](https://github.com/vscode-langservers/vscode-html-languageserver-bin) manually which will be started when you open `html` file.
 
 ```
 npm i -g vscode-html-languageserver-bin
