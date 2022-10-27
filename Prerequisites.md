@@ -72,7 +72,14 @@ npm i -g vscode-html-languageserver-bin
 All of format/lint tools is configured [here](https://github.com/ayamir/nvimdots/blob/main/lua/modules/completion/lsp.lua#L265).
 You can use `:MasonInstall` to install them easily.
 
-For example, you can execute `:MasonInstall shfmt` to install `shfmt` as `shell` scripts' formatter.
++ `:MasonInstall vint` for `vimscript`
++ `:MasonInstall stylua` for `lua`
++ `:MasonInstall clang-format` for `c/cpp`
++ `:MasonInstall black` for `python`
++ `:MasonInstall eslint` for `ts/js`
++ `:MasonInstall prettier` for `vue/ts/js/html/yaml/css/scss/markdown`
++ `:MasonInstall shfmt` for `shell`
++ `:MasonInstall shellcheck` for `shell`
 
 You can use `FormatToggle` command to enable/disable format-on-save which is enabled by default.
 
