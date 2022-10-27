@@ -69,17 +69,14 @@ npm i -g vscode-html-languageserver-bin
 
 - For [efm-langserver](https://github.com/mattn/efm-langserver), you need to install itself and format/lint tools manually.
 
-```shell
-# eslint for js/ts
-sudo pacman -S eslint
-# clangformat for c/cpp etc
-sudo pacman -S clang
-# goimports, staticcheck for golang
-go install golang.org/x/tools/...@latest
-```
+All of format/lint tools is configured [here](https://github.com/ayamir/nvimdots/blob/main/lua/modules/completion/lsp.lua#L265).
+You can use `:MasonInstall` to install them easily.
+
+For example, you can execute `:MasonInstall shfmt` to install `shfmt` as `shell` scripts' formatter.
+
 You can use `FormatToggle` command to enable/disable format-on-save which is enabled by default.
 
-Also, you can disable format-on-save for specific workspace by add its absolute path in `lua/core/settings.lua`.
+Also, you can disable format-on-save for specific workspace by add its path in `lua/core/settings.lua`.
 
 You can use `:checkhealth` command to check whether all modules works or not.
 
