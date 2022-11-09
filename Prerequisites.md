@@ -29,8 +29,8 @@ paru -S git lazygit zoxide ripgrep sqlite fd yarn nerd-fonts-jetbrains-mono lldb
 
 # nodejs required by github-copilot
 # node version should be latest LTS (version < 18)
-nvm install --lts
-nvm use --lts
+nvm install 16
+nvm use 16
 
 # for neovim python module
 pip install neovim --user
