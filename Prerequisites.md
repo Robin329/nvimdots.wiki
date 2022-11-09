@@ -25,6 +25,7 @@ Host github
 # nvm for node version manager
 # go required by efm installation
 # make required by fzf
+# unzip required by mason
 # neovim version >= 0.7
 paru -S git lazygit zoxide ripgrep sqlite fd yarn nerd-fonts-jetbrains-mono lldb nvm go make neovim
 
