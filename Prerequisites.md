@@ -51,6 +51,8 @@ fi
 sudo pacman -S alacritty kitty wezterm
 ```
 
+You need to set `nerd font`(such as `JetBrainsMono Nerd Font`) as your terminal font to show icons. 
+
 ## Recommended GUI apps
 [neovide](https://github.com/neovide/neovide), [goneovim](https://github.com/akiyosi/goneovim), [nvui](https://github.com/rohit-px2/nvui)
 
