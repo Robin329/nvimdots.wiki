@@ -27,7 +27,7 @@ Host github
 # make required by fzf
 # unzip required by mason
 # neovim version >= 0.7
-paru -S git lazygit zoxide ripgrep sqlite fd yarn nerd-fonts-jetbrains-mono lldb nvm go make neovim
+paru -S git lazygit zoxide ripgrep sqlite fd yarn nerd-fonts-jetbrains-mono lldb nvm go make unzip neovim
 
 # nodejs required by github-copilot
 # node version should be latest LTS (version < 18)
