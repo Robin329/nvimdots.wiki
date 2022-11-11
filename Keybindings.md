@@ -48,8 +48,8 @@ The default **leader** key is `,`.
 |                      delete project                       |    `<leader>fp`then`<C-D>`     |
 |                                                           |                                |
 |                    escape insert mode                     |              `jk`              |
-|                   fold current block                      |            `<Tab>`             |
-|                  unfold current block                     |           `<S-Tab>`            |
+|                   fold current block                      |              `zc`              |
+|                  unfold current block                     |              `zo`              |
 |                back to last cursor's place                |            `<C-O>`             |
 |                    preview definition                     |              `gd`              |
 |                    jump to definition                     |              `gD`              |
