@@ -115,7 +115,7 @@ The default **leader** key is `,`.
 |                      Debug step out                       |       `<leader>do`/`F11`       |
 |                     Debug disconnect                      |          `<leader>dd`          |
 |                      Git management                       |                                |
-|             open `gitui` in current directory             |          `<leader>g`           |
+|             open `lazygit` in current directory             |          `<leader>g`           |
 |                    Enter vim-fugitive                     |          `<leader>G`           |
 |                    Enter git diff view                    |          `<leader>D`           |
 |                    Close git diff view                    |       `<leader><leader>D`      |
