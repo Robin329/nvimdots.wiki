@@ -1,4 +1,4 @@
-The default **leader** key is `,`.
+The default **leader** key is `<Space>`.
 
 |                          Effect                           |            shortcut            |
 | :-------------------------------------------------------: | :----------------------------: |
@@ -58,11 +58,11 @@ The default **leader** key is `,`.
 |                    show signature help                    |              `gs`              |
 | show current function/variable's definition or references |              `gh`              |
 |                      show hover doc                       |              `K`               |
-|                     show code action                      |          `<leader>ca`          |
-|              toggle lsp document diagnostics              |          `<leader>cd`          |
-|             toggle lsp workspace diagnostics              |          `<leader>cw`          |
-|                   toggle code quickfix                    |          `<leader>cq`          |
-|                    toggle code loclist                    |          `<leader>cl`          |
+|                     show code action                      |              `ga`              |
+|              toggle lsp document diagnostics              |          `<leader>td`          |
+|             toggle lsp workspace diagnostics              |          `<leader>tw`          |
+|                   toggle code quickfix                    |          `<leader>tq`          |
+|                    toggle code loclist                    |          `<leader>tl`          |
 |                    Navigate in snippet                    |                                |
 |                   next snippet's block                    |            `<Tab>`             |
 |                   prev snippet's block                    |           `<S-Tab>`            |
@@ -82,9 +82,10 @@ The default **leader** key is `,`.
 |                       find one word                       |          `<leader>w`           |
 |                    find one character                     |          `<leader>c`           |
 |             find two characters below cursor              |          `<leader>cc`          |
-| find one character`x` in front of cursor in the same line |              `Fx`              |
-|   find one character`x` behind cursor in the same line    |              `fx`              |
-| find next character`x` follow direction in the same line  |              `;`               |
+|             find one character`x` in front of cursor      |              `Fx`              |
+|            find one character`x` behind cursor            |              `fx`              |
+|           find next character`x` follow direction         |              `;`               |
+|           find prev character`x` follow direction         |              `,`               |
 |                    next function begin                    |              `][`              |
 |                    prev function begin                    |              `[[`              |
 |                     next function end                     |              `]]`              |
@@ -115,7 +116,7 @@ The default **leader** key is `,`.
 |                      Debug step out                       |       `<leader>do`/`F11`       |
 |                     Debug disconnect                      |          `<leader>dd`          |
 |                      Git management                       |                                |
-|             open `lazygit` in current directory             |          `<leader>g`           |
+|           open `lazygit` in current directory             |          `<leader>g`           |
 |                    Enter vim-fugitive                     |          `<leader>G`           |
 |                    Enter git diff view                    |          `<leader>D`           |
 |                    Close git diff view                    |       `<leader><leader>D`      |
