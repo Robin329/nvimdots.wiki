@@ -2,6 +2,7 @@ The default **leader** key is `<Space>`.
 
 |                          Effect                           |            shortcut            |
 | :-------------------------------------------------------: | :----------------------------: |
+|              open vscode like command panel               |             `<C-p>`            |
 |                  sync config and compile                  |          `<leader>ps`          |
 |                compile without plugins update             |          `<leader>pc`          |
 |                     toggle nvim-tree                      |            `<C-n>`             |
