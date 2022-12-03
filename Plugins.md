@@ -8,7 +8,6 @@
 | [catppuccin/nvim](https://github.com/catppuccin/nvim) | A soothing pastel dark theme |
 | [rcarriga/nvim-notify](https://github.com/rcarriga/nvim-notify) | notify with animation |
 | [hoob3rt/lualine.nvim](https://github.com/hoob3rt/lualine.nvim) | Minimal, fast but customizable line |
-| [SmiteshP/nvim-navic](https://github.com/SmiteshP/nvim-navic) |  Show current context in `lualine` via `lsp` |
 | [goolord/alpha-nvim](https://github.com/goolord/alpha-nvim) | Dashboard for Neovim |
 | [kyazdani42/nvim-tree.lua](https://github.com/kyazdani42/nvim-tree.lua) | Replacement of `Nerdtree` |
 | [lewis6991/gitsigns.nvim](https://github.com/lewis6991/gitsigns.nvim) | Show git status in nvim |
@@ -35,7 +34,7 @@
 | [folke/trouble.nvim](https://github.com/folke/trouble.nvim) | Show code troubles etc |
 | [dstein64/vim-startuptime](https://github.com/dstein64/vim-startuptime) | Profiling starup time quickly    |
 | [gelguy/wilder.nvim](https://github.com/gelguy/wilder.nvim) | More useful wild menu |
-| [nathom/filetype.nvim](https://github.com/nathom/filetype.nvim) | Faster `filetype.vim` |
+| [mrjones2014/legendary.nvim](https://github.com/mrjones2014/legendary.nvim) | A legend for your keymaps, commands |
 
 ## Editor
 
@@ -52,7 +51,7 @@
 | [windwp/nvim-ts-autotag](https://github.com/windwp/nvim-ts-autotag) | Faster `vim-closetag` |
 | [andymass/vim-matchup](https://github.com/andymass/vim-matchup) | Better matchup for `%` |
 | [rainbowhxch/accelerated-jk.nvim](https://github.com/rainbowhxch/accelerated-jk.nvim) | Accelerated `j`/`k` |
-| [hrsh7th/vim-eft](https://github.com/hrsh7th/vim-eft) | Enhanced `f`/`t` |
+| [rhysd/clever-f.vim](https://github.com/rhysd/clever-f.vim) | Extended f, F, t and T key mappings for Vim. |
 | [romainl/vim-cool](https://github.com/romainl/vim-cool) | Auto clear highlight after search |
 | [phaazon/hop.nvim](https://github.com/phaazon/hop.nvim) | `easymotion`'s replacement |
 | [karb94/neoscroll.nvim](https://github.com/karb94/neoscroll.nvim) | smooth scroll |
@@ -68,7 +67,7 @@
 | [abecodes/tabout.nvim](https://github.com/abecodes/tabout.nvim) | Tabout between bracket |
 | [sindrets/diffview.nvim](https://github.com/sindrets/diffview.nvim) | Git diff view |
 | [luukvbaal/stabilize.nvim](https://github.com/luukvbaal/stabilize.nvim) | Stabilize buffer content on window toggle events |
-
+| [ibhagwan/smartyank.nvim](https://github.com/ibhagwan/smartyank.nvim) | Provide tmux/OSC52 support |
 
 ## Completion
 
@@ -95,13 +94,13 @@
 | [rafamadriz/friendly-snippets](https://github.com/rafamadriz/friendly-snippets) | snippets source for `LusSnip` |
 | [windwp/nvim-autopairs](https://github.com/windwp/nvim-autopairs) | Completion pairs |
 | [github/copilot](https://github.com/github/copilot.vim) | `Copilot` neovim port |
+| [onsails/lspkind.nvim](https://github.com/onsails/lspkind.nvim) | Vscode-like pictograms for neovim lsp completion items  |
 
 ## Lang
 
 |           Name        |           Effect            |
 | :-------------------: | :-------------------------: |
 | [fatih/vim-go](https://github.com/fatih/vim-go) |  Plugin for go       |
-| [rust-lang/rust.vim](https://github.com/rust-lang/rust.vim) | Plugin for rust |
 | [simrat39/rust-tools.nvim](https://github.com/simrat39/rust-tools.nvim) | Plugin for rust |
 | [iamcco/markdown-preview.nvim](https://github.com/iamcco/markdown-preview.nvim) | Markdown-preview out of box |
 | [chrisbra/csv.vim](https://github.com/chrisbra/csv.vim) | Plugin for csv |
