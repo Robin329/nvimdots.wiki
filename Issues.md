@@ -15,6 +15,10 @@ For example (gopls):
 Your root directory need a `go.mod` and your `.go` file need to be created
 first. Then LSP will autostart when you edit `.go` file next time.
 
+## Disable `FormatOnSave` by default
+
+Set `local format_on_save = false` in `lua/modules/completion/formatting.lua`
+
 ## Copilot setup.
 
 Make sure your github account is signed up for [copilot](https://copilot.github.com/).
