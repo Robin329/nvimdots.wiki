@@ -45,10 +45,10 @@ else
 fi
 ```
 ## Recommended Terminals
-[alacritty](https://github.com/alacritty/alacritty), [kitty](https://sw.kovidgoyal.net/kitty/), [wezterm](https://wezfurlong.org/wezterm//)
+[wezterm](https://wezfurlong.org/wezterm/), [kitty](https://sw.kovidgoyal.net/kitty/)
 
 ```shell
-sudo pacman -S alacritty kitty wezterm
+sudo pacman -S wezterm kitty
 ```
 
 You need to set `nerd font`(such as `JetBrainsMono Nerd Font`) as your terminal font to show icons. 
