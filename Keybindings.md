@@ -7,7 +7,7 @@ The default **leader** key is `<Space>`.
 |                compile without plugins update             |          `<leader>pc`          |
 |                     toggle nvim-tree                      |            `<C-n>`             |
 |                    refresh nvim-tree                      |          `<leader>nr`          |
-|                       toggle tagbar                       |            `<A-t>`             |
+|                       toggle tagbar                       |              `go`              |
 |                      toggle undotree                      |          `<leader>u`           |
 |                         Terminal                          |                                |
 |                  open vertical terminal                   |       `<C-w>t` or `<F5>`       |
