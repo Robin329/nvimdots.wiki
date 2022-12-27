@@ -42,6 +42,7 @@ The default **leader** key is `<Space>`.
 |   toggle hidden file/directory configured in nvim-tree    |              `I`               |
 |                                                           |                                |
 |               find file in recently opened                |          `<leader>fr`          |
+|               find buffer in opened buffers               |          `<leader>fb`          |
 |                   find file in history                    |          `<leader>fe`          |
 |            find file in current work directory            |          `<leader>ff`          |
 |            find directory recorded by `zoxide`            |          `<leader>fz`          |
