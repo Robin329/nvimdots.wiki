@@ -3,7 +3,6 @@ The default **leader** key is `<Space>`.
 |                          Effect                           |            shortcut            |
 | :-------------------------------------------------------: | :----------------------------: |
 |              open vscode like command panel               |            `<C-p>`             |
-|                 hot-reload neovim config                  |           `<leader>R`          |
 |                  sync config and compile                  |          `<leader>ps`          |
 |                compile without plugins update             |          `<leader>pc`          |
 |                     toggle nvim-tree                      |            `<C-n>`             |
@@ -80,6 +79,9 @@ The default **leader** key is `<Space>`.
 |             select current outer class block              |             `vac`              |
 |            select current inner function block            |             `vif`              |
 |             select current inner class block              |             `vic`              |
+|                        Code Snip Run                      |                                |
+|                   Snip run in `visual` mode               |           `<leader>r`          |
+|         Snip run for whole file in `normal` mode          |           `<leader>r`          |
 |                      Cursor movement                      |                                |
 |                     jump to one line                      |    `<leader>j`/`<leader>k`     |
 |                       find one word                       |          `<leader>w`           |
