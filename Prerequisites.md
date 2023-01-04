@@ -44,6 +44,16 @@ else
     bash -c "$(wget -O- https://raw.githubusercontent.com/ayamir/nvimdots/HEAD/install/install.sh)"
 fi
 ```
+### Optional packages
+Some languages require _parser generator_ support from the `tree-sitter` executable _(that is, `:TSInstallFromGrammar`)_. You should install the executable using your preferred package manager.
+
+Depending on the platform, the package name can be `tree-sitter` or `tree-sitter-cli`. If installing one of them has no effect, the other should be used. For example:
+```shell
+brew install tree-sitter
+yarn global add tree-sitter-cli
+cargo install tree-sitter-cli
+```
+
 ## Recommended Terminals
 [wezterm](https://wezfurlong.org/wezterm/), [kitty](https://sw.kovidgoyal.net/kitty/)
 
