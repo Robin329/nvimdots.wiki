@@ -6,6 +6,7 @@
 | [shaunsingh/nord.nvim](https://github.com/shaunsingh/nord.nvim) | nord theme |
 | [sainnhe/edge](https://github.com/sainnhe/edge) | My light/dark theme |
 | [catppuccin/nvim](https://github.com/catppuccin/nvim) | A soothing pastel dark theme |
+| [zbirenbaum/neodim](https://github.com/zbirenbaum/neodim) | Dimming the unused symbols |
 | [rcarriga/nvim-notify](https://github.com/rcarriga/nvim-notify) | notify with animation |
 | [hoob3rt/lualine.nvim](https://github.com/hoob3rt/lualine.nvim) | Minimal, fast but customizable line |
 | [goolord/alpha-nvim](https://github.com/goolord/alpha-nvim) | Dashboard for Neovim |
@@ -14,7 +15,6 @@
 | [lukas-reineke/indent-blankline.nvim](https://github.com/lukas-reineke/indent-blankline.nvim) | Show indent with different level |
 | [akinsho/bufferline.nvim](https://github.com/akinsho/bufferline.nvim) | Tab and buffer management |
 | [dstein64/nvim-scrollview](https://github.com/dstein64/nvim-scrollview) | scrollable scrollbar |
-| [mbbill/undotree](https://github.com/mbbill/undotree) | Show visible undo history and manage it |
 | [j-hui/fidget.nvim](https://github.com/j-hui/fidget.nvim) | Show lsp real-time status |
 
 ## Tools
@@ -25,16 +25,19 @@
 | [nvim-lua/plenary.nvim](https://github.com/nvim-lua/plenary.nvim) | Required by `telescope.nvim` |
 | [tami5/sqlite.lua](https://github.com/tami5/sqlite.lua) | Required by `telescope-frecency.nvim` |
 | [nvim-telescope/telescope.nvim](https://github.com/nvim-telescope/telescope.nvim) | Find, Filter, Preview, Pick |
+| [debugloop/telescope-undo.nvim](https://github.com/debugloop/telescope-undo.nvim) | Show undo history in telescope window |
+| [ahmedkhalf/project.nvim](https://github.com/ahmedkhalf/project.nvim) | Manage projects |
 | [nvim-telescope/telescope-fzf-native.nvim](https://github.com/nvim-telescope/telescope-fzf-native.nvim) | Fzf search |
-| [nvim-telescope/telescope-project.nvim](https://github.com/nvim-telescope/telescope-project.nvim) | Manage projects |
 | [nvim-telescope/telescope-frecency.nvim](https://github.com/nvim-telescope/telescope-frecency.nvim) | Frequent and recent file jump |
 | [nvim-telescope/telescope-zoxide](https://github.com/nvim-telescope/telescope-zoxide) | Jump to directory recorded by `zoxide` |
+| [nvim-telescope/telescope-live-grep-args.nvim](https://github.com/nvim-telescope/telescope-live-grep-args.nvim) | Supprt args when using `live_grep` |
 | [michaelb/sniprun](https://github.com/michaelb/sniprun) | Run code snippet quickly |
-| [folke/which-key.nvim](https://github.com/folke/which-key.nvim) | Help you learn keybindings |
 | [folke/trouble.nvim](https://github.com/folke/trouble.nvim) | Show code troubles etc |
-| [dstein64/vim-startuptime](https://github.com/dstein64/vim-startuptime) | Profiling starup time quickly    |
+| [dstein64/vim-startuptime](https://github.com/dstein64/vim-startuptime) | Profiling starup time quickly |
 | [gelguy/wilder.nvim](https://github.com/gelguy/wilder.nvim) | More useful wild menu |
-| [mrjones2014/legendary.nvim](https://github.com/mrjones2014/legendary.nvim) | A legend for your keymaps, commands |
+| [folke/which-key.nvim](https://github.com/folke/which-key.nvim) | Help you learn keybindings |
+| [mrjones2014/legendary.nvim](https://github.com/mrjones2014/legendary.nvim) | VSCode-like command panel |
+| [stevearc/dressing.nvim](https://github.com/stevearc/dressing.nvim) | Integrate `legendary.nvim` with `telescope` |
 
 ## Editor
 
@@ -54,7 +57,7 @@
 | [rhysd/clever-f.vim](https://github.com/rhysd/clever-f.vim) | Extended f, F, t and T key mappings for Vim. |
 | [romainl/vim-cool](https://github.com/romainl/vim-cool) | Auto clear highlight after search |
 | [phaazon/hop.nvim](https://github.com/phaazon/hop.nvim) | `easymotion`'s replacement |
-| [karb94/neoscroll.nvim](https://github.com/karb94/neoscroll.nvim) | smooth scroll |
+| [karb94/neoscroll.nvim](https://github.com/karb94/neoscroll.nvim) | Smooth scroll |
 | [akinsho/toggleterm.nvim](https://github.com/akinsho/toggleterm.nvim) | Toggled terminal |
 | [norcalli/nvim-colorizer.lua](https://github.com/norcalli/nvim-colorizer.lua) | Display detected color |
 | [rmagatti/auto-session](https://github.com/rmagatti/auto-session) | Session management |
@@ -62,7 +65,7 @@
 | [mfussenegger/nvim-dap](https://github.com/mfussenegger/nvim-dap) | Dap mode |
 | [rcarriga/nvim-dap-ui](https://github.com/rcarriga/nvim-dap-ui) | UI for dap mode |
 | [tpope/vim-fugitive](https://github.com/tpope/vim-fugitive) | Git operations inside neovim |
-| [famiu/bufdelete.nvim](https://github.com/famiu/bufdelete.nvim) | close buffer gently |
+| [ojroques/nvim-bufdel](https://github.com/ojroques/nvim-bufdel) | Close buffer gently with `bufferline.nvim` |
 | [edluffy/specs.nvim](https://github.com/edluffy/specs.nvim) | Hint cursor place when jump multiple lines |
 | [abecodes/tabout.nvim](https://github.com/abecodes/tabout.nvim) | Tabout between bracket |
 | [sindrets/diffview.nvim](https://github.com/sindrets/diffview.nvim) | Git diff view |
@@ -81,6 +84,7 @@
 | [glepnir/lspsaga.nvim](https://github.com/glepnir/lspsaga.nvim) | Better lsp function |
 | [ray-x/lsp_signature.nvim](https://github.com/ray-x/lsp_signature.nvim) | Show signature when completing function parameters |
 | [hrsh7th/nvim-cmp](https://github.com/hrsh7th/nvim-cmp) | Auto completion plugin for nvim |
+| [onsails/lspkind.nvim](https://github.com/onsails/lspkind.nvim) | VSCode-like pictograms for completion items |
 | [lukas-reineke/cmp-under-comparator](https://github.com/lukas-reineke/cmp-under-comparator) | more underline completion for `nvim-cmp` |
 | [saadparwaiz1/cmp_luasnip](https://github.com/saadparwaiz1/cmp_luasnip) | luasnip source for `nvim-cmp` |
 | [hrsh7th/cmp-nvim-lsp](https://github.com/hrsh7th/cmp-nvim-lsp) | lsp source for `nvim-cmp` |
@@ -93,8 +97,8 @@
 | [L3MON4D3/LuaSnip](https://github.com/L3MON4D3/LuaSnip) | snippets completion engine for `nvim-cmp` |
 | [rafamadriz/friendly-snippets](https://github.com/rafamadriz/friendly-snippets) | snippets source for `LusSnip` |
 | [windwp/nvim-autopairs](https://github.com/windwp/nvim-autopairs) | Completion pairs |
-| [github/copilot](https://github.com/github/copilot.vim) | `Copilot` neovim port |
-| [onsails/lspkind.nvim](https://github.com/onsails/lspkind.nvim) | Vscode-like pictograms for neovim lsp completion items  |
+| [zbirenbaum/copilot.lua](https://github.com/zbirenbaum/copilot.lua) | `Copilot` neovim port with pure lua implementation |
+| [zbirenbaum/copilot-cmp](https://github.com/zbirenbaum/copilot-cmp) | `Copilot` source for `nvim-cmp` |
 
 ## Lang
 
