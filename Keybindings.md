@@ -109,17 +109,16 @@ The default **leader** key is `<Space>`.
 |                   Restore last session                    |          `<leader>sr`          |
 |                    Delete last session                    |          `<leader>sd`          |
 |     Debug mode(supports c&cpp&rustgolang&python now)      |                                |
-|                    Debug continue(run)                    |       `<leader>dr`/`F6`        |
-|                     Debug disconnect                      |       `<leader>dd`/`F7`        |
-|                  Debug toggle breakpoint                  |       `<leader>db`/`F8`        |
-|                      Debug step into                      |       `<leader>di`/`F9`        |
-|                      Debug step out                       |       `<leader>do`/`F10`       |
-|                      Debug step over                      |       `<leader>dv`/`F11`       |
-|                      Debug run last                       |         `<leader>drl`          |
-|                    Debug run to cursor                    |         `<leader>drc`          |
-|            Debug set breakpoint with condition            |          `<leader>dB`          |
-|                   Debug list breakpoint                   |         `<leader>dbl`          |
-|                      Debug open repl                      |          `<leader>dl`          |
+|                    Debug continue(run)                    |               `F6`             |
+|                     Debug disconnect                      |               `F7`             |
+|                  Debug toggle breakpoint                  |               `F8`             |
+|                      Debug step into                      |               `F9`             |
+|                      Debug step out                       |               `F10`            |
+|                      Debug step over                      |               `F11`            |
+|                      Debug run last                       |          `<leader>dl`          |
+|                    Debug run to cursor                    |          `<leader>dc`          |
+|            Debug set breakpoint with condition            |          `<leader>db`          |
+|                      Debug open repl                      |          `<leader>do`          |
 |                      Git management                       |                                |
 |           open `lazygit` in current directory             |          `<leader>g`           |
 |                    Enter vim-fugitive                     |          `<leader>G`           |
