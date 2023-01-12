@@ -110,16 +110,16 @@ The default **leader** key is `<Space>`.
 |                    Delete last session                    |          `<leader>sd`          |
 |     Debug mode(supports c&cpp&rustgolang&python now)      |                                |
 |                    Debug continue(run)                    |       `<leader>dr`/`F6`        |
+|                     Debug disconnect                      |       `<leader>dd`/`F7         |
+|                  Debug toggle breakpoint                  |       `<leader>db`/`F8`        |
+|                      Debug step into                      |       `<leader>di`/`F9`        |
+|                      Debug step out                       |       `<leader>do`/`F10`       |
+|                      Debug step over                      |       `<leader>dv`/`F11`       |
 |                      Debug run last                       |         `<leader>drl`          |
 |                    Debug run to cursor                    |         `<leader>drc`          |
-|                  Debug toggle breakpoint                  |          `<leader>db`          |
 |            Debug set breakpoint with condition            |          `<leader>dB`          |
 |                   Debug list breakpoint                   |         `<leader>dbl`          |
 |                      Debug open repl                      |          `<leader>dl`          |
-|                      Debug step over                      |       `<leader>dv`/`F9`        |
-|                      Debug step into                      |       `<leader>di`/`F10`       |
-|                      Debug step out                       |       `<leader>do`/`F11`       |
-|                     Debug disconnect                      |          `<leader>dd`          |
 |                      Git management                       |                                |
 |           open `lazygit` in current directory             |          `<leader>g`           |
 |                    Enter vim-fugitive                     |          `<leader>G`           |
