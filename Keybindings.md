@@ -110,7 +110,7 @@ The default **leader** key is `<Space>`.
 |                    Delete last session                    |          `<leader>sd`          |
 |     Debug mode(supports c&cpp&rustgolang&python now)      |                                |
 |                    Debug continue(run)                    |       `<leader>dr`/`F6`        |
-|                     Debug disconnect                      |       `<leader>dd`/`F7         |
+|                     Debug disconnect                      |       `<leader>dd`/`F7`        |
 |                  Debug toggle breakpoint                  |       `<leader>db`/`F8`        |
 |                      Debug step into                      |       `<leader>di`/`F9`        |
 |                      Debug step out                       |       `<leader>do`/`F10`       |
