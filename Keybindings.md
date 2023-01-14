@@ -59,8 +59,8 @@ The default **leader** key is `<Space>`.
 |                   toggle lsp references                   |              `gR`              |
 |                    show signature help                    |              `gs`              |
 | show current function/variable's definition or references |              `gh`              |
-|       Request incoming calls from the language server     |          `<leader>ci`          |
-|       Request outcoming calls from the language server    |          `<leader>co`          |
+|       request incoming calls from the language server     |          `<leader>ci`          |
+|       request outcoming calls from the language server    |          `<leader>co`          |
 |                      show hover doc                       |              `K`               |
 |                     show code action                      |              `ga`              |
 |            code diagnostics of the current line           |          `<leader>sl`          |
