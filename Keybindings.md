@@ -60,7 +60,7 @@ The default **leader** key is `<Space>`.
 |                    show signature help                    |              `gs`              |
 | show current function/variable's definition or references |              `gh`              |
 |       request incoming calls from the language server     |          `<leader>ci`          |
-|       request outcoming calls from the language server    |          `<leader>co`          |
+|       request outgoing calls from the language server    |          `<leader>co`          |
 |                      show hover doc                       |              `K`               |
 |                     show code action                      |              `ga`              |
 |            code diagnostics of the current line           |          `<leader>sl`          |
