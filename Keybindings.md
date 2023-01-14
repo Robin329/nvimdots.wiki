@@ -1,6 +1,6 @@
 The default **leader** key is `<Space>`.
 
-|                          Effect                           |            shortcut            |
+|                          Effect                           |            Shortcut            |
 | :-------------------------------------------------------: | :----------------------------: |
 |              open vscode like command panel               |            `<C-p>`             |
 |                  sync config and compile                  |          `<leader>ps`          |
@@ -9,12 +9,12 @@ The default **leader** key is `<Space>`.
 |                    refresh nvim-tree                      |          `<leader>nr`          |
 |                       toggle tagbar                       |              `go`              |
 |                      toggle undotree                      |          `<leader>u`           |
-|                         Terminal                          |                                |
+|                       **Terminal**                        |                                |
 |                  open vertical terminal                   |       `<C-w>t` or `<F5>`       |
 |                toggle horizontal terminal                 |            `<C-\>`             |
 |                       quit terminal                       |            `<C-d>`             |
 |                 toggle floating terminal                  |            `<A-d>`             |
-|                     Buffer navigation                     |                                |
+|                   **Buffer navigation**                   |                                |
 |               pick buffer `n`(`n`means No)                |            `<A-n>`             |
 |                       right buffer                        |            `<A-j>`             |
 |                        left buffer                        |            `<A-k>`             |
@@ -28,7 +28,7 @@ The default **leader** key is `<Space>`.
 |                        navigate up                        |            `<C-k>`             |
 |                       navigate left                       |            `<C-h>`             |
 |                      navigate right                       |            `<C-l>`             |
-|                 Operaions in `nvim-tree`                  |                                |
+|               **Operaions in `nvim-tree`**                |                                |
 |                         new file                          |              `a`               |
 |                   remove file/directory                   |              `d`               |
 |                   rename file/directory                   |              `r`               |
@@ -59,19 +59,23 @@ The default **leader** key is `<Space>`.
 |                   toggle lsp references                   |              `gR`              |
 |                    show signature help                    |              `gs`              |
 | show current function/variable's definition or references |              `gh`              |
+|       Request incoming calls from the language server     |          `<leader>ci`          |
+|       Request outcoming calls from the language server    |          `<leader>co`          |
 |                      show hover doc                       |              `K`               |
 |                     show code action                      |              `ga`              |
+|            code diagnostics of the current line           |          `<leader>sl`          |
+|              code diagnostics under the cursor            |          `<leader>sc`          |
 |              toggle lsp document diagnostics              |          `<leader>td`          |
 |             toggle lsp workspace diagnostics              |          `<leader>tw`          |
 |                   toggle code quickfix                    |          `<leader>tq`          |
 |                    toggle code loclist                    |          `<leader>tl`          |
-|                    Navigate in snippet                    |                                |
+|                  **Navigate in snippet**                  |                                |
 |                   next snippet's block                    |            `<Tab>`             |
 |                   prev snippet's block                    |           `<S-Tab>`            |
-|              Navigate in quote or bracket                 |                                |
+|            **Navigate in quote or bracket**               |                                |
 |                    jump to quote end                      |            `<A-l>`             |
 |                   back to quote begin                     |            `<A-h>`             |
-|                      Code selection                       |                                |
+|                    **Code selection**                     |                                |
 |                   select block manually                   |              `vm`              |
 |                 select current `()` block                 |             `vab`              |
 |                 select current `{}` block                 |             `vaB`              |
@@ -79,10 +83,10 @@ The default **leader** key is `<Space>`.
 |             select current outer class block              |             `vac`              |
 |            select current inner function block            |             `vif`              |
 |             select current inner class block              |             `vic`              |
-|                        Code Snip Run                      |                                |
+|                      **Code-snip Run**                    |                                |
 |                   Snip run in `visual` mode               |           `<leader>r`          |
 |         Snip run for whole file in `normal` mode          |           `<leader>r`          |
-|                      Cursor movement                      |                                |
+|                    **Cursor movement**                    |                                |
 |                     jump to one line                      |    `<leader>j`/`<leader>k`     |
 |                       find one word                       |          `<leader>w`           |
 |                    find one character                     |          `<leader>c`           |
@@ -99,16 +103,16 @@ The default **leader** key is `<Space>`.
 |                   prev unstage git hunk                   |              `[g`              |
 |                   next code diagnostics                   |              `g]`              |
 |                   prev code diagnostics                   |              `g[`              |
-|                       Code comment                        |                                |
+|                     **Code comment**                      |                                |
 |                 toggle one line's comment                 |             `gcc`              |
 |              toggle selected lines' comment               | `<S-V>`, select area then `gc` |
-|                     Markdown preview                      |                                |
+|                   **Markdown preview**                    |                                |
 |                  toggle MarkdownPreView                   |            `<F12>`             |
-|                    Session management                     |                                |
+|                  **Session management**                   |                                |
 |                   Save current session                    |          `<leader>ss`          |
 |                   Restore last session                    |          `<leader>sr`          |
 |                    Delete last session                    |          `<leader>sd`          |
-|     Debug mode(supports c&cpp&rustgolang&python now)      |                                |
+|   **Debug mode(supports c&cpp&rustgolang&python now)**    |                                |
 |                    Debug continue(run)                    |               `F6`             |
 |                     Debug disconnect                      |               `F7`             |
 |                  Debug toggle breakpoint                  |               `F8`             |
@@ -119,7 +123,7 @@ The default **leader** key is `<Space>`.
 |                    Debug run to cursor                    |          `<leader>dc`          |
 |            Debug set breakpoint with condition            |          `<leader>db`          |
 |                      Debug open repl                      |          `<leader>do`          |
-|                      Git management                       |                                |
+|                    **Git management**                     |                                |
 |           open `lazygit` in current directory             |          `<leader>g`           |
 |                    Enter vim-fugitive                     |          `<leader>G`           |
 |                    Enter git diff view                    |          `<leader>D`           |
