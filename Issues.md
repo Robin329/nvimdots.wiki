@@ -17,7 +17,7 @@ first. Then LSP will autostart when you edit `.go` file next time.
 
 ## Disable `FormatOnSave` by default
 
-Set `local format_on_save = false` in `lua/modules/completion/formatting.lua`
+Set `settings["format_on_save"] = false` in `lua/core/settings.lua`
 
 ## Copilot setup.
 
