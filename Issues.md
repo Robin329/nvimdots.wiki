@@ -1,3 +1,5 @@
+**This page is not infrequently updated, so please also check issues opened and closed to find answer.**
+
 ## Clipboard for WSL2 users
 
 Please refer to [it](https://github.com/neovim/neovim/wiki/FAQ#how-to-use-the-windows-clipboard-from-wsl) and add `win32yank.exe` to your path.
