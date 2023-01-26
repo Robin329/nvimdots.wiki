@@ -67,7 +67,7 @@ return config
 
   3. Remove corresponding keymap if exists.
 
-  4. Press `<leader>ps` to recompile.
+  4. Press `<leader>px` to clean.
 
 - Modify keymap
 
@@ -89,12 +89,12 @@ return config
 
 - Switch color scheme
 
-  modify `lua/core/init.lua` [this line](https://github.com/ayamir/nvimdots/blob/7376570a2463cfaf8217b7a4f9be7e942e8c74b1/lua/core/init.lua#L157)
+  modify `lua/core/init.lua` [this line](https://github.com/ayamir/nvimdots/blob/0e71fbf8e37c8201929f00912a15dd985e71221f/lua/core/settings.lua#L21)
 
   `lualine`'s color scheme:
 
   1. check the scheme whether support `lualine` or not.
-  2. modify `lua/modules/ui/config.lua`'s `lualine` section: [this line](https://github.com/ayamir/nvimdots/blob/7376570a2463cfaf8217b7a4f9be7e942e8c74b1/lua/modules/ui/config.lua#L106)
+  2. modify `lua/modules/ui/config.lua`'s `lualine` section: [this line](https://github.com/ayamir/nvimdots/blob/0e71fbf8e37c8201929f00912a15dd985e71221f/lua/modules/ui/config.lua#L545)
 
 All of modified config will have effect after you restart `nvim`.
 
