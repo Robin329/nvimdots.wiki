@@ -39,7 +39,7 @@ local custom = {}
 local conf = require("modules.editor.user.config")
 
 custom["folke/todo-comments.nvim"] = {
-	opt = true,
+	lazy = true,
 	event = "BufRead",
 	config = conf.todo,
 }
@@ -96,22 +96,7 @@ return config
   1. check the scheme whether support `lualine` or not.
   2. modify `lua/modules/ui/config.lua`'s `lualine` section: [this line](https://github.com/ayamir/nvimdots/blob/7376570a2463cfaf8217b7a4f9be7e942e8c74b1/lua/modules/ui/config.lua#L106)
 
-You need to execute `PackerSync` or `PackerCompile` to compile the latest config if you modify the
-any config named by `config.lua` and `plugins.lua` in `lua` directory.
-
-Don't worry if you meet any error for your new config.
-
-The old compiled file called `bak_compiled.lua` is located in
-`$HOME/.local/share/nvim/site/lua` directory.
-
-If you just want to restore to old config:
-
-```shell
-cd $HOME/.local/share/nvim/site/lua
-cp ./bak_compiled.lua ./_compiled.lua
-```
-
-Then you can figure out what modification makes error.
+All of modified config will have effect after you restart `nvim`.
 
 ## Operation manual
 
