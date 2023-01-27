@@ -361,7 +361,7 @@ return config
 
 - Switch color scheme
 
-  modify `lua/core/init.lua` [this line](https://github.com/ayamir/nvimdots/blob/0e71fbf8e37c8201929f00912a15dd985e71221f/lua/core/settings.lua#L21)
+  modify `lua/core/settings.lua` [this line](https://github.com/ayamir/nvimdots/blob/0e71fbf8e37c8201929f00912a15dd985e71221f/lua/core/settings.lua#L21)
 
   `lualine`'s color scheme:
 
