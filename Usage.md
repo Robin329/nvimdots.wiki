@@ -23,7 +23,7 @@ directory.
 
 The plugin dependency diagram is as follows _(click to enlarge)_:
 
-![dep-diag](https://user-images.githubusercontent.com/50296129/215044312-6ffa60c4-4dcf-4b6a-a237-29f3f87e1db2.svg)
+[![dep-diag](https://user-images.githubusercontent.com/50296129/215044312-6ffa60c4-4dcf-4b6a-a237-29f3f87e1db2.svg)](https://user-images.githubusercontent.com/50296129/215044312-6ffa60c4-4dcf-4b6a-a237-29f3f87e1db2.svg)
 
 - Legend:
 
@@ -36,12 +36,16 @@ The plugin dependency diagram is as follows _(click to enlarge)_:
 │A│ ─  ─  ─  ─► │B│     Dashed line indicates "B depends on A, or A must be loaded before B"
 └─┘             └─┘
 
+* Neovim starts loading from `init`
+
 * Light blue circles are events
 
 * Dark blue circles are plugin names, where:
   * Octagons are optional plugins
 
 * Green circle is the language server's core plugin
+
+* Self-contained plugins will load themselves when needed
 ```
 
 <details>
