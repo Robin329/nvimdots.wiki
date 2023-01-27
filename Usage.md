@@ -372,10 +372,12 @@ All of modified config will have effect after you restart `nvim`.
 
 ## Global assets
 ### Palette
-This configuration provides a global unified palette. You may use `require("modules.utils").get_palette({ <color_name> = <hex_value> (optional) })` to get the global color palette. Specific colors may be overwritten in [`settings.lua`](https://github.com/ayamir/nvimdots/blob/d4d2aa7d8c833e4f20281957bebb28f05f71ff14/lua/core/settings.lua#L12-L17) or passing in as a function parameter. You will be prompted when using this function.
+This configuration provides a global unified palette. You may use `require("modules.utils").get_palette({ <color_name> = <hex_value> }?)` to get the global color palette. Specific colors may be overwritten in [`settings.lua`](https://github.com/ayamir/nvimdots/blob/d4d2aa7d8c833e4f20281957bebb28f05f71ff14/lua/core/settings.lua#L12-L17) or passing in as a function parameter. You will be prompted when using this function.
 
 The order of priority for modifying the palette is:
+```
 preset colors < global colors defined in `settings.lua` < incoming function parameters
+```
 
 All available colors can be found [here](https://github.com/ayamir/nvimdots/blob/d4d2aa7d8c833e4f20281957bebb28f05f71ff14/lua/modules/utils/init.lua#L3-L30). You can also explore implementation details in this file.
 
