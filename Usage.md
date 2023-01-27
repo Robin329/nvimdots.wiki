@@ -370,6 +370,20 @@ return config
 
 All of modified config will have effect after you restart `nvim`.
 
+## Global assets
+### Palette
+This configuration provides a global unified palette. You may use `require("modules.utils").get_palette({ <color_name> = <hex_value> (optional) })` to get the global color palette. Specific colors may be overwritten in [`settings.lua`](https://github.com/ayamir/nvimdots/blob/d4d2aa7d8c833e4f20281957bebb28f05f71ff14/lua/core/settings.lua#L12-L17) or passing in as a function parameter. You will be prompted when using this function.
+
+The order of priority for modifying the palette is:
+preset colors < global colors defined in `settings.lua` < incoming function parameters
+
+All available colors can be found [here](https://github.com/ayamir/nvimdots/blob/d4d2aa7d8c833e4f20281957bebb28f05f71ff14/lua/modules/utils/init.lua#L3-L30). You can also explore implementation details in this file.
+
+### Icons
+This configuration also provides a dedicated icon set. It can be accessed via `require("modules.ui.icons").get(category, add_space?)`. You will get parameter completion when typing.
+
+You can find the list of icons [here](https://github.com/ayamir/nvimdots/blob/main/lua/modules/ui/icons.lua).
+
 ## Operation manual
 
 + Find word
@@ -532,7 +546,9 @@ require("catppuccin.lib.highlighter").syntax({
 })
 ```
 
-> Note: custom highlights loaded using the `require("catppuccin.lib.highlighter").syntax()` function **won't** be pre-compiled. Unlike the `:highlight` command which can update a highlight group, this function completely replaces the definition. (`:h nvim_set_hl`)
+> **Note**: Custom highlights loaded using the `require("catppuccin.lib.highlighter").syntax()` function **won't** be pre-compiled.
+> 
+> Unlike the `:highlight` command which can update a highlight group, this function completely replaces the definition. (`:h nvim_set_hl`)
 
 #### Overwriting colors
 Colors can be overwritten using `color_overrides` starting from [this line](https://github.com/ayamir/nvimdots/blob/d4d2aa7d8c833e4f20281957bebb28f05f71ff14/lua/modules/ui/config.lua#L226), like so:
