@@ -1,7 +1,7 @@
 ## Internal relationship
 The plugin dependency diagram is as follows _(click to enlarge)_:
 
-[![dep-diag](https://user-images.githubusercontent.com/50296129/215044312-6ffa60c4-4dcf-4b6a-a237-29f3f87e1db2.svg)](https://user-images.githubusercontent.com/50296129/215044312-6ffa60c4-4dcf-4b6a-a237-29f3f87e1db2.svg)
+[![dep-diag](https://user-images.githubusercontent.com/50296129/215275066-7edfbd6a-d249-43ff-903f-55ee8ad0f3a6.svg)](https://user-images.githubusercontent.com/50296129/215275066-7edfbd6a-d249-43ff-903f-55ee8ad0f3a6.svg)
 
 - Legend:
 
@@ -38,6 +38,7 @@ digraph plugins_load_seq {
 	init -> start [color="0.649 0.701 0.701"];
 	init -> "self-contained" [color="0.649 0.701 0.701"];
 	start -> "catppuccin" [color="0.649 0.701 0.701"];
+	start -> "bigfile.nvim" [color="0.649 0.701 0.701"];
 
 	opt -> VeryLazy [color="0.619 0.714 0.714"];
 	opt -> BufNewFile [color="0.619 0.714 0.714"];
@@ -178,6 +179,7 @@ start [color="0.650 0.200 1.000"];
 "nord.nvim" [color="0.650 0.200 1.000"];
 "edge" [color="0.650 0.200 1.000"];
 "catppuccin" [color="0.650 0.200 1.000"];
+"bigfile.nvim" [color="0.650 0.200 1.000"];
 "nvim-notify" [color="0.650 0.200 1.000"];
 "lspsaga.nvim" [color="0.650 0.200 1.000"];
 "lsp_signature.nvim" [color="0.650 0.200 1.000"];
@@ -344,6 +346,7 @@ LspAttach [color="0.590 0.273 1.000"];
 | [sindrets/diffview.nvim](https://github.com/sindrets/diffview.nvim) | Git diff view |
 | [luukvbaal/stabilize.nvim](https://github.com/luukvbaal/stabilize.nvim) | Stabilize buffer content on window toggle events |
 | [ibhagwan/smartyank.nvim](https://github.com/ibhagwan/smartyank.nvim) | Provide tmux/OSC52 support |
+| [LunarVim/bigfile.nvim](https://github.com/LunarVim/bigfile.nvim) | Provide support for editing large files |
 
 ## Completion
 
