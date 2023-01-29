@@ -92,8 +92,8 @@ The default **leader** key is `<Space>`.
 |            select current inner function block            | `N` |             `vif`              |
 |             select current inner class block              | `N` |             `vic`              |
 |                      **Code-snip Run**                    |     |                                |
-|                       Code snip run                       | `V` |           `<leader>r`          |
-|         Snip run for whole file in `normal` mode          | `N` |           `<leader>r`          |
+|                 Snip run for selected area                | `V` |           `<leader>r`          |
+|                  Snip run for whole file                  | `N` |           `<leader>r`          |
 |                    **Cursor movement**                    |     |                                |
 |                     jump to one line                      | `N` |    `<leader>j`/`<leader>k`     |
 |                       find one word                       | `N` |          `<leader>w`           |
@@ -136,8 +136,8 @@ The default **leader** key is `<Space>`.
 |                    Enter vim-fugitive                     | `N` |          `<leader>G`           |
 |                    Enter git diff view                    | `N` |          `<leader>D`           |
 |                    Close git diff view                    | `N` |       `<leader><leader>D`      |
-|                        Stage hunk                         | `N`/`V` | `<leader>hs` |
-|                        Reset hunk                         | `N`/`V` | `<leader>hr` |
+|                        Stage hunk                         | `N`/`V` |      `<leader>hs`          |
+|                        Reset hunk                         | `N`/`V` |      `<leader>hr`          |
 |                      Undo stage hunk                      | `N` |          `<leader>hu`          |
 |                       Reset buffer                        | `N` |          `<leader>hR`          |
 |                       Preview hunk                        | `N` |          `<leader>hp`          |
