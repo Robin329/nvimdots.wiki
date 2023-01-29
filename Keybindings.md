@@ -3,17 +3,17 @@ The default **leader** key is `<Space>`.
 |                          Effect                           |            Shortcut            |
 | :-------------------------------------------------------: | :----------------------------: |
 |              open vscode like command panel               |            `<C-p>`             |
-|                  sync config and compile                  |          `<leader>ps`          |
-|                compile without plugins update             |          `<leader>pc`          |
+|                        sync plugins                       |          `<leader>ps`          |
+|                       clean plugins                       |          `<leader>px`          |
+|                    check plugins update                   |          `<leader>pc`          |
 |                     toggle nvim-tree                      |            `<C-n>`             |
 |                    refresh nvim-tree                      |          `<leader>nr`          |
-|                       toggle tagbar                       |              `go`              |
 |                      toggle undotree                      |          `<leader>u`           |
 |                       **Terminal**                        |                                |
-|                  open vertical terminal                   |       `<C-w>t` or `<F5>`       |
+|                toggle vertical terminal                   |        `<A-\>`/`<F5>`          |
 |                toggle horizontal terminal                 |            `<C-\>`             |
-|                       quit terminal                       |            `<C-d>`             |
 |                 toggle floating terminal                  |            `<A-d>`             |
+|                       quit terminal                       |            `<C-d>`             |
 |                   **Buffer navigation**                   |                                |
 |               pick buffer `n`(`n`means No)                |            `<A-n>`             |
 |                       right buffer                        |            `<A-j>`             |
@@ -41,9 +41,10 @@ The default **leader** key is `<Space>`.
 |   toggle hidden file/directory configured in nvim-tree    |              `I`               |
 |                                                           |                                |
 |               find file in recently opened                |          `<leader>fr`          |
+|             find keyword in current project               |          `<leader>fw`          |
+|               find file in current project                |          `<leader>ff`          |
 |               find buffer in opened buffers               |          `<leader>fb`          |
 |                   find file in history                    |          `<leader>fe`          |
-|            find file in current work directory            |          `<leader>ff`          |
 |            find directory recorded by `zoxide`            |          `<leader>fz`          |
 |                       find project                        |          `<leader>fp`          |
 |                        add project                        |    `<leader>fp`then`<C-A>`     |
@@ -51,20 +52,25 @@ The default **leader** key is `<Space>`.
 |                                                           |                                |
 |                    escape insert mode                     |              `jk`              |
 |           \[fold current\]/\[unfold collapsed\] block     |            `<S-Tab>`           |
-|                back to last cursor's place                |            `<C-O>`             |
+|                     **lspsaga.nvim**                      |                                |
+|                     show code action                      |              `ga`              |
 |                    preview definition                     |              `gd`              |
 |                    jump to definition                     |              `gD`              |
-|                       smart rename                        |              `gr`              |
-|                  toggle last diagnostics                  |              `gt`              |
-|                   toggle lsp references                   |              `gR`              |
+|                   toggle tagbar(outline)                  |              `go`              |
+|                 lsp rename in current file                |              `gr`              |
+|                  rename in current project                |              `gR`              |
 |                    show signature help                    |              `gs`              |
 | show current function/variable's definition or references |              `gh`              |
+|                   next code diagnostics                   |              `g]`              |
+|                   prev code diagnostics                   |              `g[`              |
 |       request incoming calls from the language server     |          `<leader>ci`          |
 |       request outgoing calls from the language server     |          `<leader>co`          |
 |                      show hover doc                       |              `K`               |
-|                     show code action                      |              `ga`              |
-|            code diagnostics of the current line           |          `<leader>sl`          |
 |              code diagnostics under the cursor            |          `<leader>sc`          |
+|            code diagnostics of the current line           |          `<leader>sl`          |
+|                     **trouble.nvim**                      |                                |
+|                  toggle last diagnostics                  |              `gt`              |
+|                   toggle lsp references                   |          `<leader>tr`          |
 |              toggle lsp document diagnostics              |          `<leader>td`          |
 |             toggle lsp workspace diagnostics              |          `<leader>tw`          |
 |                   toggle code quickfix                    |          `<leader>tq`          |
@@ -76,7 +82,7 @@ The default **leader** key is `<Space>`.
 |                    jump to quote end                      |            `<A-l>`             |
 |                   back to quote begin                     |            `<A-h>`             |
 |                    **Code selection**                     |                                |
-|                   select block manually                   |              `vm`              |
+|                   select block manually                   |             `vm`               |
 |                 select current `()` block                 |             `vab`              |
 |                 select current `{}` block                 |             `vaB`              |
 |            select current outer function block            |             `vaf`              |
@@ -101,8 +107,6 @@ The default **leader** key is `<Space>`.
 |                     prev function end                     |              `[]`              |
 |                   next unstage git hunk                   |              `]g`              |
 |                   prev unstage git hunk                   |              `[g`              |
-|                   next code diagnostics                   |              `g]`              |
-|                   prev code diagnostics                   |              `g[`              |
 |                     **Code comment**                      |                                |
 |                 toggle one line's comment                 |             `gcc`              |
 |              toggle selected lines' comment               | `<S-V>`, select area then `gc` |
@@ -134,6 +138,9 @@ The default **leader** key is `<Space>`.
 |                       Reset buffer                        |          `<leader>hR`          |
 |                       Preview hunk                        |          `<leader>hp`          |
 |                        Blame hunk                         |          `<leader>hb`          |
+| **Git Diff** | |
+| Open diff view | `<leader>D` |
+| Close diff view | `<leader><leader>D` |
 
 You can see more keybindings in `lua/core/mapping.lua` and `lua/keymap/init.lua`.
 
