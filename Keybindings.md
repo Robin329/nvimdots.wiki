@@ -66,7 +66,7 @@ The default **leader** key is `<Space>`.
 |                      show hover doc                       | `N` |              `K`               |
 |              code diagnostics under the cursor            | `N` |          `<leader>sc`          |
 |            code diagnostics of the current line           | `N` |          `<leader>sl`          |
-|             **Lsp operation by`trouble.nvim`**            |     |                                |
+|             **Lsp operations by`trouble.nvim`**           |     |                                |
 |                  toggle last diagnostics                  | `N` |              `gt`              |
 |                   toggle lsp references                   | `N` |          `<leader>tr`          |
 |              toggle lsp document diagnostics              | `N` |          `<leader>td`          |
