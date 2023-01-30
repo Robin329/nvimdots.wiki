@@ -70,11 +70,6 @@ You can use `tail ~/.cache/nvim/lsp.log` to check latest error info.
 3. Replace content of `dashboard.section.header.val` defined in `lua/modules/ui/config.lua` with your ascii image.
 4. Execute `PackerCompile` then restart neovim.
 
-## Stop auto change directory
-
-comment this line then restart nvim.
-https://github.com/ayamir/nvimdots/blob/main/lua/core/event.lua#L37
-
 ## Debug for c/cpp
 
 Make sure first use `g++` or `clang++` with `-g` flag to get executable `a.out` file.
