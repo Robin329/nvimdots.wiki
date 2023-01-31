@@ -4,9 +4,6 @@
 
 Please refer to [it](https://github.com/neovim/neovim/wiki/FAQ#how-to-use-the-windows-clipboard-from-wsl) and add `win32yank.exe` to your path.
 
-## Wrong configuration may invoke the dialog asking for deleting all plugins
-
-Input `n` and `<CR>`
 
 ## LSP servers don't autostart.
 
