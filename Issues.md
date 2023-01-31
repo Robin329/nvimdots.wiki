@@ -49,7 +49,7 @@ So you need add your snippets follow these steps:
 
 ## Sqlite on windows
 
-On windows system, sqlite.lua failed to load because of lack of sqlite3.dll. To solve this problem, one can add this line to the end of `lua/core/init.lua:
+On windows system, sqlite.lua failed to load because of lack of sqlite3.dll. To solve this problem, one can add this line to the end of `lua/core/init.lua`:
 ```lua
 vim.g.sqlite_clib_path = 'path/to/sqlite3.dll'
 ```
