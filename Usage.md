@@ -79,6 +79,15 @@ return config
 
     modify `lua/keymap/init.lua`
 
+  - Command breakdown
+
+    ```lua 
+        ┌─ sep     ┌── map_type
+     ["n|gb"] = map_cr("BufferLinePick"):with_noremap():with_silent(),
+       │  └── map_key          │              └── special     │
+       └──── map_mode          └── map_content                └── special (can be chained)
+    ```
+
 - Modify event defined by `autocmd`
 
   modify `lua/core/event.lua`
