@@ -47,7 +47,7 @@ fi
 
 Other GNU/Linux distros and macOS also need packages listed above, please ensure you installed all of them before you use this config.
 
-It's so appreciated that you can edit this wiki and add your distro's installation guide.
+It's so appreciated that you can edit this wiki and add your distro's installation guide!
 
 ### Optional packages
 Some languages require _parser generator_ support from the `tree-sitter` executable _(that is, `:TSInstallFromGrammar`)_. You should install the executable using your preferred package manager.
