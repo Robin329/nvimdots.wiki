@@ -1,7 +1,7 @@
 ## Internal relationship
 The plugin dependency diagram is as follows _(click to enlarge)_:
 
-[![dep-diag](https://user-images.githubusercontent.com/50296129/215275066-7edfbd6a-d249-43ff-903f-55ee8ad0f3a6.svg)](https://user-images.githubusercontent.com/50296129/215275066-7edfbd6a-d249-43ff-903f-55ee8ad0f3a6.svg)
+[![dep-diag](https://user-images.githubusercontent.com/50296129/216527025-738cbd09-ee40-45d6-8942-d3d74af8a97a.svg)](https://user-images.githubusercontent.com/50296129/216527025-738cbd09-ee40-45d6-8942-d3d74af8a97a.svg)
 
 - Legend:
 
@@ -51,8 +51,6 @@ digraph plugins_load_seq {
 	LspAttach -> InsertEnter [color="0.619 0.714 0.714"];
 
 	VeryLazy -> "accelerated-jk.nvim" [color="0.649 0.701 0.701"];
-	VeryLazy -> "copilot.lua" [color="0.649 0.701 0.701"];
-	"copilot.lua" -> "copilot-cmp" [color="0.649 0.701 0.701"];
 	VeryLazy -> "which-key.nvim" [color="0.649 0.701 0.701"];
 	VeryLazy -> "dressing.nvim" [color="0.649 0.701 0.701"];
 	VeryLazy -> "nvim-notify" [color="0.649 0.701 0.701"];
@@ -62,7 +60,7 @@ digraph plugins_load_seq {
 	BufNewFile -> "gitsigns.nvim" [color="0.649 0.701 0.701"];
 	"mason-lspconfig.nvim" -> "mason.nvim" [color="0.649 0.701 0.701" style="dashed"];
 	"mason-tool-installer.nvim" -> "mason.nvim" [color="0.649 0.701 0.701" style="dashed"];
-	"efmls-configs-nvim" -> "mason.nvim" [color="0.649 0.701 0.701" style="dashed"];
+	"efmls-configs-nvim" -> "mason.nvim" [color="0.649 0.701 0.701"];
 	"efmls-configs-nvim" -> "nvim-lspconfig" [color="0.649 0.701 0.701" style="dashed"];
 	BufNewFile -> "nvim-lspconfig" [color="0.649 0.701 0.701"];
 	BufNewFile -> "bufferline.nvim" [color="0.649 0.701 0.701"];
@@ -109,6 +107,8 @@ digraph plugins_load_seq {
 
 	InsertEnter -> "nvim-cmp" [color="0.649 0.701 0.701"];
 	InsertEnter -> "vim-cool" [color="0.649 0.701 0.701"];
+	InsertEnter -> "copilot.lua" [color="0.649 0.701 0.701"];
+	"copilot.lua" -> "copilot-cmp" [color="0.649 0.701 0.701"];
 	"lspkind.nvim" -> "nvim-cmp" [color="0.649 0.701 0.701" style="dashed"];
 	"LuaSnip" -> "cmp_luasnip" [color="0.649 0.701 0.701" style="dashed"];
 	"cmp-under-comparator" -> "nvim-cmp" [color="0.649 0.701 0.701" style="dashed"];
