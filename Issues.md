@@ -1,5 +1,9 @@
 **This page is not infrequently updated, so please also check issues opened and closed to find answer.**
 
+## Cannot load module 'libsqlite3' or similar issues on Windows
+
+To make sqlite work with lua, manually grab the dlls from [sqlite.org/download.html](https://www.sqlite.org/download.html) and replace `vim.g.sqlite_clib_path` with your path at the bottom of `lua/core/options.lua`.
+
 ## Clipboard for WSL2 users
 
 Please refer to [it](https://github.com/neovim/neovim/wiki/FAQ#how-to-use-the-windows-clipboard-from-wsl) and add `win32yank.exe` to your path.
