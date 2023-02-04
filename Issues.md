@@ -6,12 +6,12 @@ To make sqlite work with lua, manually grab the dlls from [sqlite.org/download.h
 
 ## Clipboard for WSL2 users
 
-Please refer to [it](https://github.com/neovim/neovim/wiki/FAQ#how-to-use-the-windows-clipboard-from-wsl) and add `win32yank.exe` to your path.
+Please refer to [the FAQ](https://github.com/neovim/neovim/wiki/FAQ#how-to-use-the-windows-clipboard-from-wsl) and add `win32yank.exe` to your path.
 
 
 ## LSP servers don't autostart.
 
-Please check [this](https://github.com/neovim/nvim-lspconfig/blob/master/doc/server_configurations.md) to make sure your directory can be detected as a working directory.
+Please check [this file](https://github.com/neovim/nvim-lspconfig/blob/master/doc/server_configurations.md) to make sure your directory can be detected as a working directory.
 
 For example (gopls):
 
@@ -47,14 +47,6 @@ So you need add your snippets follow these steps:
 3. Finally, check the new snippets!
 
 ![result](https://raw.githubusercontent.com/ayamir/blog-imgs/main/20211223170622.png)
-
-## Sqlite on windows
-
-On windows system, sqlite.lua failed to load because of lack of sqlite3.dll. To solve this problem, one can add this line to the end of `lua/core/init.lua`:
-```lua
-vim.g.sqlite_clib_path = 'path/to/sqlite3.dll'
-```
-+ NOTE: You can download precompiled sqlite from [here](https://www.sqlite.org/download.html)
 
 ## LSP server start failed
 
