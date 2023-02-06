@@ -36,13 +36,6 @@ nvm use 16
 
 # for neovim python module
 pip install neovim --user
-
-# install
-if command -v curl >/dev/null 2>&1; then
-    bash -c "$(curl -fsSL https://raw.githubusercontent.com/ayamir/nvimdots/HEAD/install/install.sh)"
-else
-    bash -c "$(wget -O- https://raw.githubusercontent.com/ayamir/nvimdots/HEAD/install/install.sh)"
-fi
 ```
 
 Other GNU/Linux distros and macOS also need packages listed above, please ensure you installed all of them before you use this config.
