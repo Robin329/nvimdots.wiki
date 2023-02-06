@@ -69,10 +69,16 @@ Make sure first use `g++` or `clang++` with `-g` flag to get executable `a.out` 
 
 ## Remove `nvimdots`
 
+For *nix:
+
 ```shell
 rm -rf ~/.config/nvim
 rm -rf ~/.local/share/nvim
 ```
+
+For Windows:
+
+Delete these two folders: `~\AppData\Local\nvim` and `~\AppData\Local\nvim-data`.
 
 ## Issues while using clangd (C/C++ LSP)
 
