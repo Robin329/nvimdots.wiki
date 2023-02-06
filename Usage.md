@@ -136,30 +136,30 @@ _(If you need help, feel free to open an issue.)_
 
 ### Switch color scheme
 
-- modify `lua/core/settings.lua` [this line](https://github.com/ayamir/nvimdots/blob/0e71fbf8e37c8201929f00912a15dd985e71221f/lua/core/settings.lua#L21)
+- modify `lua/core/settings.lua` [this line](https://github.com/ayamir/nvimdots/blob/6d814aad5455aa8d248ed6af7b56fc4e99e40f48/lua/core/settings.lua#L27)
 
 - `lualine`'s color scheme:
 
   1. check the scheme whether support `lualine` or not.
-  2. modify `configs/ui/lualine.lua`: [this line](https://github.com/ayamir/nvimdots/blob/0e71fbf8e37c8201929f00912a15dd985e71221f/lua/modules/ui/config.lua#L545)
+  2. modify `configs/ui/lualine.lua`: [this line](https://github.com/ayamir/nvimdots/blob/6d814aad5455aa8d248ed6af7b56fc4e99e40f48/lua/modules/configs/ui/lualine.lua#L107)
 
 All of modified config will have effect after you restart `nvim`.
 
 ## Global assets
 ### Palette
-This configuration provides a global unified palette. You may use `require("modules.utils").get_palette({ <color_name> = <hex_value> }?)` to get the global color palette. Specific colors may be overwritten in [`settings.lua`](https://github.com/ayamir/nvimdots/blob/d4d2aa7d8c833e4f20281957bebb28f05f71ff14/lua/core/settings.lua#L12-L17) or passing in as a function parameter. You will be prompted when using this function.
+This configuration provides a global unified palette. You may use `require("modules.utils").get_palette({ <color_name> = <hex_value> }?)` to get the global color palette. Specific colors may be overwritten in [`settings.lua`](https://github.com/ayamir/nvimdots/blob/6d814aad5455aa8d248ed6af7b56fc4e99e40f48/lua/core/settings.lua#L18-L23) or passing in as a function parameter. You will be prompted when using this function.
 
 The order of priority for modifying the palette is:
 ```
 preset colors < global colors defined in `settings.lua` < incoming function parameters
 ```
 
-All available colors can be found [here](https://github.com/ayamir/nvimdots/blob/d4d2aa7d8c833e4f20281957bebb28f05f71ff14/lua/modules/utils/init.lua#L3-L30). You can also explore implementation details in this file.
+All available colors can be found [here](https://github.com/ayamir/nvimdots/blob/6d814aad5455aa8d248ed6af7b56fc4e99e40f48/lua/modules/utils/init.lua#L3-L30). You can also explore implementation details in this file.
 
 ### Icons
 This configuration also provides a dedicated icon set. It can be accessed via `require("modules.utils.icons").get(category, add_space?)`. You will get parameter completion when typing.
 
-You can find the list of icons [here](https://github.com/ayamir/nvimdots/blob/main/lua/modules/ui/icons.lua).
+You can find the list of icons [here](https://github.com/ayamir/nvimdots/blob/main/lua/modules/utils/icons.lua).
 
 ## Operation manual
 
@@ -176,7 +176,7 @@ You can find the list of icons [here](https://github.com/ayamir/nvimdots/blob/ma
 > Catppuccin is a community-driven soothing pastel theme that aims to be the middle ground between low and high-contrast themes, providing a warm color palette with 26 eye-candy colors that are bright enough to be visible during the day, yet pale enough to be easy on your eyes throughout the night.
 
 ### Basic Usage
-Modify [these lines](https://github.com/ayamir/nvimdots/blob/d4d2aa7d8c833e4f20281957bebb28f05f71ff14/lua/modules/ui/config.lua#L138-L225). _(Note: This link might be slightly different from `HEAD`, but it can be used as a reference.)_ See detailed explanation of each option below.
+Modify [these lines](https://github.com/ayamir/nvimdots/blob/6d814aad5455aa8d248ed6af7b56fc4e99e40f48/lua/modules/configs/ui/catppuccin.lua#L2-L89). _(Note: This link might be slightly different from `HEAD`, but it can be used as a reference.)_ See detailed explanation of each option below.
 
 #### General
 These settings are unrelated to any group and are globally independent.
@@ -193,7 +193,7 @@ This setting manages the ability to dim **inactive** splits/windows/buffers.
 #### Styles
 Handles the style of general highlight groups _(see `:h highlight-args` for detailed explanation)_:
 -   `comments`: _(Table)_ changes the style of comments.
--   `functions`: _(Table)_ changes the style of functions  _(e.g., [`button`](https://github.com/ayamir/nvimdots/blob/d4d2aa7d8c833e4f20281957bebb28f05f71ff14/lua/modules/ui/config.lua#L30) in config)_.
+-   `functions`: _(Table)_ changes the style of functions  _(e.g., [`button`](https://github.com/ayamir/nvimdots/blob/6d814aad5455aa8d248ed6af7b56fc4e99e40f48/lua/modules/configs/ui/alpha.lua#L28) in config)_.
 -   `keywords`: _(Table)_ changes the style of keywords _(e.g., `local`)_.
 -   `strings`: _(Table)_ changes the style of strings.
 -   `variables`: _(Table)_ changes the style of variables.
@@ -211,7 +211,7 @@ These integrations allow catppuccin to set the theme of various plugins. To enab
 #### Using the auto-compile feature
 > Catppuccin is a highly customizable and configurable colorscheme. This does however come at the cost of complexity and execution time.
 
-Catppuccin can pre-compute the results of configuration and store the results in a compiled lua file. These pre-cached values are later used to set highlights. The cached file is stored at `vim.fn.stdpath("cache") .. "/catppuccin"` by default _(use `:lua print(vim.fn.stdpath("cache") .. "/catppuccin")` to see where it locates on your computer)_. You may change this behavior by modifying [this line](https://github.com/ayamir/nvimdots/blob/d4d2aa7d8c833e4f20281957bebb28f05f71ff14/lua/modules/ui/config.lua#L153).
+Catppuccin can pre-compute the results of configuration and store the results in a compiled lua file. These pre-cached values are later used to set highlights. The cached file is stored at `vim.fn.stdpath("cache") .. "/catppuccin"` by default _(use `:lua print(vim.fn.stdpath("cache") .. "/catppuccin")` to see where it locates on your computer)_. You may change this behavior by modifying [this line](https://github.com/ayamir/nvimdots/blob/6d814aad5455aa8d248ed6af7b56fc4e99e40f48/lua/modules/configs/ui/catppuccin.lua#L17).
 
 > **Note**: As of 7/10/2022, catppuccin should be able to automatically recompile when the setup table changed. You cannot disable this feature.
 
@@ -256,7 +256,7 @@ require("catppuccin").setup({
 })
 ```
 
-Per flavour highlight groups can be overwritten starting from [this line](https://github.com/ayamir/nvimdots/blob/d4d2aa7d8c833e4f20281957bebb28f05f71ff14/lua/modules/ui/config.lua#L257) like so:
+Per flavour highlight groups can be overwritten starting from [this line](https://github.com/ayamir/nvimdots/blob/6d814aad5455aa8d248ed6af7b56fc4e99e40f48/lua/modules/configs/ui/catppuccin.lua#L121) like so:
 
 ```lua
 highlight_overrides = {
@@ -328,7 +328,7 @@ require("catppuccin.lib.highlighter").syntax({
 > Unlike the `:highlight` command which can update a highlight group, this function completely replaces the definition. (`:h nvim_set_hl`)
 
 #### Overwriting colors
-Colors can be overwritten using `color_overrides` starting from [this line](https://github.com/ayamir/nvimdots/blob/d4d2aa7d8c833e4f20281957bebb28f05f71ff14/lua/modules/ui/config.lua#L226), like so:
+Colors can be overwritten using `color_overrides` starting from [this line](https://github.com/ayamir/nvimdots/blob/6d814aad5455aa8d248ed6af7b56fc4e99e40f48/lua/modules/configs/ui/catppuccin.lua#L90), like so:
 
 ```lua
 require("catppuccin").setup {
@@ -362,7 +362,7 @@ require('catppuccin').compile() -- Create/update the compile files
 ```
 
 ##### Post-install/update hooks
-- You may add `:CatppuccinCompile` to post-install/update hooks [here](https://github.com/ayamir/nvimdots/blob/d4d2aa7d8c833e4f20281957bebb28f05f71ff14/lua/modules/ui/plugins.lua#L12-L16), like so:
+- You may add `:CatppuccinCompile` to post-install/update hooks [here](https://github.com/ayamir/nvimdots/blob/bf80e8eb74d8132642fd36dd7e30a4ebec492226/lua/modules/plugins/ui.lua#L13-L17), like so:
 ```lua
 ui["catppuccin/nvim"] = {
 	lazy = false,
