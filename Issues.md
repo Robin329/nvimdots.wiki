@@ -30,7 +30,7 @@ Then use `CopilotAuth` command to setup.
 
 ## Add snippets
 
-I just copy `friendly-snippets`'s `package.json` to `my-snippets` directory.
+I just copy `friendly-snippets`'s `package.json` to `snips` directory.
 
 So you need add your snippets follow these steps:
 
