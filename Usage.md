@@ -141,7 +141,7 @@ _(If you need help, feel free to open an issue.)_
 - `lualine`'s color scheme:
 
   1. check the scheme whether support `lualine` or not.
-  2. modify `lua/modules/ui/config.lua`'s `lualine` section: [this line](https://github.com/ayamir/nvimdots/blob/0e71fbf8e37c8201929f00912a15dd985e71221f/lua/modules/ui/config.lua#L545)
+  2. modify `configs/ui/lualine.lua`: [this line](https://github.com/ayamir/nvimdots/blob/0e71fbf8e37c8201929f00912a15dd985e71221f/lua/modules/ui/config.lua#L545)
 
 All of modified config will have effect after you restart `nvim`.
 
