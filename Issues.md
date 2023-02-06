@@ -26,7 +26,7 @@ Set `settings["format_on_save"] = false` in `lua/core/settings.lua`
 
 Make sure your github account is signed up for [copilot](https://copilot.github.com/).
 
-Then use `CopilotAuth` command to setup.
+Then use `Copilot auth` command to setup.
 
 ## Add snippets
 
