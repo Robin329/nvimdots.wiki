@@ -1,4 +1,4 @@
-**This page is not infrequently updated, so please also check issues opened and closed to find answer.**
+**This page is not frequently updated, so please also check issues opened and closed to find answer.**
 
 ## Cannot load module 'libsqlite3' or similar issues on Windows
 
