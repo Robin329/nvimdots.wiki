@@ -19,7 +19,7 @@ directory.
 
     - `utils/init.lua` contains utility functions used by plugins. See below for details.
 
-    - **{Scope} definition**
+    - **{scope} definition**
 
       - `completion` contains plugins about code completion.
 
@@ -30,6 +30,8 @@ directory.
       - `tool` contains plugins using external tools and change the default layout which provides new ability to `Neovim`.
 
       - `ui` contains plugins render the interface without any actions after user fires `Neovim`.
+      
+      - `custom` contains plugins user's own plugins.
 
 - The `modules` default file tree is as follows:
 ```console
@@ -41,13 +43,15 @@ init.lua
            │   ├── editor.lua
            │   ├── lang.lua
            │   ├── tool.lua
-           │   └── ui.lua
+           │   ├── ui.lua
+           │   └── custom.lua
            ├── configs/
            │   ├── completion/
            │   ├── editor/
            │   ├── lang/
            │   ├── tool/
-           │   └── ui/
+           │   ├── ui/
+           │   └── custom/
            └── utils/
                ├── icons.lua
                └── init.lua
