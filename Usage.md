@@ -30,8 +30,6 @@ directory.
       - `tool` contains plugins using external tools and change the default layout which provides new ability to `Neovim`.
 
       - `ui` contains plugins render the interface without any actions after user fires `Neovim`.
-      
-      - `custom` contains plugins user's own plugins.
 
 - The `modules` default file tree is as follows:
 ```console
@@ -43,15 +41,13 @@ init.lua
            │   ├── editor.lua
            │   ├── lang.lua
            │   ├── tool.lua
-           │   ├── ui.lua
-           │   └── custom.lua
+           │   └── ui.lua
            ├── configs/
            │   ├── completion/
            │   ├── editor/
            │   ├── lang/
            │   ├── tool/
-           │   ├── ui/
-           │   └── custom/
+           │   └── ui/
            └── utils/
                ├── icons.lua
                └── init.lua
