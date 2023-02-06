@@ -11,7 +11,7 @@ Host github
     IdentityFile ~/.ssh/id_rsa.pub # your SSH public key file
 ```
 
-## Neovim base installation for archlinux
+## Required packages installation for archlinux
 
 ```shell
 # lazygit required by tui git operations
