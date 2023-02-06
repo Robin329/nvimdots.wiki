@@ -60,7 +60,7 @@ You can use `tail ~/.cache/nvim/lsp.log` to check latest error info.
 
 1. Prepare your original image.
 2. Use [ascii-image-converter](https://github.com/TheZoraiz/ascii-image-converter) convert it to ascii image.
-3. Replace content of `dashboard.section.header.val` defined in `lua/modules/ui/config.lua` with your ascii image.
+3. Replace content of `dashboard.section.header.val` defined in `lua/modules/configs/ui/alpha.lua` with your ascii image.
 4. Resatrt `nvim`.
 
 ## Debug for c/cpp
