@@ -73,3 +73,85 @@ Make sure first use `g++` or `clang++` with `-g` flag to get executable `a.out` 
 rm -rf ~/.config/nvim
 rm -rf ~/.local/share/nvim
 ```
+
+## Issues while using clangd (C/C++ LSP)
+
+Make sure to have the following tool available in `$PATH`
+- clang++
+- clang
+- gcc
+- g++
+
+### MacOS/Unix
+
+For MacOS users, this can often be achieved by installing LLVM (it comes with the whole suite):
+
+```shell
+brew install llvm
+```
+
+If you are using nix-darwin, then add `pkgs.llvm` to `environment.systemPackages`:
+
+<details>
+
+<summary>Example <code>darwin-configuration.nix</code></summary>
+
+<br>
+
+```nix
+{ config, pkgs, lib, ... }:
+
+let
+  inherit (pkgs) callPackage fetchFromGitHub;
+  inherit (builtins) fetchTarball;
+
+  homeDir = builtins.getEnv "HOME";
+
+in
+{
+  # auto gc
+  nix = {
+    gc = {
+      automatic = true;
+      options = "--max-freed $((25 * 1024**3 - 1024 * $(df -P -k /nix/store | tail -n 1 | awk '{ print $4 }')))";
+    };
+    package = pkgs.nixUnstable;
+
+    # enable flake and experimental command
+    extraOptions = ''
+      auto-optimise-store = true
+      experimental-features = nix-command flakes
+      keep-outputs = true
+      keep-derivations = true
+      trusted-users = root ${username}
+    '' + lib.optionalString (pkgs.system == "aarch64-darwin") ''
+      extra-platforms = x86_64-darwin aarch64-darwin
+    '';
+  };
+
+  environment = {
+    systemPackages = with pkgs; [
+    llvmPackages
+    ];
+
+    # add shell installed by nix to /etc/shells
+    shells = with pkgs; [
+      zsh
+    ];
+
+    # Setup environment variables to pass to zshrc
+    variables = {
+      PATH = "${pkgs.llvmPackages.out}/bin:$PATH";
+    };
+  };
+
+  services = {
+    # Auto upgrade nix package and the daemon service.
+    nix-daemon.enable = true;
+  };
+
+}
+
+```
+
+</details>
