@@ -93,7 +93,7 @@ npm i -g vscode-html-languageserver-bin
 
 - For [efm-langserver](https://github.com/mattn/efm-langserver), you need to install itself and format/lint tools manually.
 
-All of format/lint tools is configured [here](https://github.com/ayamir/nvimdots/blob/main/lua/modules/completion/lsp.lua#L265).
+All of format/lint tools is configured [here](https://github.com/ayamir/nvimdots/blob/main/lua/modules/configs/completion/lsp.lua#L127).
 You can use `:MasonInstall` to install them easily.
 
 + `:MasonInstall efm` for `efm`
