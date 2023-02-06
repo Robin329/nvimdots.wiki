@@ -128,17 +128,17 @@ _(If you need help, feel free to open an issue.)_
 
 ### Modify event defined by `autocmd`
 
-  modify `lua/core/event.lua`
+- modify `lua/core/event.lua`
 
 ### Modify vanilla nvim's options
 
-  modify `lua/core/options.lua`
+- modify `lua/core/options.lua`
 
 ### Switch color scheme
 
-  modify `lua/core/settings.lua` [this line](https://github.com/ayamir/nvimdots/blob/0e71fbf8e37c8201929f00912a15dd985e71221f/lua/core/settings.lua#L21)
+- modify `lua/core/settings.lua` [this line](https://github.com/ayamir/nvimdots/blob/0e71fbf8e37c8201929f00912a15dd985e71221f/lua/core/settings.lua#L21)
 
-  `lualine`'s color scheme:
+- `lualine`'s color scheme:
 
   1. check the scheme whether support `lualine` or not.
   2. modify `lua/modules/ui/config.lua`'s `lualine` section: [this line](https://github.com/ayamir/nvimdots/blob/0e71fbf8e37c8201929f00912a15dd985e71221f/lua/modules/ui/config.lua#L545)
@@ -157,7 +157,7 @@ preset colors < global colors defined in `settings.lua` < incoming function para
 All available colors can be found [here](https://github.com/ayamir/nvimdots/blob/d4d2aa7d8c833e4f20281957bebb28f05f71ff14/lua/modules/utils/init.lua#L3-L30). You can also explore implementation details in this file.
 
 ### Icons
-This configuration also provides a dedicated icon set. It can be accessed via `require("modules.ui.icons").get(category, add_space?)`. You will get parameter completion when typing.
+This configuration also provides a dedicated icon set. It can be accessed via `require("modules.utils.icons").get(category, add_space?)`. You will get parameter completion when typing.
 
 You can find the list of icons [here](https://github.com/ayamir/nvimdots/blob/main/lua/modules/ui/icons.lua).
 
