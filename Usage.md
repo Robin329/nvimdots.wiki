@@ -59,7 +59,7 @@ init.lua
 
 ### Add a new plugin
 
-1. make a sub-directory called `user` under `configs/` and a file called `user.lua` under `plugins/`. `user.lua` should contain the following initial content:
+1. make a sub-directory called `custom` under `configs/` and a file called `custom.lua` under `plugins/`. `custom.lua` should contain the following initial content:
 ```lua
 local custom = {}
 
@@ -68,26 +68,26 @@ return custom
 
 2. add this new plugin following the format that other plugins are configured in `plugins/` and `configs/`. Specifically:
 
-    - Add a new entry in `plugins/user.lua` _(See below for an example)_
+    - Add a new entry in `plugins/custom.lua` _(See below for an example)_
 
-    - Create a new `.lua` file with plugin name as the filename under `configs/user/` _(can be slightly different, as long as it can be understood by you)_.
+    - Create a new `.lua` file with plugin name as the filename under `configs/custom/` _(can be slightly different, as long as it can be understood by you)_.
 
 Here is a example:
 
-- `lua/modules/plugins/user.lua`
+- `lua/modules/plugins/custom.lua`
 ```lua
 local custom = {}
 
 custom["folke/todo-comments.nvim"] = {
 	lazy = true,
 	event = "BufRead",
-	config = require("user.todo-comments"), -- Require that config
+	config = require("custom.todo-comments"), -- Require that config
 }
 
 return custom
 ```
 
-- `lua/modules/configs/user/todo-comments.lua`
+- `lua/modules/configs/custom/todo-comments.lua`
 ```lua
 return function() -- This file MUST return a function accepting no parameter and has no return value
 	require("todo-comments").setup()
@@ -98,7 +98,7 @@ _(If you need help, feel free to open an issue.)_
 
 ### Remove a plugin
 
-1. Determine this plugin belongs to what scope (\[user\], completion, editor, lang, tools,
+1. Determine this plugin belongs to what scope (\[custom\], completion, editor, lang, tools,
      ui).
 
 2. Remove its config located in corresponding `plugins/<scope>.lua` and `configs/<scope>/<plugin-name>.lua`.
