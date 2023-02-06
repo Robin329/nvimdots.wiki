@@ -9,67 +9,105 @@ directory.
 
   - `keymap` directory contains keybindings of plugins.
 
-  - `modules` directory contains 5 parts.
+  - `modules` directory contains three main subfolders.
 
-    - `completion` directory contains code completion's configuration.
+    - `plugins/{scope}.lua` contains plugins within the scope.
 
-    - `editor` directory contains plugins' configuration about editing.
+    - `configs/{scope}/` folder contains plugin settings according to the scope.
 
-    - `lang` directory contains plugins' configuration about specific language.
+    - `utils/icons.lua` contains icons used for plugin settings. See below for details.
 
-    - `tools` directory contains telescope and its extensions' configuration.
+    - `utils/init.lua` contains utility functions used by plugins. See below for details.
 
-    - `ui` directory contains plugins' configuration about ui.
+    - **{Scope} definition**
+
+      - `completion` contains plugins about code completion.
+
+      - `editor` contains plugins which improve the default ability of vinilla `Neovim`.
+
+      - `lang` contains plugins relates to certain programming language.
+
+      - `tool` contains plugins using external tools and change the default layout which provides new ability to `Neovim`.
+
+      - `ui` contains plugins render the interface without any actions after user fires `Neovim`.
+
+- The `modules` default file tree is as follows:
+```console
+init.lua
+   └── lua/
+       └── modules/
+           ├── plugins/
+           │   ├── completion.lua
+           │   ├── editor.lua
+           │   ├── lang.lua
+           │   ├── tool.lua
+           │   └── ui.lua
+           ├── configs/
+           │   ├── completion/
+           │   ├── editor/
+           │   ├── lang/
+           │   ├── tool/
+           │   └── ui/
+           └── utils/
+               ├── icons.lua
+               └── init.lua
+```
 
 ## How to customize
 
-- Add new plugin
+**Note:** `lua/modules/configs` is in the search path of `require`. So instead of requiring `modules.configs.completion.lsp` you should use `completion.lsp` instead.
 
-    1. determine this plugin belongs to what kind(completion, editor, lang, tools, ui).
+### Add a new plugin
 
-    2. make a sub-directory called `user` under corresponding modules.
-
-    3. create `plugins.lua` and `config.lua` in `user` dir.
-
-    4. add new plugin follow the format that other plugins are configured in `plugins.lua` and `config.lua`. If you need help, feel free to open issue. Here is a example:
-
-`lua/modules/editor/user/plugins.lua`
+1. make a sub-directory called `user` under `configs/` and a file called `user.lua` under `plugins/`. `user.lua` should contain the following initial content:
 ```lua
 local custom = {}
-local conf = require("modules.editor.user.config")
+
+return custom
+```
+
+2. add this new plugin following the format that other plugins are configured in `plugins/` and `configs/`. Specifically:
+
+    - Add a new entry in `plugins/user.lua` _(See below for an example)_
+
+    - Create a new `.lua` file with plugin name as the filename under `configs/user/` _(can be slightly different, as long as it can be understood by you)_.
+
+Here is a example:
+
+- `lua/modules/plugins/user.lua`
+```lua
+local custom = {}
 
 custom["folke/todo-comments.nvim"] = {
 	lazy = true,
 	event = "BufRead",
-	config = conf.todo,
+	config = require("user.todo-comments"), -- Require that config
 }
 
 return custom
 ```
 
-`lua/modules/editor/user/config.lua`
+- `lua/modules/configs/user/todo-comments.lua`
 ```lua
-local config = {}
-
-function config.todo()
+return function() -- This file MUST return a function accepting no parameter and has no return value
 	require("todo-comments").setup()
 end
-
-return config
 ```
 
-- Remove plugin
+_(If you need help, feel free to open an issue.)_
 
-  1. Determine this plugin belongs to what kind(completion, editor, lang, tools,
+### Remove a plugin
+
+1. Determine this plugin belongs to what scope (completion, editor, lang, tools,
      ui).
 
-  2. Remove its config located in corresponding `plugins.lua` and `config.lua`.
+2. Remove its config located in corresponding `plugins/<scope>.lua` and `configs/<scope>/<plugin-name>.lua`.
 
-  3. Remove corresponding keymap if exists.
+3. Remove corresponding keymap if exists.
 
-  4. Press `<leader>px` to clean.
+4. Press `<leader>px` to clean.
 
-- Modify keymap
+### Modify keymap
 
   - For vanilla nvim's keymap
 
@@ -88,15 +126,15 @@ return config
        └──── map_mode          └── map_content                └── special (can be chained)
     ```
 
-- Modify event defined by `autocmd`
+### Modify event defined by `autocmd`
 
   modify `lua/core/event.lua`
 
-- Modify vanilla nvim's options
+### Modify vanilla nvim's options
 
   modify `lua/core/options.lua`
 
-- Switch color scheme
+### Switch color scheme
 
   modify `lua/core/settings.lua` [this line](https://github.com/ayamir/nvimdots/blob/0e71fbf8e37c8201929f00912a15dd985e71221f/lua/core/settings.lua#L21)
 
