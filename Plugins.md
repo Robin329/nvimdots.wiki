@@ -303,7 +303,7 @@ LspAttach [color="0.590 0.273 1.000"];
 
 #### editor
 
-- **[rainbowhxch/accelerated-jk.nvim](https://github.com/rainbowhxch/accelerated-jk.nvim)**](https://github.com/rainbowhxch/accelerated-jk.nvim): accelerated `j`/`k`  
+- **[rainbowhxch/accelerated-jk.nvim](https://github.com/rainbowhxch/accelerated-jk.nvim)**: accelerated `j`/`k`  
 - **[rmagatti/auto-session](https://github.com/rmagatti/auto-session)**: session management  
 - **[max397574/better-escape.nvim](https://github.com/max397574/better-escape.nvim)**: replace `esc` with `jk`  
 - **[LunarVim/bigfile.nvim](https://github.com/LunarVim/bigfile.nvim)**: provide support for editing large files  
