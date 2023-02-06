@@ -273,24 +273,33 @@ LspAttach [color="0.590 0.273 1.000"];
 ```
 </details>
 
-## UI
+## Scopes
 
-|        Name       |          Effect          |
-| :--------------------: | :-----------------: |
-| [kyazdani42/nvim-web-devicons](https://github.com/kyazdani42/nvim-web-devicons) | Provide icons |
-| [shaunsingh/nord.nvim](https://github.com/shaunsingh/nord.nvim) | nord theme |
-| [sainnhe/edge](https://github.com/sainnhe/edge) | My light/dark theme |
-| [catppuccin/nvim](https://github.com/catppuccin/nvim) | A soothing pastel dark theme |
-| [zbirenbaum/neodim](https://github.com/zbirenbaum/neodim) | Dimming the unused symbols |
-| [rcarriga/nvim-notify](https://github.com/rcarriga/nvim-notify) | notify with animation |
-| [hoob3rt/lualine.nvim](https://github.com/hoob3rt/lualine.nvim) | Minimal, fast but customizable line |
-| [goolord/alpha-nvim](https://github.com/goolord/alpha-nvim) | Dashboard for Neovim |
-| [kyazdani42/nvim-tree.lua](https://github.com/kyazdani42/nvim-tree.lua) | Replacement of `Nerdtree` |
-| [lewis6991/gitsigns.nvim](https://github.com/lewis6991/gitsigns.nvim) | Show git status in nvim |
-| [lukas-reineke/indent-blankline.nvim](https://github.com/lukas-reineke/indent-blankline.nvim) | Show indent with different level |
-| [akinsho/bufferline.nvim](https://github.com/akinsho/bufferline.nvim) | Tab and buffer management |
-| [dstein64/nvim-scrollview](https://github.com/dstein64/nvim-scrollview) | scrollable scrollbar |
-| [j-hui/fidget.nvim](https://github.com/j-hui/fidget.nvim) | Show lsp real-time status |
+#### Completion
+
+- [**neovim/nvim-lspconfig**](https://github.com/neovim/nvim-lspconfig): Neovim's native LSP configuration  
+	- [**creativenull/efmls-configs-nvim**](https://github.com/creativenull/efmls-configs-nvim): `efm-langserver` config set  
+	- [**williamboman/mason.nvim**](https://github.com/williamboman/mason.nvim):  package manager for LSP, DAP servers, linters and formatters  
+	- [**williamboman/mason-lspconfig.nvim**](https://github.com/williamboman/mason-lspconfig.nvim): using `nvim-lspconfig` with `mason.nvim`  
+	- [**WhoIsSethDaniel/mason-tool-installer.nvim**](https://github.com/WhoIsSethDaniel/mason-tool-installer.nvim): install and upgrade third party tools automatically  
+	- [**glepnir/lspsaga.nvim**](https://github.com/glepnir/lspsaga.nvim): better LSP functions  
+	- [**ray-x/lsp_signature.nvim**](https://github.com/ray-x/lsp_signature.nvim): show signature when completing function parameters  
+- [**hrsh7th/nvim-cmp**](https://github.com/hrsh7th/nvim-cmp): auto completion plugin for Neovim  
+	- [**L3MON4D3/LuaSnip**](https://github.com/L3MON4D3/LuaSnip): snippets completion engine for `nvim-cmp`  
+		- [**rafamadriz/friendly-snippets**](https://github.com/rafamadriz/friendly-snippets): snippets source for `LusSnip`  
+	- [**onsails/lspkind.nvim**](https://github.com/onsails/lspkind.nvim): VSCode-like pictograms for completion items  
+	- [**lukas-reineke/cmp-under-comparator**](https://github.com/lukas-reineke/cmp-under-comparator): better completion sorting for underline items in `nvim-cmp`  
+	- [**saadparwaiz1/cmp_luasnip**](https://github.com/saadparwaiz1/cmp_luasnip): luasnip source for `nvim-cmp`  
+	- [**hrsh7th/cmp-nvim-lsp**](https://github.com/hrsh7th/cmp-nvim-lsp): lsp source for `nvim-cmp`  
+	- [**hrsh7th/cmp-nvim-lua**](https://github.com/hrsh7th/cmp-nvim-lua): lua source for `nvim-cmp`  
+	- [**andersevenrud/cmp-tmux**](https://github.com/andersevenrud/compe-tmux): tmux source for `nvim-cmp`  
+	- [**hrsh7th/cmp-path**](https://github.com/hrsh7th/cmp-path): path source for `nvim-cmp`  
+	- [**f3fora/cmp-spell**](https://github.com/f3fora/cmp-spell): spell source for `nvim-cmp`  
+	- [**hrsh7th/cmp-buffer**](https://github.com/hrsh7th/cmp-buffer): buffer source for `nvim-cmp`  
+	- [**kdheepak/cmp-latex-symbols**](https://github.com/kdheepak/cmp-latex-symbols): latex symbols source for `nvim-cmp`  
+	- [**windwp/nvim-autopairs**](https://github.com/windwp/nvim-autopairs): pairs autocompletion  
+- [**zbirenbaum/copilot.lua**](https://github.com/zbirenbaum/copilot.lua): lua port of `copilot.vim`  
+	- [**zbirenbaum/copilot-cmp**](https://github.com/zbirenbaum/copilot-cmp): copilot source for `nvim-cmp`  
 
 ## Tools
 
