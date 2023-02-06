@@ -275,7 +275,7 @@ LspAttach [color="0.590 0.273 1.000"];
 
 ## Scopes
 
-#### Completion
+#### completion
 
 - **[neovim/nvim-lspconfig](https://github.com/neovim/nvim-lspconfig)**: Neovim's native LSP configuration  
 	- **[creativenull/efmls-configs-nvim](https://github.com/creativenull/efmls-configs-nvim)**: `efm-langserver` config set  
@@ -301,7 +301,7 @@ LspAttach [color="0.590 0.273 1.000"];
 - **[zbirenbaum/copilot.lua](https://github.com/zbirenbaum/copilot.lua)**: lua port of `copilot.vim`  
 	- **[zbirenbaum/copilot-cmp](https://github.com/zbirenbaum/copilot-cmp)**: copilot source for `nvim-cmp`
 
-#### Editor
+#### editor
 
 - **[rainbowhxch/accelerated-jk.nvim](https://github.com/rainbowhxch/accelerated-jk.nvim)**](https://github.com/rainbowhxch/accelerated-jk.nvim): accelerated `j`/`k`  
 - **[rmagatti/auto-session](https://github.com/rmagatti/auto-session)**: session management  
