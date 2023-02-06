@@ -98,7 +98,7 @@ _(If you need help, feel free to open an issue.)_
 
 ### Remove a plugin
 
-1. Determine this plugin belongs to what scope (completion, editor, lang, tools,
+1. Determine this plugin belongs to what scope (\[user\], completion, editor, lang, tools,
      ui).
 
 2. Remove its config located in corresponding `plugins/<scope>.lua` and `configs/<scope>/<plugin-name>.lua`.
