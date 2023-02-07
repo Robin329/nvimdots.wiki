@@ -72,7 +72,7 @@ return custom
 
     - Create a new `.lua` file with plugin name as the filename under `configs/custom/` _(can be slightly different, as long as it can be understood by you)_.
 
-Here is a example:
+Here is an example:
 
 - `lua/modules/plugins/custom.lua`
 ```lua
