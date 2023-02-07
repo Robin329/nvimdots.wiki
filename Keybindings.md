@@ -44,6 +44,7 @@ The default **leader** key is `<Space>`.
 |             find keyword in current project               | `N` |          `<leader>fw`          |
 |               find file in current project                | `N` |          `<leader>ff`          |
 |               find buffer in opened buffers               | `N` |          `<leader>fb`          |
+|       search for the string under cursor in cwd           | `N` |          `<leader>fs`          |
 |                   find file in history                    | `N` |          `<leader>fe`          |
 |            find directory recorded by `zoxide`            | `N` |          `<leader>fz`          |
 |                       find project                        | `N` |          `<leader>fp`          |
