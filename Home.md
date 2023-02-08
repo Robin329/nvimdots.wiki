@@ -22,5 +22,11 @@ Refer to [Keybindings](https://github.com/ayamir/nvimdots/wiki/Keybindings).
 
 Refer to [Issues](https://github.com/ayamir/nvimdots/wiki/Issues).
 
+## Knowledge Garden
+
+Refer to [Knowledge Garden](https://github.com/ayamir/nvimdots/wiki/Knowledge-Garden)
+
+<br/>
+
 Thanks for using!
 
