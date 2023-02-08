@@ -1,4 +1,5 @@
 > This wiki page lists all educational good issues.
+---
 
 ###  🤿 Deep dive into Neovim
 - [`<C-v>` freezes nvim when pasting a large number of texts](https://github.com/ayamir/nvimdots/issues/489#issuecomment-1420941573
