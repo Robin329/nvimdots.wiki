@@ -15,4 +15,4 @@
 <br/>
 
 ### 🪵 Tree-sitter-related issues
-- [Treesitter highlights broken due to `query: invalid node type`]()
+- [Treesitter highlights broken due to `query: invalid node type`](https://github.com/ayamir/nvimdots/issues/393)
