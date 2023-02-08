@@ -1,1 +1,17 @@
 > This wiki page lists all educational good issues.
+
+###  🤿 Deep dive into Neovim
+- [`<C-v>` freezes nvim when pasting a large number of texts](https://github.com/ayamir/nvimdots/issues/489#issuecomment-1420941573
+)
+
+<br/>
+
+### 🪄 LSP-related issues 
+- clangd related issues.
+    - [clangd can’t find standard library headers](https://github.com/ayamir/nvimdots/issues/370)
+    - [clangd: Third-party header file not found](https://github.com/ayamir/nvimdots/issues/468)
+
+<br/>
+
+### 🪵 Tree-sitter-related issues
+- [Treesitter highlights broken due to `query: invalid node type`]()
