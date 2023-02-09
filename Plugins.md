@@ -308,12 +308,12 @@ LspAttach [color="0.590 0.273 1.000"];
 - **[max397574/better-escape.nvim](https://github.com/max397574/better-escape.nvim)**: replace `esc` with `jk`  
 - **[LunarVim/bigfile.nvim](https://github.com/LunarVim/bigfile.nvim)**: provide support for editing large files  
 - **[ojroques/nvim-bufdel](https://github.com/ojroques/nvim-bufdel)**: close buffer gently with `bufferline.nvim`  
-- **[rhysd/clever-f.vim](https://github.com/rhysd/clever-f.vim)**: extended `f`, `F`, `t` and `T` key mappings for Neovim.  
-- **[terrortylor/nvim-comment](https://github.com/terrortylor/nvim-comment)**: comment code quickly  
+- **[rhysd/clever-f.vim](https://github.com/rhysd/clever-f.vim)**: extended `f`, `F`, `t` and `T` key mappings for Neovim
+- **[numToStr/Comment.nvim](https://github.com/numToStr/Comment.nvim)**: better comment
 - **[sindrets/diffview.nvim](https://github.com/sindrets/diffview.nvim)**: git diff view  
 - **[junegunn/vim-easy-align](https://github.com/junegunn/vim-easy-align)**: easy alignment  
-- **[phaazon/hop.nvim](https://github.com/phaazon/hop.nvim)**: better motion jumpping  
-- **[RRethy/vim-illuminate](https://github.com/RRethy/vim-illuminate)**: highlight curent cursor word  
+- **[phaazon/hop.nvim](https://github.com/phaazon/hop.nvim)**: better motion jumping  
+- **[RRethy/vim-illuminate](https://github.com/RRethy/vim-illuminate)**: highlight current cursor word  
 - **[luukvbaal/stabilize.nvim](https://github.com/luukvbaal/stabilize.nvim)**: stabilize buffer content on window toggle events  
 - **[romainl/vim-cool](https://github.com/romainl/vim-cool)**: auto-clear highlight after search  
 - **[nvim-treesitter/nvim-treesitter](https://github.com/nvim-treesitter/nvim-treesitter)**: super powerful code highlighter  
@@ -375,7 +375,7 @@ LspAttach [color="0.590 0.273 1.000"];
 - **[karb94/neoscroll.nvim](https://github.com/karb94/neoscroll.nvim)**: smooth scroll  
 - **[shaunsingh/nord.nvim](https://github.com/shaunsingh/nord.nvim)**: nord theme  
 - **[rcarriga/nvim-notify](https://github.com/rcarriga/nvim-notify)**: animated notify  
-- **[dstein64/nvim-scrollview](https://github.com/dstein64/nvim-scrollview)**: scrollable scrollbar  
+- **[dstein64/nvim-scrollview](https://github.com/dstein64/nvim-scrollview)**: scroll-able scrollbar  
 - **[edluffy/specs.nvim](https://github.com/edluffy/specs.nvim)**: hint cursor place when jump multiple lines
 
 
