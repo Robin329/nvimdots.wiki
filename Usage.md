@@ -23,7 +23,7 @@ directory.
 
       - `completion` contains plugins about code completion.
 
-      - `editor` contains plugins which improve the default ability of vinilla `Neovim`.
+      - `editor` contains plugins which improve the default ability of vanilla `Neovim`.
 
       - `lang` contains plugins relates to certain programming language.
 
