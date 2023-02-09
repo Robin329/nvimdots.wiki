@@ -367,7 +367,7 @@ require('catppuccin').compile() -- Create/update the compile files
 ui["catppuccin/nvim"] = {
 	lazy = false,
 	name = "catppuccin",
-	config = conf.catppuccin,
+	config = require("ui.catppuccin"),
 	build = ":CatppuccinCompile"
 }
 ```
