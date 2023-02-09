@@ -1,7 +1,7 @@
 ## Internal relationship
 The plugin dependency diagram is as follows _(click to enlarge)_:
 
-[![dep-diag](https://user-images.githubusercontent.com/50296129/216527025-738cbd09-ee40-45d6-8942-d3d74af8a97a.svg)](https://user-images.githubusercontent.com/50296129/216527025-738cbd09-ee40-45d6-8942-d3d74af8a97a.svg)
+[![dep-diag](https://user-images.githubusercontent.com/50296129/217821146-2d5c4cd3-7dc5-4d56-aeb2-db0a5fb2fc5d.svg)](https://user-images.githubusercontent.com/50296129/217821146-2d5c4cd3-7dc5-4d56-aeb2-db0a5fb2fc5d.svg)
 
 - Legend:
 
@@ -139,7 +139,7 @@ digraph plugins_load_seq {
 	"self-contained" -> "vim-go" [color="0.649 0.701 0.701"];
 	"plenary.nvim" -> "rust-tools.nvim" [color="0.649 0.701 0.701" style="dashed"];
 	"self-contained" -> "rust-tools.nvim" [color="0.649 0.701 0.701"];
-	"self-contained" -> "orgmode.nvim" [color="0.649 0.701 0.701"];
+	"self-contained" -> "crates.nvim" [color="0.649 0.701 0.701"];
 	"self-contained" -> "markdown-preview.nvim" [color="0.649 0.701 0.701"];
 	"self-contained" -> "csv.vim" [color="0.649 0.701 0.701"];
 	"self-contained" -> "plenary.nvim" [color="0.649 0.701 0.701"];
@@ -230,7 +230,7 @@ start [color="0.650 0.200 1.000"];
 "vim-im-select (opt)" [color="0.650 0.200 1.000" shape=doubleoctagon];
 "vim-go" [color="0.650 0.200 1.000"];
 "rust-tools.nvim" [color="0.650 0.200 1.000"];
-"orgmode.nvim" [color="0.650 0.200 1.000"];
+"crates.nvim" [color="0.650 0.200 1.000"];
 "markdown-preview.nvim" [color="0.650 0.200 1.000"];
 "csv.vim" [color="0.650 0.200 1.000"];
 "plenary.nvim" [color="0.650 0.200 1.000"];
@@ -330,6 +330,7 @@ LspAttach [color="0.590 0.273 1.000"];
 
 - **[fatih/vim-go](https://github.com/fatih/vim-go)**: plugin for golang  
 - **[simrat39/rust-tools.nvim](https://github.com/simrat39/rust-tools.nvim)**: plugin for rust  
+- **[Saecki/crates.nvim](https://github.com/Saecki/crates.nvim)**: manage `crates.io` dependencies
 - **[iamcco/markdown-preview.nvim](https://github.com/iamcco/markdown-preview.nvim)**: render markdown preview  
 - **[chrisbra/csv.vim](https://github.com/chrisbra/csv.vim)**: plugin for csv  
 
@@ -374,6 +375,3 @@ LspAttach [color="0.590 0.273 1.000"];
 - **[rcarriga/nvim-notify](https://github.com/rcarriga/nvim-notify)**: animated notify  
 - **[dstein64/nvim-scrollview](https://github.com/dstein64/nvim-scrollview)**: scroll-able scrollbar  
 - **[edluffy/specs.nvim](https://github.com/edluffy/specs.nvim)**: hint cursor place when jump multiple lines
-
-
-
