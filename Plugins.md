@@ -336,10 +336,7 @@ LspAttach [color="0.590 0.273 1.000"];
 #### tool
 
 - **[tpope/vim-fugitive](https://github.com/tpope/vim-fugitive)**: git operations inside neovim, by legendary tpope  
-- **[mrjones2014/legendary.nvim](https://github.com/mrjones2014/legendary.nvim)**: VSCode-like command panel  
-	- **[kkharji/sqlite.lua](https://github.com/kkharji/sqlite.lua)**: sqlite api wrapper for lua
-	- **[stevearc/dressing.nvim](https://github.com/stevearc/dressing.nvim)**: integrate `legendary.nvim` with `telescope.nvim`  
-	- **[folke/which-key.nvim](https://github.com/folke/which-key.nvim)**: keymap hints  
+- **[folke/which-key.nvim](https://github.com/folke/which-key.nvim)**: keymap hints  
 - **[nvim-tree/nvim-tree.lua](https://github.com/kyazdani42/nvim-tree.lua)**: better `netrw`  
 - **[ibhagwan/smartyank.nvim](https://github.com/ibhagwan/smartyank.nvim)**: provide tmux/OSC52 clipboard support  
 - **[michaelb/sniprun](https://github.com/michaelb/sniprun)**: run code snippet quickly  
