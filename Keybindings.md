@@ -157,6 +157,7 @@ The default **leader** key is `<Space>`.
 |                  Upgrade selected crates                  | `V` |          `<leader>cU`          |
 |                     Upgrade all crates                    | `N` |          `<leader>cA`          |
 |                Open current crate's homepage              | `N` |          `<leader>cH`          |
+|               Open current crate's repository             | `N` |          `<leader>cR`          |
 |              Open current crate's documentation           | `N` |          `<leader>cD`          |
 |             Browse current crate on `crates.io`           | `N` |          `<leader>cC`          |
 
