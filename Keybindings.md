@@ -143,6 +143,22 @@ The default **leader** key is `<Space>`.
 |                       Reset buffer                        | `N` |          `<leader>hR`          |
 |                       Preview hunk                        | `N` |          `<leader>hp`          |
 |                        Blame hunk                         | `N` |          `<leader>hb`          |
+|  **crates.io support _(Only available in `Cargo.toml`)_** |     |                                |
+|                   Toggle spec activities                  | `N` |          `<leader>ct`          |
+|                     Reload crate specs                    | `N` |          `<leader>cr`          |
+|                    Toggle pop-up window                   | `N` |          `<leader>cs`          |
+|                    Select spec versions                   | `N` |          `<leader>cv`          |
+|                    Select spec features                   | `N` |          `<leader>cf`          |
+|                  Show project dependencies                | `N` |          `<leader>cd`          |
+|                 Update current crate's spec               | `N` |          `<leader>cu`          |
+|                Update selected crate's spec               | `V` |          `<leader>cu`          |
+|                  Update all crates' specs                 | `N` |          `<leader>ca`          |
+|                   Upgrade current crate                   | `N` |          `<leader>cU`          |
+|                  Upgrade selected crates                  | `V` |          `<leader>cU`          |
+|                     Upgrade all crates                    | `N` |          `<leader>cA`          |
+|                Open current crate's homepage              | `N` |          `<leader>cH`          |
+|              Open current crate's documentation           | `N` |          `<leader>cD`          |
+|             Browse current crate on `crates.io`           | `N` |          `<leader>cC`          |
 
 You can see more keybindings in `lua/core/mapping.lua` and `lua/keymap/init.lua`.
 
