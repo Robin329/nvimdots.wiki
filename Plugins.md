@@ -1,7 +1,7 @@
 ## Internal relationship
 The plugin dependency diagram is as follows _(click to enlarge)_:
 
-[![dep-diag](https://user-images.githubusercontent.com/50296129/217821146-2d5c4cd3-7dc5-4d56-aeb2-db0a5fb2fc5d.svg)](https://user-images.githubusercontent.com/50296129/217821146-2d5c4cd3-7dc5-4d56-aeb2-db0a5fb2fc5d.svg)
+[![dep-diag](https://user-images.githubusercontent.com/50296129/218092943-f5e9f38d-36a0-4e05-94b9-76b9c567a241.svg)](https://user-images.githubusercontent.com/50296129/218092943-f5e9f38d-36a0-4e05-94b9-76b9c567a241.svg)
 
 - Legend:
 
@@ -38,13 +38,16 @@ digraph plugins_load_seq {
 	init -> start [color="0.649 0.701 0.701"];
 	init -> "self-contained" [color="0.649 0.701 0.701"];
 	start -> "catppuccin" [color="0.649 0.701 0.701"];
+	"nvim-treesitter" -> "bigfile.nvim" [color="0.649 0.701 0.701" style="dashed"];
 	start -> "bigfile.nvim" [color="0.649 0.701 0.701"];
 
 	opt -> VeryLazy [color="0.619 0.714 0.714"];
 	opt -> BufNewFile [color="0.619 0.714 0.714"];
+	opt -> CursorHold [color="0.619 0.714 0.714"];
+	CursorHoldI -> CursorHold [color="0.619 0.714 0.714"];
+	CursorHold -> CursorHoldI [color="0.619 0.714 0.714"];
 	VeryLazy -> BufWinEnter [color="0.619 0.714 0.714"];
-	BufWinEnter -> UIEnter [color="0.619 0.714 0.714"];
-	UIEnter -> BufAdd [color="0.619 0.714 0.714"];
+	BufWinEnter -> BufAdd [color="0.619 0.714 0.714"];
 	BufAdd -> BufReadPre [color="0.619 0.714 0.714"];
 	BufReadPre -> BufReadPost [color="0.619 0.714 0.714"];
 	BufReadPost -> LspAttach [color="0.619 0.714 0.714"];
@@ -52,12 +55,10 @@ digraph plugins_load_seq {
 
 	VeryLazy -> "accelerated-jk.nvim" [color="0.649 0.701 0.701"];
 	VeryLazy -> "which-key.nvim" [color="0.649 0.701 0.701"];
-	VeryLazy -> "dressing.nvim" [color="0.649 0.701 0.701"];
 	VeryLazy -> "nvim-notify" [color="0.649 0.701 0.701"];
 
 	BufWinEnter -> "alpha-nvim" [color="0.649 0.701 0.701"];
 
-	BufNewFile -> "gitsigns.nvim" [color="0.649 0.701 0.701"];
 	"mason-lspconfig.nvim" -> "mason.nvim" [color="0.649 0.701 0.701" style="dashed"];
 	"mason-tool-installer.nvim" -> "mason.nvim" [color="0.649 0.701 0.701" style="dashed"];
 	"efmls-configs-nvim" -> "mason.nvim" [color="0.649 0.701 0.701"];
@@ -65,33 +66,27 @@ digraph plugins_load_seq {
 	BufNewFile -> "nvim-lspconfig" [color="0.649 0.701 0.701"];
 	BufNewFile -> "bufferline.nvim" [color="0.649 0.701 0.701"];
 	BufNewFile -> "lualine.nvim" [color="0.649 0.701 0.701"];
-	BufNewFile -> "nvim-comment" [color="0.649 0.701 0.701"];
-
-	UIEnter -> "toggleterm.nvim" [color="0.649 0.701 0.701"];
+	BufNewFile -> "clever-f.vim" [color="0.649 0.701 0.701"];
 
 	BufAdd -> "nvim-lspconfig" [color="0.649 0.701 0.701"];
 	BufAdd -> "bufferline.nvim" [color="0.649 0.701 0.701"];
 	BufAdd -> "lualine.nvim" [color="0.649 0.701 0.701"];
+	BufAdd -> "clever-f.vim" [color="0.649 0.701 0.701"];
 
 	BufReadPre -> "nvim-lspconfig" [color="0.649 0.701 0.701"];
 	"nvim-lspconfig" -> "lspsaga.nvim" [color="0.649 0.701 0.701"];
 	"nvim-lspconfig" -> "lsp_signature.nvim" [color="0.649 0.701 0.701"];
 	"nvim-lspconfig" -> "lualine.nvim" [color="0.649 0.701 0.701"];
 	"lspsaga.nvim" -> "lualine.nvim" [color="0.649 0.701 0.701"];
-	BufReadPre -> "nvim-comment" [color="0.649 0.701 0.701"];
 
-	BufReadPost -> "vim-illuminate" [color="0.649 0.701 0.701"];
-	BufReadPost -> "nvim-treesitter" [color="0.649 0.701 0.701"];
 	BufReadPost -> "clever-f.vim" [color="0.649 0.701 0.701"];
 	BufReadPost -> "hop.nvim" [color="0.649 0.701 0.701"];
 	BufReadPost -> "neoscroll.nvim" [color="0.649 0.701 0.701"];
-	BufReadPost -> "better-escape.nvim" [color="0.649 0.701 0.701"];
 	BufReadPost -> "nvim-bufdel" [color="0.649 0.701 0.701"];
 	BufReadPost -> "stabilize.nvim" [color="0.649 0.701 0.701"];
 	BufReadPost -> "smartyank.nvim" [color="0.649 0.701 0.701"];
 	BufReadPost -> "vim-im-select (opt)" [color="0.649 0.701 0.701"];
 	BufReadPost -> "project.nvim" [color="0.649 0.701 0.701"];
-	BufReadPost -> "gitsigns.nvim" [color="0.649 0.701 0.701"];
 	BufReadPost -> "indent-blankline.nvim" [color="0.649 0.701 0.701"];
 	BufReadPost -> "bufferline.nvim" [color="0.649 0.701 0.701"];
 	BufReadPost -> "nvim-scrollview" [color="0.649 0.701 0.701"];
@@ -123,12 +118,19 @@ digraph plugins_load_seq {
 	"cmp-tabnine (opt)" -> "nvim-cmp" [color="0.649 0.701 0.701" style="dashed"];
 	"friendly-snippets" -> "LuaSnip" [color="0.649 0.701 0.701" style="dashed"];
 	"nvim-cmp" -> "nvim-autopairs" [color="0.649 0.701 0.701"];
+	
+	CursorHold -> "Comment.nvim" [color="0.649 0.701 0.701"];
+	CursorHold -> "better-escape.nvim" [color="0.649 0.701 0.701"];
+	CursorHold -> "vim-illuminate" [color="0.649 0.701 0.701"];
+	CursorHold -> "nvim-treesitter" [color="0.649 0.701 0.701"];
+	CursorHold -> "gitsigns.nvim" [color="0.649 0.701 0.701"];
 
 	LspAttach -> "neodim" [color="0.649 0.701 0.701"];
 	"nvim-treesitter" -> "neodim" [color="0.649 0.701 0.701" style="dashed"];
 
 	"self-contained" -> "vim-easy-align" [color="0.649 0.701 0.701"];
 	"self-contained" -> "auto-session" [color="0.649 0.701 0.701"];
+	"self-contained" -> "toggleterm.nvim" [color="0.649 0.701 0.701"];
 	"self-contained" -> "nvim-dap" [color="0.649 0.701 0.701"];
 	"self-contained" -> "nord.nvim" [color="0.649 0.701 0.701"];
 	"self-contained" -> "edge" [color="0.649 0.701 0.701"];
@@ -157,10 +159,6 @@ digraph plugins_load_seq {
 	"self-contained" -> "vim-startuptime" [color="0.649 0.701 0.701"];
 	"fzy-lua-native" -> "wilder.nvim" [color="0.649 0.701 0.701" style="dashed"];
 	"self-contained" -> "wilder.nvim" [color="0.649 0.701 0.701"];
-	"dressing.nvim" -> "legendary.nvim" [color="0.649 0.701 0.701" style="dashed"];
-	"sqlite.lua" -> "legendary.nvim" [color="0.649 0.701 0.701" style="dashed"];
-	"which-key.nvim" -> "legendary.nvim" [color="0.649 0.701 0.701" style="dashed"];
-	"self-contained" -> "legendary.nvim" [color="0.649 0.701 0.701"];
 	"self-contained" -> "nvim-tree.lua" [color="0.649 0.701 0.701"];
 	"self-contained" -> "trouble.nvim" [color="0.649 0.701 0.701"];
 
@@ -173,7 +171,7 @@ start [color="0.650 0.200 1.000"];
 "mason-lspconfig.nvim" [color="0.650 0.200 1.000"];
 "mason-tool-installer.nvim" [color="0.650 0.200 1.000"];
 "mason.nvim" [color="0.650 0.200 1.000"];
-"nvim-comment" [color="0.650 0.200 1.000"];
+"Comment.nvim" [color="0.650 0.200 1.000"];
 "which-key.nvim" [color="0.650 0.200 1.000"];
 "nvim-web-devicons" [color="0.650 0.200 1.000"];
 "nord.nvim" [color="0.650 0.200 1.000"];
@@ -247,8 +245,6 @@ start [color="0.650 0.200 1.000"];
 "trouble.nvim" [color="0.650 0.200 1.000"];
 "vim-startuptime" [color="0.650 0.200 1.000"];
 "wilder.nvim" [color="0.650 0.200 1.000"];
-"legendary.nvim" [color="0.650 0.200 1.000"];
-"dressing.nvim" [color="0.650 0.200 1.000"];
 "neodim" [color="0.650 0.200 1.000"];
 "lualine.nvim" [color="0.650 0.200 1.000"];
 "alpha-nvim" [color="0.650 0.200 1.000"];
@@ -266,9 +262,10 @@ BufReadPost [color="0.590 0.273 1.000"];
 BufAdd [color="0.590 0.273 1.000"];
 InsertEnter [color="0.590 0.273 1.000"];
 VeryLazy [color="0.590 0.273 1.000"];
-UIEnter [color="0.590 0.273 1.000"];
 BufNewFile [color="0.590 0.273 1.000"];
 LspAttach [color="0.590 0.273 1.000"];
+CursorHold [color="0.590 0.273 1.000"];
+CursorHoldI [color="0.590 0.273 1.000"];
 }
 ```
 </details>
