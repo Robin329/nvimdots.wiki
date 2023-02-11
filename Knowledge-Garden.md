@@ -1,4 +1,4 @@
-> This wiki page lists all educational quality issues.
+> This wiki page lists all educational quality issues or discussions.
 ---
 
 ###  🤿 Deep dive into Neovim
