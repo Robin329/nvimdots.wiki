@@ -5,6 +5,7 @@
 - [`<C-v>` freezes nvim when pasting a large number of texts](https://github.com/ayamir/nvimdots/issues/489#issuecomment-1420941573
 )
 - [How can I traverse functions with jump list?](https://github.com/ayamir/nvimdots/issues/479)
+- [How to go to next/previous live_grep results directly?](https://github.com/ayamir/nvimdots/issues/460)
 
 <br/>
 
