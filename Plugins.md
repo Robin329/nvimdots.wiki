@@ -1,7 +1,7 @@
 ## Internal relationship
 The plugin dependency diagram is as follows _(click to enlarge)_:
 
-[![dep-diag](https://user-images.githubusercontent.com/50296129/218092943-f5e9f38d-36a0-4e05-94b9-76b9c567a241.svg)](https://user-images.githubusercontent.com/50296129/218092943-f5e9f38d-36a0-4e05-94b9-76b9c567a241.svg)
+[![dep-diag](https://user-images.githubusercontent.com/50296129/218738617-91fb1dbe-0163-48b0-9aa9-3f25fd3146b3.svg)](https://user-images.githubusercontent.com/50296129/218738617-91fb1dbe-0163-48b0-9aa9-3f25fd3146b3.svg)
 
 - Legend:
 
@@ -85,7 +85,7 @@ digraph plugins_load_seq {
 	BufReadPost -> "nvim-bufdel" [color="0.649 0.701 0.701"];
 	BufReadPost -> "stabilize.nvim" [color="0.649 0.701 0.701"];
 	BufReadPost -> "smartyank.nvim" [color="0.649 0.701 0.701"];
-	BufReadPost -> "vim-im-select (opt)" [color="0.649 0.701 0.701"];
+	BufReadPost -> "fcitx5.nvim (opt)" [color="0.649 0.701 0.701"];
 	BufReadPost -> "project.nvim" [color="0.649 0.701 0.701"];
 	BufReadPost -> "indent-blankline.nvim" [color="0.649 0.701 0.701"];
 	BufReadPost -> "bufferline.nvim" [color="0.649 0.701 0.701"];
@@ -103,6 +103,7 @@ digraph plugins_load_seq {
 	InsertEnter -> "nvim-cmp" [color="0.649 0.701 0.701"];
 	InsertEnter -> "vim-cool" [color="0.649 0.701 0.701"];
 	InsertEnter -> "copilot.lua" [color="0.649 0.701 0.701"];
+	InsertEnter -> "autoclose.nvim" [color="0.649 0.701 0.701"];
 	"copilot.lua" -> "copilot-cmp" [color="0.649 0.701 0.701"];
 	"lspkind.nvim" -> "nvim-cmp" [color="0.649 0.701 0.701" style="dashed"];
 	"LuaSnip" -> "cmp_luasnip" [color="0.649 0.701 0.701" style="dashed"];
@@ -112,18 +113,20 @@ digraph plugins_load_seq {
 	"cmp-nvim-lua" -> "cmp-tmux" [color="0.649 0.701 0.701" style="dashed"];
 	"cmp-tmux" -> "cmp-path" [color="0.649 0.701 0.701" style="dashed"];
 	"cmp-path" -> "cmp-spell" [color="0.649 0.701 0.701" style="dashed"];
-	"cmp-spell" -> "cmp-buffer" [color="0.649 0.701 0.701" style="dashed"];
+	"cmp-spell" -> "cmp-treesitter" [color="0.649 0.701 0.701" style="dashed"];
+	"cmp-treesitter" -> "cmp-buffer" [color="0.649 0.701 0.701" style="dashed"];
 	"cmp-buffer" -> "cmp-latex-symbols" [color="0.649 0.701 0.701" style="dashed"];
 	"cmp-latex-symbols" -> "cmp-tabnine (opt)" [color="0.649 0.701 0.701" style="dashed"];
-	"cmp-tabnine (opt)" -> "nvim-cmp" [color="0.649 0.701 0.701" style="dashed"];
+	"cmp-tabnine (opt)" -> "codeium.nvim (opt)" [color="0.649 0.701 0.701" style="dashed"];
+	"codeium.nvim (opt)" -> "nvim-cmp" [color="0.649 0.701 0.701" style="dashed"];
 	"friendly-snippets" -> "LuaSnip" [color="0.649 0.701 0.701" style="dashed"];
-	"nvim-cmp" -> "nvim-autopairs" [color="0.649 0.701 0.701"];
 	
 	CursorHold -> "Comment.nvim" [color="0.649 0.701 0.701"];
 	CursorHold -> "better-escape.nvim" [color="0.649 0.701 0.701"];
 	CursorHold -> "vim-illuminate" [color="0.649 0.701 0.701"];
 	CursorHold -> "nvim-treesitter" [color="0.649 0.701 0.701"];
 	CursorHold -> "gitsigns.nvim" [color="0.649 0.701 0.701"];
+	CursorHold -> "paint.nvim" [color="0.649 0.701 0.701"];
 
 	LspAttach -> "neodim" [color="0.649 0.701 0.701"];
 	"nvim-treesitter" -> "neodim" [color="0.649 0.701 0.701" style="dashed"];
@@ -192,10 +195,12 @@ start [color="0.650 0.200 1.000"];
 "cmp-path" [color="0.650 0.200 1.000"];
 "cmp-spell" [color="0.650 0.200 1.000"];
 "cmp-buffer" [color="0.650 0.200 1.000"];
+"cmp-treesitter" [color="0.650 0.200 1.000"];
 "cmp-tabnine (opt)" [color="0.650 0.200 1.000" shape=doubleoctagon];
+"codeium.nvim (opt)" [color="0.650 0.200 1.000" shape=doubleoctagon];
 "cmp-latex-symbols" [color="0.650 0.200 1.000"];
 "friendly-snippets" [color="0.650 0.200 1.000"];
-"nvim-autopairs" [color="0.650 0.200 1.000"];
+"autoclose.nvim" [color="0.650 0.200 1.000"];
 "copilot.lua" [color="0.650 0.200 1.000"];
 "copilot-cmp" [color="0.650 0.200 1.000"];
 "vim-easy-align" [color="0.650 0.200 1.000"];
@@ -225,7 +230,7 @@ start [color="0.650 0.200 1.000"];
 "diffview.nvim" [color="0.650 0.200 1.000"];
 "stabilize.nvim" [color="0.650 0.200 1.000"];
 "smartyank.nvim" [color="0.650 0.200 1.000"];
-"vim-im-select (opt)" [color="0.650 0.200 1.000" shape=doubleoctagon];
+"fcitx5.nvim (opt)" [color="0.650 0.200 1.000" shape=doubleoctagon];
 "vim-go" [color="0.650 0.200 1.000"];
 "rust-tools.nvim" [color="0.650 0.200 1.000"];
 "crates.nvim" [color="0.650 0.200 1.000"];
@@ -250,6 +255,7 @@ start [color="0.650 0.200 1.000"];
 "alpha-nvim" [color="0.650 0.200 1.000"];
 "nvim-tree.lua" [color="0.650 0.200 1.000"];
 "gitsigns.nvim" [color="0.650 0.200 1.000"];
+"paint.nvim" [color="0.650 0.200 1.000"];
 "indent-blankline.nvim" [color="0.650 0.200 1.000"];
 "bufferline.nvim" [color="0.650 0.200 1.000"];
 "nvim-scrollview" [color="0.650 0.200 1.000"];
@@ -272,7 +278,7 @@ CursorHoldI [color="0.590 0.273 1.000"];
 
 ## Scopes
 
-#### completion
+### Completion
 
 - **[neovim/nvim-lspconfig](https://github.com/neovim/nvim-lspconfig)**: Neovim's native LSP configuration  
 	- **[creativenull/efmls-configs-nvim](https://github.com/creativenull/efmls-configs-nvim)**: `efm-langserver` config set  
@@ -292,15 +298,16 @@ CursorHoldI [color="0.590 0.273 1.000"];
 	- **[andersevenrud/cmp-tmux](https://github.com/andersevenrud/compe-tmux)**: tmux source for `nvim-cmp`  
 	- **[hrsh7th/cmp-path](https://github.com/hrsh7th/cmp-path)**: path source for `nvim-cmp`  
 	- **[f3fora/cmp-spell](https://github.com/f3fora/cmp-spell)**: spell source for `nvim-cmp`  
+	- **[ray-x/cmp-treesitter](https://github.com/ray-x/cmp-treesitter)**: treesitter source for `nvim-cmp`  
 	- **[hrsh7th/cmp-buffer](https://github.com/hrsh7th/cmp-buffer)**: buffer source for `nvim-cmp`  
 	- **[kdheepak/cmp-latex-symbols](https://github.com/kdheepak/cmp-latex-symbols)**: latex symbols source for `nvim-cmp`  
-	- **[windwp/nvim-autopairs](https://github.com/windwp/nvim-autopairs)**: pairs autocompletion  
 - **[zbirenbaum/copilot.lua](https://github.com/zbirenbaum/copilot.lua)**: lua port of `copilot.vim`  
 	- **[zbirenbaum/copilot-cmp](https://github.com/zbirenbaum/copilot-cmp)**: copilot source for `nvim-cmp`
 
-#### editor
+### Editor
 
 - **[rainbowhxch/accelerated-jk.nvim](https://github.com/rainbowhxch/accelerated-jk.nvim)**: accelerated `j`/`k`  
+- **[m4xshen/autoclose.nvim](https://github.com/m4xshen/autoclose.nvim)**: auto pairs & closes brackets  
 - **[rmagatti/auto-session](https://github.com/rmagatti/auto-session)**: session management  
 - **[max397574/better-escape.nvim](https://github.com/max397574/better-escape.nvim)**: replace `esc` with `jk`  
 - **[LunarVim/bigfile.nvim](https://github.com/LunarVim/bigfile.nvim)**: provide support for editing large files  
@@ -323,7 +330,7 @@ CursorHoldI [color="0.590 0.273 1.000"];
 	- **[NvChad/nvim-colorizer.lua](https://github.com/norcalli/nvim-colorizer.lua)**: display detected color  
 	- **[abecodes/tabout.nvim](https://github.com/abecodes/tabout.nvim)**: tabout between bracket
 
-#### lang
+### Lang
 
 - **[fatih/vim-go](https://github.com/fatih/vim-go)**: plugin for golang  
 - **[simrat39/rust-tools.nvim](https://github.com/simrat39/rust-tools.nvim)**: plugin for rust  
@@ -331,7 +338,7 @@ CursorHoldI [color="0.590 0.273 1.000"];
 - **[iamcco/markdown-preview.nvim](https://github.com/iamcco/markdown-preview.nvim)**: render markdown preview  
 - **[chrisbra/csv.vim](https://github.com/chrisbra/csv.vim)**: plugin for csv  
 
-#### tool
+### Tool
 
 - **[tpope/vim-fugitive](https://github.com/tpope/vim-fugitive)**: git operations inside neovim, by legendary tpope  
 - **[folke/which-key.nvim](https://github.com/folke/which-key.nvim)**: keymap hints  
@@ -356,7 +363,7 @@ CursorHoldI [color="0.590 0.273 1.000"];
 - **[mfussenegger/nvim-dap](https://github.com/mfussenegger/nvim-dap)**: Debug Adapter Protocol client implementation for Neovim  
 	- **[rcarriga/nvim-dap-ui](https://github.com/rcarriga/nvim-dap-ui)**: UI for DAP  
 
-#### ui
+### UI
 
 - **[goolord/alpha-nvim](https://github.com/goolord/alpha-nvim)**: better startup page  
 - **[akinsho/bufferline.nvim](https://github.com/akinsho/bufferline.nvim)**: tab and buffer management  
@@ -371,4 +378,5 @@ CursorHoldI [color="0.590 0.273 1.000"];
 - **[shaunsingh/nord.nvim](https://github.com/shaunsingh/nord.nvim)**: nord theme  
 - **[rcarriga/nvim-notify](https://github.com/rcarriga/nvim-notify)**: animated notify  
 - **[dstein64/nvim-scrollview](https://github.com/dstein64/nvim-scrollview)**: scroll-able scrollbar  
+- **[folke/paint.nvim](https://github.com/folke/paint.nvim)**: easily add additional highlights to buffers  
 - **[edluffy/specs.nvim](https://github.com/edluffy/specs.nvim)**: hint cursor place when jump multiple lines
