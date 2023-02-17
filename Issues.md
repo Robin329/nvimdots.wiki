@@ -1,5 +1,10 @@
 **This page is not frequently updated, so please also check issues opened and closed to find answer.**
 
+## `nvim-qt` command not showing
+
+`lazy.nvim` will reset `rtp` for better performance. In this case, `nvim-qt`'s rtp got reset, so it's not shown in the command candidate.
+Add `vim.api.nvim_command("set runtimepath+=" .. global.home .. "/path/to/nvim-qt/runtime")` after `require("core.pack")` in `core/init.lua` to add the `nvim-qt` rtp back.
+
 ## Cannot load module 'libsqlite3' or similar issues on Windows
 
 To make sqlite work with lua, manually grab the dlls from [sqlite.org/download.html](https://www.sqlite.org/download.html) and replace `vim.g.sqlite_clib_path` with your path at the bottom of `lua/core/options.lua`. Please make you are downloading the same version of dlls as the version of `sqlite/sqlite3` on your windows machine. 
