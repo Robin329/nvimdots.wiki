@@ -23,11 +23,10 @@ Host github
 # nerd-fonts-jetbrains-mono required by devicons and neovide font
 # lldb for lldb-vscode required by debug c/cpp/rust program
 # nvm for node version manager
-# go required by efm installation
 # make required by fzf
 # unzip required by mason
 # neovim version >= 0.7
-paru -S git lazygit zoxide ripgrep sqlite fd yarn nerd-fonts-jetbrains-mono lldb nvm go make unzip neovim
+paru -S git lazygit zoxide ripgrep sqlite fd yarn nerd-fonts-jetbrains-mono lldb nvm make unzip neovim
 
 # nodejs required by github-copilot
 # node version should be latest LTS (version < 18)
@@ -84,12 +83,9 @@ npm i -g vscode-html-languageserver-bin
 
 - For [nvim-treesitter](https://github.com/nvim-treesitter/nvim-treesitter#supported-languages), ensure installed parsers are configured at `lua/modules/editor/config.lua/config.nvim_treesitter()`, you can add or remove parsers on your own demand.
 
-- For [efm-langserver](https://github.com/mattn/efm-langserver), you need to install itself and format/lint tools manually.
-
 All of format/lint tools is configured [here](https://github.com/ayamir/nvimdots/blob/main/lua/modules/configs/completion/lsp.lua#L127).
 You can use `:MasonInstall` to install them easily.
 
-+ `:MasonInstall efm` for `efm`
 + `:MasonInstall vint` for `vimscript`
 + `:MasonInstall stylua` for `lua`
 + `:MasonInstall clang-format` for `c/cpp`
