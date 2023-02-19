@@ -19,3 +19,4 @@
 
 ### 🪵 Tree-sitter-related issues
 - [Treesitter highlights broken due to `query: invalid node type`](https://github.com/ayamir/nvimdots/issues/393)
+- [Will Treesitter ever be stable on big files?](https://www.reddit.com/r/neovim/comments/1144spy/will_treesitter_ever_be_stable_on_big_files/)
