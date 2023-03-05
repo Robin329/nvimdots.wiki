@@ -1,5 +1,5 @@
 ## Universal settings
-All commonly used setting entries have been implemented in [`settings.lua`](https://github.com/ayamir/nvimdots/blob/main/lua/core/settings.lua).
+All commonly used entries have been implemented in [`settings.lua`](https://github.com/ayamir/nvimdots/blob/main/lua/core/settings.lua).
 
 ## Structure
 
@@ -73,7 +73,7 @@ return custom
 
     - Add a new entry in `plugins/custom.lua` _(See below for an example)_
 
-    - Create a new `.lua` file with plugin name as the filename under `configs/custom/` _(can be slightly different, as long as it can be understood by you)_.
+    - Create a new `.lua` file with plugin name as the filename under `configs/custom/` _(the filename can be slightly different, as long as it can be understood by you)_.
 
 Here is an example:
 
@@ -101,14 +101,14 @@ _(If you need help, feel free to open an issue.)_
 
 ### Remove a plugin
 
-1. Determine this plugin belongs to what scope (\[custom\], completion, editor, lang, tools,
+1. Determine this plugin belongs to which scope (\[custom\], completion, editor, lang, tools,
      ui).
 
-2. Remove its config located in corresponding `plugins/<scope>.lua` and `configs/<scope>/<plugin-name>.lua`.
+2. Remove its config located in the corresponding `plugins/<scope>.lua` and `configs/<scope>/<plugin-name>.lua`.
 
 3. Remove corresponding keymap if exists.
 
-4. Press `<leader>px` to clean.
+4. Press `<leader>px` to cleanup.
 
 ### Modify keymap
 
