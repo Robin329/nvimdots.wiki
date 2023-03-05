@@ -1,3 +1,6 @@
+## Universal settings
+All commonly used setting entries have been implemented in [`settings.lua`](https://github.com/ayamir/nvimdots/blob/main/lua/core/settings.lua).
+
 ## Structure
 
 `init.lua` is the kernel config file. It requires configuration in `lua`
