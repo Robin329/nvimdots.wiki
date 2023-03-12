@@ -14,6 +14,8 @@
     - [clangd can’t find standard library headers](https://github.com/ayamir/nvimdots/issues/370)
     - [clangd: Third-party header file not found](https://github.com/ayamir/nvimdots/issues/468)
     - [clang-format: Use style configuration file](https://github.com/ayamir/nvimdots/issues/470)
+- pyright related issues
+    - [pyright couldn't resolve submoudle.](https://github.com/ayamir/nvimdots/issues/562#issuecomment-1465083112)
 
 <br/>
 
