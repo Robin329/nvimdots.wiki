@@ -129,6 +129,30 @@ _(If you need help, feel free to open an issue.)_
        └──── map_mode          └── map_content                └── special (can be chained)
     ```
 
+### Modify LSPs, linters and formatters
+
+- Add/remove LSPs
+
+  modify `lua/core/settings` -> `settings[lsp_deps]`, users can find available sources in [here](https://github.com/neovim/nvim-lspconfig/tree/master/lua/lspconfig/server_configurations). Then add a server config file in `lua/modules/configs/completion/servers`, users can take other server's config file as a reference. Restart Neovim to install the new LSPs.
+
+  Note: some LSPs are already being shipped when installing the runtime packages. Like `dartls` is being shipped when installing `dart` runtime, so users won't see those LSPs when calling `:Mason`, see #525.
+
+- Add/remove linters and formatters
+
+  modify `lua/core/settings` -> `settings[null_ls_deps]`, users can find available sources in [here](https://github.com/jose-elias-alvarez/null-ls.nvim/tree/main/lua/null-ls/builtins). If users wants to change the behavior of a specific `null-ls` source, set the extra args in `lua/modules/configs/completion/null-ls` -> `sources` table. Restart Neovim to install the new `null-ls` sources.
+
+  Note: some linters and formatters are already being shipped when installing the runtime packages. Like `dart_format` is being shipped when installing `dart` runtime, so users won't see those formatters when calling `:Mason`. Just set `dart_format`, for example, in the `settings[null_ls_deps]` table and `mason-null-ls` will set it up for you, see #525 for more.
+
+- Change formatter's global behavior
+
+  - Disable formatting on certain file type
+
+    modify `lua/core/settings` -> `settings[formatter_block_list]`.
+
+  - Disable formatting ability on certain LSP
+
+    modify `lua/core/settings` -> `settings[server_formatting_block_list]`.
+
 ### Modify event defined by `autocmd`
 
 - modify `lua/core/event.lua`
