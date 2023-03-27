@@ -65,8 +65,7 @@ The default **leader** key is `<Space>`.
 |       request incoming calls from the language server     | `N` |          `<leader>ci`          |
 |       request outgoing calls from the language server     | `N` |          `<leader>co`          |
 |                      show hover doc                       | `N` |              `K`               |
-|              code diagnostics under the cursor            | `N` |          `<leader>sc`          |
-|            code diagnostics of the current line           | `N` |          `<leader>sl`          |
+|            code diagnostics of the current line           | `N` |          `<leader>ld`          |
 |             **Lsp operations by`trouble.nvim`**           |     |                                |
 |                  toggle last diagnostics                  | `N` |              `gt`              |
 |                   toggle lsp references                   | `N` |          `<leader>tr`          |
