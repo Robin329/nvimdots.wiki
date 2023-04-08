@@ -1,7 +1,7 @@
 ## Internal relationship
 The plugin dependency diagram is as follows _(click to enlarge)_:
 
-[![dep-diag](https://user-images.githubusercontent.com/50296129/218738617-91fb1dbe-0163-48b0-9aa9-3f25fd3146b3.svg)](https://user-images.githubusercontent.com/50296129/218738617-91fb1dbe-0163-48b0-9aa9-3f25fd3146b3.svg)
+[![dep-diag](https://user-images.githubusercontent.com/50296129/230705412-035c8bb3-b8e1-4142-b35b-b2de156efecf.svg)](https://user-images.githubusercontent.com/50296129/230705412-035c8bb3-b8e1-4142-b35b-b2de156efecf.svg)
 
 - Legend:
 
@@ -54,7 +54,6 @@ digraph plugins_load_seq {
 	LspAttach -> InsertEnter [color="0.619 0.714 0.714"];
 
 	VeryLazy -> "accelerated-jk.nvim" [color="0.649 0.701 0.701"];
-	VeryLazy -> "which-key.nvim" [color="0.649 0.701 0.701"];
 	VeryLazy -> "nvim-notify" [color="0.649 0.701 0.701"];
 
 	BufWinEnter -> "alpha-nvim" [color="0.649 0.701 0.701"];
@@ -126,6 +125,7 @@ digraph plugins_load_seq {
 	CursorHold -> "vim-illuminate" [color="0.649 0.701 0.701"];
 	CursorHold -> "nvim-treesitter" [color="0.649 0.701 0.701"];
 	CursorHold -> "gitsigns.nvim" [color="0.649 0.701 0.701"];
+	CursorHold -> "which-key.nvim" [color="0.649 0.701 0.701"];
 	CursorHold -> "paint.nvim" [color="0.649 0.701 0.701"];
 
 	LspAttach -> "neodim" [color="0.649 0.701 0.701"];
