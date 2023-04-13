@@ -1,7 +1,7 @@
 ## Internal relationship
 The plugin dependency diagram is as follows _(click to enlarge)_:
 
-[![dep-diag](https://user-images.githubusercontent.com/50296129/230705412-035c8bb3-b8e1-4142-b35b-b2de156efecf.svg)](https://user-images.githubusercontent.com/50296129/230705412-035c8bb3-b8e1-4142-b35b-b2de156efecf.svg)
+[![dep-diag](https://user-images.githubusercontent.com/50296129/231773878-91acf5d8-dff9-4937-b489-36039d021850.svg)](https://user-images.githubusercontent.com/50296129/231773878-91acf5d8-dff9-4937-b489-36039d021850.svg)
 
 - Legend:
 
@@ -144,6 +144,7 @@ digraph plugins_load_seq {
 	"self-contained" -> "vim-go" [color="0.649 0.701 0.701"];
 	"plenary.nvim" -> "rust-tools.nvim" [color="0.649 0.701 0.701" style="dashed"];
 	"self-contained" -> "rust-tools.nvim" [color="0.649 0.701 0.701"];
+	"self-contained" -> "suda.vim" [color="0.649 0.701 0.701"];
 	"self-contained" -> "crates.nvim" [color="0.649 0.701 0.701"];
 	"self-contained" -> "markdown-preview.nvim" [color="0.649 0.701 0.701"];
 	"self-contained" -> "csv.vim" [color="0.649 0.701 0.701"];
@@ -241,6 +242,7 @@ start [color="0.650 0.200 1.000"];
 "popup.nvim" [color="0.650 0.200 1.000"];
 "telescope-undo.nvim" [color="0.650 0.200 1.000"];
 "project.nvim" [color="0.650 0.200 1.000"];
+"suda.vim" [color="0.650 0.200 1.000"];
 "telescope-fzf-native.nvim" [color="0.650 0.200 1.000"];
 "telescope-frecency.nvim" [color="0.650 0.200 1.000"];
 "sqlite.lua" [color="0.650 0.200 1.000"];
@@ -320,6 +322,7 @@ CursorHoldI [color="0.590 0.273 1.000"];
 - **[RRethy/vim-illuminate](https://github.com/RRethy/vim-illuminate)**: highlight current cursor word  
 - **[luukvbaal/stabilize.nvim](https://github.com/luukvbaal/stabilize.nvim)**: stabilize buffer content on window toggle events  
 - **[romainl/vim-cool](https://github.com/romainl/vim-cool)**: auto-clear highlight after search  
+- **[lambdalisue/suda.vim](https://github.com/lambdalisue/suda.vim)**: allows one to edit a file with prevledges from an unprivledged session
 - **[nvim-treesitter/nvim-treesitter](https://github.com/nvim-treesitter/nvim-treesitter)**: super powerful code highlighter  
 	- **[nvim-treesitter/nvim-treesitter-textobjects](https://github.com/nvim-treesitter/nvim-treesitter-textobjects)**: move between textobjects  
 	- **[p00f/nvim-ts-rainbow](https://github.com/p00f/nvim-ts-rainbow)**: rainbow brackets  
