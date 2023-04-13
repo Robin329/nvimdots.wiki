@@ -1,7 +1,7 @@
 ## Internal relationship
 The plugin dependency diagram is as follows _(click to enlarge)_:
 
-[![dep-diag](https://user-images.githubusercontent.com/50296129/231773878-91acf5d8-dff9-4937-b489-36039d021850.svg)](https://user-images.githubusercontent.com/50296129/231773878-91acf5d8-dff9-4937-b489-36039d021850.svg)
+[![dep-diag](https://user-images.githubusercontent.com/50296129/231779273-bd02937d-b707-4abe-9d34-4e6f710ce22a.svg)](https://user-images.githubusercontent.com/50296129/231779273-bd02937d-b707-4abe-9d34-4e6f710ce22a.svg)
 
 - Legend:
 
@@ -44,8 +44,7 @@ digraph plugins_load_seq {
 	opt -> VeryLazy [color="0.619 0.714 0.714"];
 	opt -> BufNewFile [color="0.619 0.714 0.714"];
 	opt -> CursorHold [color="0.619 0.714 0.714"];
-	CursorHoldI -> CursorHold [color="0.619 0.714 0.714"];
-	CursorHold -> CursorHoldI [color="0.619 0.714 0.714"];
+	CursorHoldI -> CursorHold [color="0.619 0.714 0.714" style="dashed"];
 	VeryLazy -> BufWinEnter [color="0.619 0.714 0.714"];
 	BufWinEnter -> BufAdd [color="0.619 0.714 0.714"];
 	BufAdd -> BufReadPre [color="0.619 0.714 0.714"];
@@ -59,7 +58,6 @@ digraph plugins_load_seq {
 	BufWinEnter -> "alpha-nvim" [color="0.649 0.701 0.701"];
 
 	"mason-lspconfig.nvim" -> "mason.nvim" [color="0.649 0.701 0.701" style="dashed"];
-	"mason-tool-installer.nvim" -> "mason.nvim" [color="0.649 0.701 0.701" style="dashed"];
 	"efmls-configs-nvim" -> "mason.nvim" [color="0.649 0.701 0.701"];
 	"efmls-configs-nvim" -> "nvim-lspconfig" [color="0.649 0.701 0.701" style="dashed"];
 	BufNewFile -> "nvim-lspconfig" [color="0.649 0.701 0.701"];
@@ -173,7 +171,6 @@ start [color="0.650 0.200 1.000"];
 "efmls-configs-nvim" [color="0.650 0.200 1.000"];
 "nvim-lspconfig" [color="0.408 0.498 1.000"];
 "mason-lspconfig.nvim" [color="0.650 0.200 1.000"];
-"mason-tool-installer.nvim" [color="0.650 0.200 1.000"];
 "mason.nvim" [color="0.650 0.200 1.000"];
 "Comment.nvim" [color="0.650 0.200 1.000"];
 "which-key.nvim" [color="0.650 0.200 1.000"];
@@ -286,7 +283,6 @@ CursorHoldI [color="0.590 0.273 1.000"];
 	- **[creativenull/efmls-configs-nvim](https://github.com/creativenull/efmls-configs-nvim)**: `efm-langserver` config set  
 	- **[williamboman/mason.nvim](https://github.com/williamboman/mason.nvim)**:  package manager for LSP, DAP servers, linters and formatters  
 	- **[williamboman/mason-lspconfig.nvim](https://github.com/williamboman/mason-lspconfig.nvim)**: using `nvim-lspconfig` with `mason.nvim`  
-	- **[WhoIsSethDaniel/mason-tool-installer.nvim](https://github.com/WhoIsSethDaniel/mason-tool-installer.nvim)**: install and upgrade third party tools automatically  
 	- **[glepnir/lspsaga.nvim](https://github.com/glepnir/lspsaga.nvim)**: better LSP functions  
 	- **[ray-x/lsp_signature.nvim](https://github.com/ray-x/lsp_signature.nvim)**: show signature when completing function parameters  
 - **[hrsh7th/nvim-cmp](https://github.com/hrsh7th/nvim-cmp)**: auto completion plugin for Neovim  
