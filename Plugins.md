@@ -1,7 +1,7 @@
 ## Internal relationship
 The plugin dependency diagram is as follows _(click to enlarge)_:
 
-[![dep-diag](https://user-images.githubusercontent.com/50296129/231783213-2b4a4d94-0fa7-46bb-b3b8-b80dd9014083.svg)](https://user-images.githubusercontent.com/50296129/231783213-2b4a4d94-0fa7-46bb-b3b8-b80dd9014083.svg)
+[![dep-diag](https://user-images.githubusercontent.com/50296129/231785134-40489dd8-be2e-4de1-877a-f274956868ff.svg)](https://user-images.githubusercontent.com/50296129/231785134-40489dd8-be2e-4de1-877a-f274956868ff.svg)
 
 - Legend:
 
@@ -58,6 +58,7 @@ digraph plugins_load_seq {
 	BufWinEnter -> "alpha-nvim" [color="0.649 0.701 0.701"];
 
 	"mason-lspconfig.nvim" -> "mason.nvim" [color="0.649 0.701 0.701" style="dashed"];
+	"mason.nvim" -> "nvim-lspconfig" [color="0.649 0.701 0.701" style="dashed"];
 	BufNewFile -> "nvim-lspconfig" [color="0.649 0.701 0.701"];
 	BufNewFile -> "bufferline.nvim" [color="0.649 0.701 0.701"];
 	BufNewFile -> "lualine.nvim" [color="0.649 0.701 0.701"];
@@ -72,6 +73,7 @@ digraph plugins_load_seq {
 	"nvim-lspconfig" -> "lspsaga.nvim" [color="0.649 0.701 0.701"];
 	"nvim-lspconfig" -> "lsp_signature.nvim" [color="0.649 0.701 0.701"];
 	"nvim-lspconfig" -> "lualine.nvim" [color="0.649 0.701 0.701"];
+	"nvim-lspconfig" -> "mason.nvim" [color="0.649 0.701 0.701"];
 	"lspsaga.nvim" -> "lualine.nvim" [color="0.649 0.701 0.701"];
 
 	BufReadPost -> "clever-f.vim" [color="0.649 0.701 0.701"];
