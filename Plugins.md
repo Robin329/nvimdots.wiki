@@ -1,7 +1,7 @@
 ## Internal relationship
 The plugin dependency diagram is as follows _(click to enlarge)_:
 
-[![dep-diag](https://user-images.githubusercontent.com/50296129/231779273-bd02937d-b707-4abe-9d34-4e6f710ce22a.svg)](https://user-images.githubusercontent.com/50296129/231779273-bd02937d-b707-4abe-9d34-4e6f710ce22a.svg)
+[![dep-diag](https://user-images.githubusercontent.com/50296129/231783213-2b4a4d94-0fa7-46bb-b3b8-b80dd9014083.svg)](https://user-images.githubusercontent.com/50296129/231783213-2b4a4d94-0fa7-46bb-b3b8-b80dd9014083.svg)
 
 - Legend:
 
@@ -58,8 +58,6 @@ digraph plugins_load_seq {
 	BufWinEnter -> "alpha-nvim" [color="0.649 0.701 0.701"];
 
 	"mason-lspconfig.nvim" -> "mason.nvim" [color="0.649 0.701 0.701" style="dashed"];
-	"efmls-configs-nvim" -> "mason.nvim" [color="0.649 0.701 0.701"];
-	"efmls-configs-nvim" -> "nvim-lspconfig" [color="0.649 0.701 0.701" style="dashed"];
 	BufNewFile -> "nvim-lspconfig" [color="0.649 0.701 0.701"];
 	BufNewFile -> "bufferline.nvim" [color="0.649 0.701 0.701"];
 	BufNewFile -> "lualine.nvim" [color="0.649 0.701 0.701"];
@@ -125,6 +123,9 @@ digraph plugins_load_seq {
 	CursorHold -> "gitsigns.nvim" [color="0.649 0.701 0.701"];
 	CursorHold -> "which-key.nvim" [color="0.649 0.701 0.701"];
 	CursorHold -> "paint.nvim" [color="0.649 0.701 0.701"];
+	"mason-null-ls.nvim" -> "null-ls.nvim" [color="0.649 0.701 0.701" style="dashed"];
+	# "plenary.nvim" -> "null-ls.nvim" [color="0.649 0.701 0.701" style="dashed"];
+	CursorHold -> "null-ls.nvim" [color="0.649 0.701 0.701"];
 
 	LspAttach -> "neodim" [color="0.649 0.701 0.701"];
 	"nvim-treesitter" -> "neodim" [color="0.649 0.701 0.701" style="dashed"];
@@ -168,7 +169,6 @@ digraph plugins_load_seq {
 opt [color="0.650 0.200 1.000"];
 start [color="0.650 0.200 1.000"];
 "self-contained" [color="0.650 0.200 1.000"];
-"efmls-configs-nvim" [color="0.650 0.200 1.000"];
 "nvim-lspconfig" [color="0.408 0.498 1.000"];
 "mason-lspconfig.nvim" [color="0.650 0.200 1.000"];
 "mason.nvim" [color="0.650 0.200 1.000"];
@@ -255,6 +255,8 @@ start [color="0.650 0.200 1.000"];
 "nvim-tree.lua" [color="0.650 0.200 1.000"];
 "gitsigns.nvim" [color="0.650 0.200 1.000"];
 "paint.nvim" [color="0.650 0.200 1.000"];
+"null-ls.nvim" [color="0.650 0.200 1.000"];
+"mason-null-ls.nvim" [color="0.650 0.200 1.000"];
 "indent-blankline.nvim" [color="0.650 0.200 1.000"];
 "bufferline.nvim" [color="0.650 0.200 1.000"];
 "nvim-scrollview" [color="0.650 0.200 1.000"];
@@ -280,8 +282,7 @@ CursorHoldI [color="0.590 0.273 1.000"];
 ### Completion
 
 - **[neovim/nvim-lspconfig](https://github.com/neovim/nvim-lspconfig)**: Neovim's native LSP configuration  
-	- **[creativenull/efmls-configs-nvim](https://github.com/creativenull/efmls-configs-nvim)**: `efm-langserver` config set  
-	- **[williamboman/mason.nvim](https://github.com/williamboman/mason.nvim)**:  package manager for LSP, DAP servers, linters and formatters  
+	- **[williamboman/mason.nvim](https://github.com/williamboman/mason.nvim)**: package manager for LSP, DAP servers, linters and formatters  
 	- **[williamboman/mason-lspconfig.nvim](https://github.com/williamboman/mason-lspconfig.nvim)**: using `nvim-lspconfig` with `mason.nvim`  
 	- **[glepnir/lspsaga.nvim](https://github.com/glepnir/lspsaga.nvim)**: better LSP functions  
 	- **[ray-x/lsp_signature.nvim](https://github.com/ray-x/lsp_signature.nvim)**: show signature when completing function parameters  
@@ -298,7 +299,9 @@ CursorHoldI [color="0.590 0.273 1.000"];
 	- **[f3fora/cmp-spell](https://github.com/f3fora/cmp-spell)**: spell source for `nvim-cmp`  
 	- **[ray-x/cmp-treesitter](https://github.com/ray-x/cmp-treesitter)**: treesitter source for `nvim-cmp`  
 	- **[hrsh7th/cmp-buffer](https://github.com/hrsh7th/cmp-buffer)**: buffer source for `nvim-cmp`  
-	- **[kdheepak/cmp-latex-symbols](https://github.com/kdheepak/cmp-latex-symbols)**: latex symbols source for `nvim-cmp`  
+	- **[kdheepak/cmp-latex-symbols](https://github.com/kdheepak/cmp-latex-symbols)**: latex symbols source for `nvim-cmp`
+- **[jose-elias-alvarez/null-ls.nvim](https://github.com/jose-elias-alvarez/null-ls.nvim)**: use Neovim as a language server via Lua  
+	- **[jay-babu/mason-null-ls.nvim](https://github.com/jay-babu/mason-null-ls.nvim)**: using `null-ls` with `mason.nvim`  
 - **[zbirenbaum/copilot.lua](https://github.com/zbirenbaum/copilot.lua)**: lua port of `copilot.vim`  
 	- **[zbirenbaum/copilot-cmp](https://github.com/zbirenbaum/copilot-cmp)**: copilot source for `nvim-cmp`
 
@@ -318,7 +321,7 @@ CursorHoldI [color="0.590 0.273 1.000"];
 - **[RRethy/vim-illuminate](https://github.com/RRethy/vim-illuminate)**: highlight current cursor word  
 - **[luukvbaal/stabilize.nvim](https://github.com/luukvbaal/stabilize.nvim)**: stabilize buffer content on window toggle events  
 - **[romainl/vim-cool](https://github.com/romainl/vim-cool)**: auto-clear highlight after search  
-- **[lambdalisue/suda.vim](https://github.com/lambdalisue/suda.vim)**: allows one to edit a file with prevledges from an unprivledged session
+- **[lambdalisue/suda.vim](https://github.com/lambdalisue/suda.vim)**: allows one to edit a file with prevledges from an unprivledged session  
 - **[nvim-treesitter/nvim-treesitter](https://github.com/nvim-treesitter/nvim-treesitter)**: super powerful code highlighter  
 	- **[nvim-treesitter/nvim-treesitter-textobjects](https://github.com/nvim-treesitter/nvim-treesitter-textobjects)**: move between textobjects  
 	- **[p00f/nvim-ts-rainbow](https://github.com/p00f/nvim-ts-rainbow)**: rainbow brackets  
@@ -339,7 +342,7 @@ CursorHoldI [color="0.590 0.273 1.000"];
 
 ### Tool
 
-- **[tpope/vim-fugitive](https://github.com/tpope/vim-fugitive)**: git operations inside neovim, by legendary tpope  
+- **[tpope/vim-fugitive](https://github.com/tpope/vim-fugitive)**: git operations inside Neovim, by legendary tpope  
 - **[folke/which-key.nvim](https://github.com/folke/which-key.nvim)**: keymap hints  
 - **[nvim-tree/nvim-tree.lua](https://github.com/kyazdani42/nvim-tree.lua)**: better `netrw`  
 - **[ibhagwan/smartyank.nvim](https://github.com/ibhagwan/smartyank.nvim)**: provide tmux/OSC52 clipboard support  
