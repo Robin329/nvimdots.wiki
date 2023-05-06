@@ -1,7 +1,7 @@
 The default **leader** key is `<Space>`.
 
-|                          Effect                           | Mode |            Shortcut            |
-| :-------------------------------------------------------: |:-: | :----------------------------: |
+|                          Effect                           | Mode |            Shortcut           |
+| :-------------------------------------------------------: |:-:  | :----------------------------: |
 |              open vscode like command panel               | `N` |            `<C-p>`             |
 |                        sync plugins                       | `N` |          `<leader>ps`          |
 |                       clean plugins                       | `N` |          `<leader>px`          |
@@ -48,8 +48,6 @@ The default **leader** key is `<Space>`.
 |                   find file in history                    | `N` |          `<leader>fe`          |
 |            find directory recorded by `zoxide`            | `N` |          `<leader>fz`          |
 |                       find project                        | `N` |          `<leader>fp`          |
-|                        add project                        | `N` |    `<leader>fp`then`<C-A>`     |
-|                      delete project                       | `N` |    `<leader>fp`then`<C-D>`     |
 |               **Vanilla vim operations**                  |     |                                |
 |                    escape insert mode                     | `I` |              `jk`              |
 |           \[fold current\]/\[unfold collapsed\] block     | `I` |            `<S-Tab>`           |
@@ -77,7 +75,7 @@ The default **leader** key is `<Space>`.
 |                      next candidate                       | `I` |         `<Tab>`/`<C-n>`        |
 |                      prev candidate                       | `I` |        `<S-Tab>`/`<C-p>`       |
 |                    confirm candidate                      | `I` |            `<Enter>`           |
-|                 close completion window                   | `I` |             `<C-e>`            |
+|                 close completion window                   | `I` |             `<C-w>`            |
 |                  **Navigate in snippet**                  |     |                                |
 |                   next snippet's block                    | `I` |             `<Tab>`            |
 |                   prev snippet's block                    | `I` |            `<S-Tab>`           |
