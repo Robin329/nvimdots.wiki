@@ -1,7 +1,7 @@
 ## Internal relationship
 The plugin dependency diagram is as follows _(click to enlarge)_:
 
-[![dep-diag](https://user-images.githubusercontent.com/50296129/231785134-40489dd8-be2e-4de1-877a-f274956868ff.svg)](https://user-images.githubusercontent.com/50296129/231785134-40489dd8-be2e-4de1-877a-f274956868ff.svg)
+[![dep-diag](https://user-images.githubusercontent.com/50296129/236658040-23e16db4-f46b-4a54-8de0-6867127ad34a.svg)](https://user-images.githubusercontent.com/50296129/236658040-23e16db4-f46b-4a54-8de0-6867127ad34a.svg)
 
 - Legend:
 
@@ -88,7 +88,8 @@ digraph plugins_load_seq {
 	BufReadPost -> "bufferline.nvim" [color="0.649 0.701 0.701"];
 	BufReadPost -> "nvim-scrollview" [color="0.649 0.701 0.701"];
 	BufReadPost -> "fidget.nvim" [color="0.649 0.701 0.701"];
-	"nvim-treesitter" -> "nvim-treesitter-textobjects" [color="0.649 0.701 0.701"];
+	"nvim-treesitter" -> "nvim-treesitter-context" [color="0.649 0.701 0.701"];
+	"nvim-treesitter-context" -> "nvim-treesitter-textobjects" [color="0.649 0.701 0.701"];
 	"nvim-treesitter-textobjects" -> "nvim-ts-rainbow" [color="0.649 0.701 0.701"];
 	"nvim-ts-rainbow" -> "nvim-ts-context-commentstring" [color="0.649 0.701 0.701"];
 	"nvim-ts-context-commentstring" -> "nvim-ts-hint-textobject" [color="0.649 0.701 0.701"];
@@ -206,6 +207,7 @@ start [color="0.650 0.200 1.000"];
 "vim-easy-align" [color="0.650 0.200 1.000"];
 "vim-illuminate" [color="0.650 0.200 1.000"];
 "nvim-treesitter" [color="0.650 0.200 1.000"];
+"nvim-treesitter-context" [color="0.650 0.200 1.000"];
 "nvim-treesitter-textobjects" [color="0.650 0.200 1.000"];
 "nvim-ts-rainbow" [color="0.650 0.200 1.000"];
 "nvim-ts-context-commentstring" [color="0.650 0.200 1.000"];
@@ -325,6 +327,7 @@ CursorHoldI [color="0.590 0.273 1.000"];
 - **[romainl/vim-cool](https://github.com/romainl/vim-cool)**: auto-clear highlight after search  
 - **[lambdalisue/suda.vim](https://github.com/lambdalisue/suda.vim)**: allows one to edit a file with prevledges from an unprivledged session  
 - **[nvim-treesitter/nvim-treesitter](https://github.com/nvim-treesitter/nvim-treesitter)**: super powerful code highlighter  
+	- **[nvim-treesitter-context](https://github.com/nvim-treesitter/nvim-treesitter-context)**: shows the context of the currently visible buffer contents  
 	- **[nvim-treesitter/nvim-treesitter-textobjects](https://github.com/nvim-treesitter/nvim-treesitter-textobjects)**: move between textobjects  
 	- **[p00f/nvim-ts-rainbow](https://github.com/p00f/nvim-ts-rainbow)**: rainbow brackets  
 	- **[JoosepAlviste/nvim-ts-context-commentstring](https://github.com/JoosepAlviste/nvim-ts-context-commentstring)**: context-based comment  
