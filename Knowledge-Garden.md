@@ -19,6 +19,8 @@
     - [How can I clean these error for C++20](https://github.com/ayamir/nvimdots/issues/614)
 - pyright related issues
     - [pyright couldn't resolve submoudle.](https://github.com/ayamir/nvimdots/issues/562#issuecomment-1465083112)
+- pylsp related issues
+    - [Add 3rd party modules to pylsp autocompletion](https://github.com/ayamir/nvimdots/discussions/708#discussioncomment-5945187)
 
 <br/>
 
