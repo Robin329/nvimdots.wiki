@@ -2,7 +2,7 @@ The default **leader** key is `<Space>`.
 
 |                          Effect                           | Mode |            Shortcut           |
 | :-------------------------------------------------------: |:-:  | :----------------------------: |
-|              open vscode like command panel               | `N` |            `<C-p>`             |
+|              open vscode-like command panel               | `N` |            `<C-p>`             |
 |                        sync plugins                       | `N` |          `<leader>ps`          |
 |                       clean plugins                       | `N` |          `<leader>px`          |
 |                    check plugins update                   | `N` |          `<leader>pc`          |
