@@ -13,6 +13,8 @@ To make sqlite work with lua, manually grab the dlls from [sqlite.org/download.h
 
 Please refer to [the FAQ](https://github.com/neovim/neovim/wiki/FAQ#how-to-use-the-windows-clipboard-from-wsl) and add `win32yank.exe` to your path.
 
+We don't use `clip.exe` to copy because it can't handle UTF-8 string correctly, details: https://github.com/ayamir/nvimdots/issues/762
+
 
 ## LSP servers don't autostart.
 
