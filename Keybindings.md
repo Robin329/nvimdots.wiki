@@ -1,5 +1,11 @@
 The default **leader** key is `<Space>`.
 
++ `<C-p>` means press `<Ctrl>` and `p` simultaneously.
++ `<A-d>` means press `<Alt>` and `d` simultaneously.
++ `<leader>ps` means press `<leader>` then `p` then `s`.
+
+For `macOS` users, please refer to [this](https://github.com/ayamir/nvimdots/issues/344#issuecomment-1333725188) to make `Alt` key works.
+
 |                          Effect                           | Mode |            Shortcut           |
 | :-------------------------------------------------------: |:-:  | :----------------------------: |
 |              open vscode-like command panel               | `N` |            `<C-p>`             |
