@@ -1,5 +1,9 @@
 The default **leader** key is `<Space>`.
 
++ mode:
+  + `N` -> Normal mode
+  + `I` -> Insert mode
+  + `V` -> Visual mode
 + `<C-p>` means press `<Ctrl>` and `p` simultaneously.
 + `<A-d>` means press `<Alt>` and `d` simultaneously.
 + `<leader>ps` means press `<leader>` then `p` then `s`.
