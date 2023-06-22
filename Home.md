@@ -1,6 +1,6 @@
 Welcome to the nvimdots wiki!
 
-This is a neovim setup which try to be easy to use and custom.
+This is a Neovim config written in `lua` aiming to provide a base configuration that is easy to use and customize.
 
 ## Use directly
 
