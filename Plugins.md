@@ -1,7 +1,7 @@
 ## Internal relationship
-The plugin dependency diagram is as follows _(click to enlarge)_:
+The plugins' dependency tree is as follows _(click to enlarge)_:
 
-[![dep-diag](https://user-images.githubusercontent.com/50296129/236658040-23e16db4-f46b-4a54-8de0-6867127ad34a.svg)](https://user-images.githubusercontent.com/50296129/236658040-23e16db4-f46b-4a54-8de0-6867127ad34a.svg)
+[![dep-diag](https://github.com/ayamir/nvimdots/assets/50296129/40fbf356-74f1-47b5-9746-0bb125ee0ebc)](https://github.com/ayamir/nvimdots/assets/50296129/40fbf356-74f1-47b5-9746-0bb125ee0ebc)
 
 - Legend:
 
@@ -134,7 +134,7 @@ digraph plugins_load_seq {
 	"nvim-treesitter" -> "neodim" [color="0.649 0.701 0.701" style="dashed"];
 
 	"self-contained" -> "vim-easy-align" [color="0.649 0.701 0.701"];
-	"self-contained" -> "auto-session" [color="0.649 0.701 0.701"];
+	"self-contained" -> "persisted.nvim" [color="0.649 0.701 0.701"];
 	"self-contained" -> "toggleterm.nvim" [color="0.649 0.701 0.701"];
 	"self-contained" -> "nvim-dap" [color="0.649 0.701 0.701"];
 	"self-contained" -> "nord.nvim" [color="0.649 0.701 0.701"];
@@ -221,7 +221,7 @@ start [color="0.650 0.200 1.000"];
 "neoscroll.nvim" [color="0.650 0.200 1.000"];
 "toggleterm.nvim" [color="0.650 0.200 1.000"];
 "nvim-colorizer.lua" [color="0.650 0.200 1.000"];
-"auto-session" [color="0.650 0.200 1.000"];
+"persisted.nvim" [color="0.650 0.200 1.000"];
 "better-escape.nvim" [color="0.650 0.200 1.000"];
 "nvim-dap" [color="0.650 0.200 1.000"];
 "nvim-dap-ui" [color="0.650 0.200 1.000"];
@@ -313,7 +313,7 @@ CursorHoldI [color="0.590 0.273 1.000"];
 
 - **[rainbowhxch/accelerated-jk.nvim](https://github.com/rainbowhxch/accelerated-jk.nvim)**: accelerated `j`/`k`  
 - **[m4xshen/autoclose.nvim](https://github.com/m4xshen/autoclose.nvim)**: auto pairs & closes brackets  
-- **[rmagatti/auto-session](https://github.com/rmagatti/auto-session)**: session management  
+- **[olimorris/persisted.nvim](https://github.com/olimorris/persisted.nvim)**: session management  
 - **[max397574/better-escape.nvim](https://github.com/max397574/better-escape.nvim)**: replace `esc` with `jk`  
 - **[LunarVim/bigfile.nvim](https://github.com/LunarVim/bigfile.nvim)**: provide support for editing large files  
 - **[ojroques/nvim-bufdel](https://github.com/ojroques/nvim-bufdel)**: close buffer gently with `bufferline.nvim`  
