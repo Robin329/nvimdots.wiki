@@ -4,11 +4,11 @@ The default **leader** key is `<Space>`.
   + `N` -> Normal mode
   + `I` -> Insert mode
   + `V` -> Visual mode
-+ `<C-p>` means press `<Ctrl>` and `p` simultaneously.
-+ `<A-d>` means press `<Alt>` and `d` simultaneously.
-+ `<leader>ps` means press `<leader>` then `p` then `s`.
++ `<C-p>` means pressing `<Ctrl>` and `p` simultaneously.
++ `<A-d>` means pressing `<Alt>` and `d` simultaneously.
++ `<leader>ps` means pressing `<leader>` then `p` then `s`.
 
-For `macOS` users, please refer to [this](https://github.com/ayamir/nvimdots/issues/344#issuecomment-1333725188) to make `Alt` key works.
+For `macOS` users, please refer to [this issue](https://github.com/ayamir/nvimdots/issues/344#issuecomment-1333725188) to make `Alt` key work.
 
 |                          Effect                           | Mode |            Shortcut           |
 | :-------------------------------------------------------: |:-:  | :----------------------------: |
@@ -55,6 +55,7 @@ For `macOS` users, please refer to [this](https://github.com/ayamir/nvimdots/iss
 |               find file in current project                | `N` |          `<leader>ff`          |
 |               find buffer in opened buffers               | `N` |          `<leader>fb`          |
 |       search for the string under cursor in cwd           | `N` |          `<leader>fs`          |
+|                search for recorded sessions               | `N` |          `<leader>fd`          |
 |                   find file in history                    | `N` |          `<leader>fe`          |
 |            find directory recorded by `zoxide`            | `N` |          `<leader>fz`          |
 |                       find project                        | `N` |          `<leader>fp`          |
@@ -125,10 +126,10 @@ For `macOS` users, please refer to [this](https://github.com/ayamir/nvimdots/iss
 |                   **Markdown preview**                    |     |                                |
 |                  toggle MarkdownPreView                   | `N` |            `<F12>`             |
 |                  **Session management**                   |     |                                |
-|                   Save current session                    | `N` |          `<leader>ss`          |
-|                   Restore last session                    | `N` |          `<leader>sr`          |
-|                    Delete last session                    | `N` |          `<leader>sd`          |
-|   **Debug mode(supports c&cpp&rustgolang&python now)**    |     |                                |
+|                 Save the current session                  | `N` |          `<leader>ss`          |
+|   Load the session for the current dir (and git branch)   | `N` |          `<leader>sl`          |
+|                Delete the current session                 | `N` |          `<leader>sd`          |
+|   **Debug mode(supports c&cpp&rust&golang&python now)**   |     |                                |
 |                    Debug continue(run)                    | `N` |               `F6`             |
 |                     Debug disconnect                      | `N` |               `F7`             |
 |                  Debug toggle breakpoint                  | `N` |               `F8`             |
