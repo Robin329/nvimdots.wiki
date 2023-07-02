@@ -1,7 +1,7 @@
 ## Internal relationship
 The plugins' dependency tree is as follows _(click to enlarge)_:
 
-[![dep-diag](https://github.com/ayamir/nvimdots/assets/50296129/40fbf356-74f1-47b5-9746-0bb125ee0ebc)](https://github.com/ayamir/nvimdots/assets/50296129/40fbf356-74f1-47b5-9746-0bb125ee0ebc)
+[![dep-diag](https://github.com/ayamir/nvimdots/assets/50296129/4b49e54b-254c-4543-8648-d4a41b521425)](https://github.com/ayamir/nvimdots/assets/50296129/4b49e54b-254c-4543-8648-d4a41b521425)
 
 - Legend:
 
@@ -80,7 +80,6 @@ digraph plugins_load_seq {
 	BufReadPost -> "hop.nvim" [color="0.649 0.701 0.701"];
 	BufReadPost -> "neoscroll.nvim" [color="0.649 0.701 0.701"];
 	BufReadPost -> "nvim-bufdel" [color="0.649 0.701 0.701"];
-	BufReadPost -> "stabilize.nvim" [color="0.649 0.701 0.701"];
 	BufReadPost -> "smartyank.nvim" [color="0.649 0.701 0.701"];
 	BufReadPost -> "fcitx5.nvim (opt)" [color="0.649 0.701 0.701"];
 	BufReadPost -> "project.nvim" [color="0.649 0.701 0.701"];
@@ -103,7 +102,6 @@ digraph plugins_load_seq {
 	InsertEnter -> "copilot.lua" [color="0.649 0.701 0.701"];
 	InsertEnter -> "autoclose.nvim" [color="0.649 0.701 0.701"];
 	"copilot.lua" -> "copilot-cmp" [color="0.649 0.701 0.701"];
-	"lspkind.nvim" -> "nvim-cmp" [color="0.649 0.701 0.701" style="dashed"];
 	"LuaSnip" -> "cmp_luasnip" [color="0.649 0.701 0.701" style="dashed"];
 	"cmp-under-comparator" -> "nvim-cmp" [color="0.649 0.701 0.701" style="dashed"];
 	"cmp_luasnip" -> "cmp-nvim-lsp" [color="0.649 0.701 0.701" style="dashed"];
@@ -186,7 +184,6 @@ start [color="0.650 0.200 1.000"];
 "lspsaga.nvim" [color="0.650 0.200 1.000"];
 "lsp_signature.nvim" [color="0.650 0.200 1.000"];
 "nvim-cmp" [color="0.650 0.200 1.000"];
-"lspkind.nvim" [color="0.650 0.200 1.000"];
 "cmp-under-comparator" [color="0.650 0.200 1.000"];
 "LuaSnip" [color="0.650 0.200 1.000"];
 "cmp_luasnip" [color="0.650 0.200 1.000"];
@@ -230,7 +227,6 @@ start [color="0.650 0.200 1.000"];
 "specs.nvim" [color="0.650 0.200 1.000"];
 "tabout.nvim" [color="0.650 0.200 1.000"];
 "diffview.nvim" [color="0.650 0.200 1.000"];
-"stabilize.nvim" [color="0.650 0.200 1.000"];
 "smartyank.nvim" [color="0.650 0.200 1.000"];
 "fcitx5.nvim (opt)" [color="0.650 0.200 1.000" shape=doubleoctagon];
 "vim-go" [color="0.650 0.200 1.000"];
@@ -293,7 +289,6 @@ CursorHoldI [color="0.590 0.273 1.000"];
 - **[hrsh7th/nvim-cmp](https://github.com/hrsh7th/nvim-cmp)**: auto completion plugin for Neovim  
 	- **[L3MON4D3/LuaSnip](https://github.com/L3MON4D3/LuaSnip)**: snippets completion engine for `nvim-cmp`  
 		- **[rafamadriz/friendly-snippets](https://github.com/rafamadriz/friendly-snippets)**: snippets source for `LusSnip`  
-	- **[onsails/lspkind.nvim](https://github.com/onsails/lspkind.nvim)**: VSCode-like pictograms for completion items  
 	- **[lukas-reineke/cmp-under-comparator](https://github.com/lukas-reineke/cmp-under-comparator)**: better completion sorting for underline items in `nvim-cmp`  
 	- **[saadparwaiz1/cmp_luasnip](https://github.com/saadparwaiz1/cmp_luasnip)**: luasnip source for `nvim-cmp`  
 	- **[hrsh7th/cmp-nvim-lsp](https://github.com/hrsh7th/cmp-nvim-lsp)**: lsp source for `nvim-cmp`  
@@ -323,7 +318,6 @@ CursorHoldI [color="0.590 0.273 1.000"];
 - **[junegunn/vim-easy-align](https://github.com/junegunn/vim-easy-align)**: easy alignment  
 - **[phaazon/hop.nvim](https://github.com/phaazon/hop.nvim)**: better motion jumping  
 - **[RRethy/vim-illuminate](https://github.com/RRethy/vim-illuminate)**: highlight current cursor word  
-- **[luukvbaal/stabilize.nvim](https://github.com/luukvbaal/stabilize.nvim)**: stabilize buffer content on window toggle events  
 - **[romainl/vim-cool](https://github.com/romainl/vim-cool)**: auto-clear highlight after search  
 - **[lambdalisue/suda.vim](https://github.com/lambdalisue/suda.vim)**: allows one to edit a file with prevledges from an unprivledged session  
 - **[nvim-treesitter/nvim-treesitter](https://github.com/nvim-treesitter/nvim-treesitter)**: super powerful code highlighter  
