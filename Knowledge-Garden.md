@@ -17,6 +17,7 @@
     - [no support c++11, and include my head ERROR](https://github.com/ayamir/nvimdots/issues/584#issuecomment-1475572928)
     - [Disable clang-tidy for clangd, but not effective](https://github.com/ayamir/nvimdots/issues/585)
     - [How can I clean these error for C++20](https://github.com/ayamir/nvimdots/issues/614)
+    - [How to jump to `var` and `struct` definitions using `clangd` via `gd/gD`?](https://github.com/ayamir/nvimdots/discussions/836#discussioncomment-6350284)
 - pyright related issues
     - [pyright couldn't resolve submoudle.](https://github.com/ayamir/nvimdots/issues/562#issuecomment-1465083112)
 - pylsp related issues
