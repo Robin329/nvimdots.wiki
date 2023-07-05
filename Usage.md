@@ -1,3 +1,5 @@
+Get to know this configuration: `:Tutor dots`!
+
 ## Universal settings
 All commonly used entries have been implemented in [`settings.lua`](https://github.com/ayamir/nvimdots/blob/main/lua/core/settings.lua).
 
