@@ -103,4 +103,4 @@ You can use `:checkhealth` command to check whether all modules works or not.
 
 You can configure these tools in your own habit like `.eslintrc.js` and `.prettierrc.json`.
 
-Last but not least, we wrote `dots.tutor` for new users to be familar with this config ASAP, just `nvim dots.tutor` and enjoy it!
+Last but not least, we wrote `dots.tutor` for new users to be familar with this config ASAP, just `:Tutor dots` and enjoy it!
