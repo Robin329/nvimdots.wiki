@@ -28,7 +28,7 @@ Host github
 # neovim version >= 0.7
 paru -S git lazygit zoxide ripgrep sqlite fd yarn nerd-fonts-jetbrains-mono lldb nvm make unzip neovim
 
-# nodejs required by github-copilot
+# nodejs required by copilot.lua
 # node version must > 16.x (18 for example)
 nvm install 18
 nvm use 18
