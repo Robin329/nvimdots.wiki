@@ -29,9 +29,9 @@ Host github
 paru -S git lazygit zoxide ripgrep sqlite fd yarn nerd-fonts-jetbrains-mono lldb nvm make unzip neovim
 
 # nodejs required by github-copilot
-# node version should be latest LTS (version < 18)
-nvm install 16
-nvm use 16
+# node version must > 16.x (18 for example)
+nvm install 18
+nvm use 18
 
 # for neovim python module
 pip install neovim --user
