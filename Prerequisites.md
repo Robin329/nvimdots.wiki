@@ -36,7 +36,8 @@ nvm use 18
 # cargo/rustc required by sniprun and rustfmt
 curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
 rustup update
-source ~/.[ba/z]shrc 
+source ~/.[ba/z]shrc
+rustup component add rustfmt
 
 # for neovim python module
 pip install neovim --user
