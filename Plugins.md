@@ -1,7 +1,7 @@
 ## Internal relationship
 The plugins' dependency tree is as follows _(click to enlarge)_:
 
-[![dep-diag](https://github.com/ayamir/nvimdots/assets/50296129/4b49e54b-254c-4543-8648-d4a41b521425)](https://github.com/ayamir/nvimdots/assets/50296129/4b49e54b-254c-4543-8648-d4a41b521425)
+[![dep-diag](https://github.com/ayamir/nvimdots/assets/50296129/cf74b405-1d7c-493b-a064-31dc529a82be)](https://github.com/ayamir/nvimdots/assets/50296129/cf74b405-1d7c-493b-a064-31dc529a82be)
 
 - Legend:
 
@@ -38,7 +38,6 @@ digraph plugins_load_seq {
 	init -> start [color="0.649 0.701 0.701"];
 	init -> "self-contained" [color="0.649 0.701 0.701"];
 	start -> "catppuccin" [color="0.649 0.701 0.701"];
-	"nvim-treesitter" -> "bigfile.nvim" [color="0.649 0.701 0.701" style="dashed"];
 	start -> "bigfile.nvim" [color="0.649 0.701 0.701"];
 
 	opt -> VeryLazy [color="0.619 0.714 0.714"];
@@ -57,36 +56,22 @@ digraph plugins_load_seq {
 
 	BufWinEnter -> "alpha-nvim" [color="0.649 0.701 0.701"];
 
-	"mason-lspconfig.nvim" -> "mason.nvim" [color="0.649 0.701 0.701" style="dashed"];
-	"mason.nvim" -> "nvim-lspconfig" [color="0.649 0.701 0.701" style="dashed"];
-	BufNewFile -> "nvim-lspconfig" [color="0.649 0.701 0.701"];
 	BufNewFile -> "bufferline.nvim" [color="0.649 0.701 0.701"];
+	BufNewFile -> "nvim-scrollview" [color="0.649 0.701 0.701"];
 	BufNewFile -> "lualine.nvim" [color="0.649 0.701 0.701"];
-	BufNewFile -> "clever-f.vim" [color="0.649 0.701 0.701"];
 
-	BufAdd -> "nvim-lspconfig" [color="0.649 0.701 0.701"];
 	BufAdd -> "bufferline.nvim" [color="0.649 0.701 0.701"];
+	BufAdd -> "nvim-scrollview" [color="0.649 0.701 0.701"];
 	BufAdd -> "lualine.nvim" [color="0.649 0.701 0.701"];
-	BufAdd -> "clever-f.vim" [color="0.649 0.701 0.701"];
 
-	BufReadPre -> "nvim-lspconfig" [color="0.649 0.701 0.701"];
-	"nvim-lspconfig" -> "lspsaga.nvim" [color="0.649 0.701 0.701"];
-	"nvim-lspconfig" -> "lsp_signature.nvim" [color="0.649 0.701 0.701"];
-	"nvim-lspconfig" -> "lualine.nvim" [color="0.649 0.701 0.701"];
-	"nvim-lspconfig" -> "mason.nvim" [color="0.649 0.701 0.701"];
-	"lspsaga.nvim" -> "lualine.nvim" [color="0.649 0.701 0.701"];
-
-	BufReadPost -> "clever-f.vim" [color="0.649 0.701 0.701"];
 	BufReadPost -> "hop.nvim" [color="0.649 0.701 0.701"];
-	BufReadPost -> "neoscroll.nvim" [color="0.649 0.701 0.701"];
-	BufReadPost -> "nvim-bufdel" [color="0.649 0.701 0.701"];
 	BufReadPost -> "smartyank.nvim" [color="0.649 0.701 0.701"];
 	BufReadPost -> "fcitx5.nvim (opt)" [color="0.649 0.701 0.701"];
-	BufReadPost -> "project.nvim" [color="0.649 0.701 0.701"];
 	BufReadPost -> "indent-blankline.nvim" [color="0.649 0.701 0.701"];
 	BufReadPost -> "bufferline.nvim" [color="0.649 0.701 0.701"];
 	BufReadPost -> "nvim-scrollview" [color="0.649 0.701 0.701"];
 	BufReadPost -> "fidget.nvim" [color="0.649 0.701 0.701"];
+	BufReadPost -> "nvim-treesitter" [color="0.649 0.701 0.701"];
 	"nvim-treesitter" -> "nvim-treesitter-context" [color="0.649 0.701 0.701"];
 	"nvim-treesitter-context" -> "nvim-treesitter-textobjects" [color="0.649 0.701 0.701"];
 	"nvim-treesitter-textobjects" -> "nvim-ts-rainbow" [color="0.649 0.701 0.701"];
@@ -118,15 +103,25 @@ digraph plugins_load_seq {
 	"friendly-snippets" -> "LuaSnip" [color="0.649 0.701 0.701" style="dashed"];
 	
 	CursorHold -> "Comment.nvim" [color="0.649 0.701 0.701"];
+	CursorHold -> "clever-f.vim" [color="0.649 0.701 0.701"];
 	CursorHold -> "better-escape.nvim" [color="0.649 0.701 0.701"];
 	CursorHold -> "vim-illuminate" [color="0.649 0.701 0.701"];
-	CursorHold -> "nvim-treesitter" [color="0.649 0.701 0.701"];
 	CursorHold -> "gitsigns.nvim" [color="0.649 0.701 0.701"];
+	CursorHold -> "project.nvim" [color="0.649 0.701 0.701"];
+	CursorHold -> "neoscroll.nvim" [color="0.649 0.701 0.701"];
 	CursorHold -> "which-key.nvim" [color="0.649 0.701 0.701"];
 	CursorHold -> "paint.nvim" [color="0.649 0.701 0.701"];
 	"mason-null-ls.nvim" -> "null-ls.nvim" [color="0.649 0.701 0.701" style="dashed"];
 	# "plenary.nvim" -> "null-ls.nvim" [color="0.649 0.701 0.701" style="dashed"];
 	CursorHold -> "null-ls.nvim" [color="0.649 0.701 0.701"];
+	"mason-lspconfig.nvim" -> "mason.nvim" [color="0.649 0.701 0.701" style="dashed"];
+	"mason.nvim" -> "nvim-lspconfig" [color="0.649 0.701 0.701" style="dashed"];
+	CursorHold -> "nvim-lspconfig" [color="0.649 0.701 0.701"];
+	"nvim-lspconfig" -> "lspsaga.nvim" [color="0.649 0.701 0.701"];
+	"nvim-lspconfig" -> "lsp_signature.nvim" [color="0.649 0.701 0.701"];
+	"nvim-lspconfig" -> "lualine.nvim" [color="0.649 0.701 0.701"];
+	"nvim-lspconfig" -> "mason.nvim" [color="0.649 0.701 0.701"];
+	"lspsaga.nvim" -> "lualine.nvim" [color="0.649 0.701 0.701"];
 
 	LspAttach -> "neodim" [color="0.649 0.701 0.701"];
 	"nvim-treesitter" -> "neodim" [color="0.649 0.701 0.701" style="dashed"];
@@ -134,6 +129,7 @@ digraph plugins_load_seq {
 	"self-contained" -> "vim-easy-align" [color="0.649 0.701 0.701"];
 	"self-contained" -> "persisted.nvim" [color="0.649 0.701 0.701"];
 	"self-contained" -> "toggleterm.nvim" [color="0.649 0.701 0.701"];
+	"self-contained" -> "nvim-bufdel" [color="0.649 0.701 0.701"];
 	"self-contained" -> "nvim-dap" [color="0.649 0.701 0.701"];
 	"self-contained" -> "nord.nvim" [color="0.649 0.701 0.701"];
 	"self-contained" -> "edge" [color="0.649 0.701 0.701"];
