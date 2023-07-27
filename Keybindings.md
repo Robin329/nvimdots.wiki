@@ -130,6 +130,7 @@ For `macOS` users, please refer to [this issue](https://github.com/ayamir/nvimdo
 |   Load the session for the current dir (and git branch)   | `N` |          `<leader>sl`          |
 |                Delete the current session                 | `N` |          `<leader>sd`          |
 |   **Debug mode(supports c&cpp&rust&golang&python now)**   |     |                                |
+|       Evaluate the expression under cursor/selection      | `N/V` |              `K`             |
 |                    Debug continue(run)                    | `N` |               `F6`             |
 |                     Debug disconnect                      | `N` |               `F7`             |
 |                  Debug toggle breakpoint                  | `N` |               `F8`             |
@@ -139,7 +140,7 @@ For `macOS` users, please refer to [this issue](https://github.com/ayamir/nvimdo
 |                      Debug run last                       | `N` |          `<leader>dl`          |
 |                    Debug run to cursor                    | `N` |          `<leader>dc`          |
 |            Debug set breakpoint with condition            | `N` |          `<leader>db`          |
-|                      Debug open repl                      | `N` |          `<leader>do`          |
+|            Debug set breakpoint with condition            | `N` |          `<leader>db`          |
 |                    **Git management**                     |     |                                |
 |           open `lazygit` in current directory             | `N` |          `<leader>g`           |
 |                    Enter vim-fugitive                     | `N` |          `<leader>G`           |
