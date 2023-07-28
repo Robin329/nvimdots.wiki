@@ -26,7 +26,8 @@ Host github
 # make required by fzf
 # unzip required by mason
 # neovim version >= 0.7
-paru -S git lazygit zoxide ripgrep sqlite fd yarn nerd-fonts-jetbrains-mono lldb nvm make unzip neovim
+# python-pynvim for neovim python module
+paru -S git lazygit zoxide ripgrep sqlite fd yarn nerd-fonts-jetbrains-mono lldb nvm make unzip neovim python-pynvim
 
 # nodejs required by copilot.lua
 # node version must > 16.x (18 for example)
@@ -36,9 +37,6 @@ nvm use 18
 # cargo/rustc required by sniprun and rustfmt
 paru -S rustup
 rustup toolchain install nightly # or stable
-
-# for neovim python module
-pip install neovim --user
 ```
 
 Other GNU/Linux distros and macOS also need packages listed above, please ensure you installed all of them before you use this config.
