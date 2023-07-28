@@ -103,6 +103,8 @@ Also, you can disable format-on-save for specific workspace by add its path in `
 
 You can use `:checkhealth` command to check whether all modules works or not.
 
+The python module is always needed, so make sure you have installed it if you `nvim` in virtual env like `venv`, `conda` etc.
+
 You can configure these tools in your own habit like `.eslintrc.js` and `.prettierrc.json`.
 
 Last but not least, we wrote `dots.tutor` for new users to be familar with this config ASAP, just `:Tutor dots` and enjoy it!
