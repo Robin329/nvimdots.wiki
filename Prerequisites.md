@@ -20,14 +20,14 @@ Host github
 # sqlite required by telescope-frecency
 # fd required by telescope file search engine
 # yarn required by markdown preview
-# nerd-fonts-jetbrains-mono required by devicons and neovide font
+# ttf-jetbrains-mono-nerd required by devicons and neovide font
 # lldb for lldb-vscode required by debug c/cpp/rust program
 # nvm for node version manager
 # make required by fzf
 # unzip required by mason
 # neovim version >= 0.7
 # python-pynvim for neovim python module
-paru -S git lazygit zoxide ripgrep sqlite fd yarn nerd-fonts-jetbrains-mono lldb nvm make unzip neovim python-pynvim
+paru -S git lazygit zoxide ripgrep sqlite fd yarn ttf-jetbrains-mono-nerd lldb nvm make unzip neovim python-pynvim
 
 # nodejs required by copilot.lua
 # node version must > 16.x (18 for example)
