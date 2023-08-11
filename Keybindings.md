@@ -52,6 +52,7 @@ For `macOS` users, please refer to [this issue](https://github.com/Robin329/nvim
 |           toggle file/directory begin with dot            | `N` |              `H`               |
 |   toggle hidden file/directory configured in nvim-tree    | `N` |              `I`               |
 |                 **Telescope Operations**                  |     |                                |
+
 |               find file in recently opened                | `N` |          `<leader>fr`          |
 |             find keyword in current project               | `N` |          `<leader>fw`          |
 |               find file in current project                | `N` |          `<leader>ff`          |

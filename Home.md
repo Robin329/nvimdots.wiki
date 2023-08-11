@@ -29,4 +29,3 @@ Refer to [Knowledge Garden](https://github.com/Robin329/nvimdots/wiki/Knowledge-
 <br/>
 
 Thanks for using!
-
