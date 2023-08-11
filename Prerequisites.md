@@ -60,7 +60,7 @@ cargo install tree-sitter-cli
 sudo pacman -S wezterm kitty
 ```
 
-You need to set `nerd font`(such as `JetBrainsMono Nerd Font`) as your terminal font to show icons. 
+You need to set `nerd font`(such as `JetBrainsMono Nerd Font`) as your terminal font to show icons.
 
 ## Recommended GUI apps
 [neovide](https://github.com/neovide/neovide), [goneovim](https://github.com/akiyosi/goneovim), [nvui](https://github.com/rohit-px2/nvui)
@@ -75,7 +75,7 @@ paru -S neovide goneovim-git nvui
 + `:MasonInstall rust-analyzer` for `rust`
 + `:MasonInstall json-lsp` for `json`
 
-The default html server has bug which does not support embeded javascript completion. 
+The default html server has bug which does not support embeded javascript completion.
 
 So you need to install [vscode-html-languageserver-bin](https://github.com/vscode-langservers/vscode-html-languageserver-bin) manually which will be started when you open `html` file.
 
@@ -85,7 +85,7 @@ npm i -g vscode-html-languageserver-bin
 
 - For [nvim-treesitter](https://github.com/nvim-treesitter/nvim-treesitter#supported-languages), ensure installed parsers are configured at `lua/modules/editor/config.lua/config.nvim_treesitter()`, you can add or remove parsers on your own demand.
 
-All of format/lint tools is configured [here](https://github.com/ayamir/nvimdots/blob/main/lua/modules/configs/completion/lsp.lua#L127).
+All of format/lint tools is configured [here](https://github.com/Robin329/nvimdots/blob/main/lua/modules/configs/completion/lsp.lua#L127).
 You can use `:MasonInstall` to install them easily.
 
 + `:MasonInstall vint` for `vimscript`

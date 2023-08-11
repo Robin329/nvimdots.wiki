@@ -8,7 +8,7 @@ The default **leader** key is `<Space>`.
 + `<A-d>` means pressing `<Alt>` and `d` simultaneously.
 + `<leader>ps` means pressing `<leader>` then `p` then `s`.
 
-For `macOS` users, please refer to [this issue](https://github.com/ayamir/nvimdots/issues/344#issuecomment-1333725188) to make `Alt` key work.
+For `macOS` users, please refer to [this issue](https://github.com/Robin329/nvimdots/issues/344#issuecomment-1333725188) to make `Alt` key work.
 
 |                          Effect                           | Mode |            Shortcut           |
 | :-------------------------------------------------------: |:-:  | :----------------------------: |

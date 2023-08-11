@@ -7,13 +7,13 @@ Add `vim.api.nvim_command("set runtimepath+=" .. global.home .. "/path/to/nvim-q
 
 ## Cannot load module 'libsqlite3' or similar issues on Windows
 
-To make sqlite work with lua, manually grab the dlls from [sqlite.org/download.html](https://www.sqlite.org/download.html) and replace `vim.g.sqlite_clib_path` with your path at the bottom of `lua/core/options.lua`. Please make you are downloading the same version of dlls as the version of `sqlite/sqlite3` on your windows machine. 
+To make sqlite work with lua, manually grab the dlls from [sqlite.org/download.html](https://www.sqlite.org/download.html) and replace `vim.g.sqlite_clib_path` with your path at the bottom of `lua/core/options.lua`. Please make you are downloading the same version of dlls as the version of `sqlite/sqlite3` on your windows machine.
 
 ## Clipboard for WSL2 users
 
 Please refer to [the FAQ](https://github.com/neovim/neovim/wiki/FAQ#how-to-use-the-windows-clipboard-from-wsl) and add `win32yank.exe` to your path.
 
-We don't use `clip.exe` to copy because it can't handle UTF-8 string correctly, details: https://github.com/ayamir/nvimdots/issues/762
+We don't use `clip.exe` to copy because it can't handle UTF-8 string correctly, details: https://github.com/Robin329/nvimdots/issues/762
 
 
 ## LSP servers don't autostart.
@@ -43,17 +43,17 @@ So you need add your snippets follow these steps:
 
 1. Check the language's snippet file place defined in `package.json`.
 
-![go.json place](https://raw.githubusercontent.com/ayamir/blog-imgs/main/20211223170133.png)
+![go.json place](https://raw.githubusercontent.com/Robin329/blog-imgs/main/20211223170133.png)
 
 2. So create `snippets/go.json` and fill content like this:
 
 `touch snippets/go.json`
 
-![go.json content](https://raw.githubusercontent.com/ayamir/blog-imgs/main/20211223170354.png)
+![go.json content](https://raw.githubusercontent.com/Robin329/blog-imgs/main/20211223170354.png)
 
 3. Finally, check the new snippets!
 
-![result](https://raw.githubusercontent.com/ayamir/blog-imgs/main/20211223170622.png)
+![result](https://raw.githubusercontent.com/Robin329/blog-imgs/main/20211223170622.png)
 
 ## LSP server start failed
 
