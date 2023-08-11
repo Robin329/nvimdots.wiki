@@ -14,62 +14,61 @@ For `macOS` users, please refer to [this issue](https://github.com/Robin329/nvim
 
 |                          Effect                           | Mode |            Shortcut           |
 | :-------------------------------------------------------: |:-:  | :----------------------------: |
-|              open vscode-like command panel               | `N` |            `<C-p>`             |
-|                        sync plugins                       | `N` |          `<leader>ps`          |
-|                       clean plugins                       | `N` |          `<leader>px`          |
-|                    check plugins update                   | `N` |          `<leader>pc`          |
-|                     toggle nvim-tree                      | `N` |            `<C-n>`             |
-|                    refresh nvim-tree                      | `N` |          `<leader>nr`          |
-|                      toggle undotree                      | `N` |          `<leader>u`           |
-|                       **Terminal**                        |     |                                |
-|                toggle vertical terminal                   | `N` |        `<A-\>`/`<F5>`          |
-|                toggle horizontal terminal                 | `N` |            `<C-\>`             |
-|                 toggle floating terminal                  | `N` |            `<A-d>`             |
-|                       quit terminal                       | `I` |            `<C-d>`             |
-|                   **Buffer navigation**                   |     |                                |
+|              打开类似vscode的panel(包括key map)               | `N` |            `<C-p>`             |
+|                        同步插件                       | `N` |          `<leader>ps`          |
+|                        清除插件                       | `N` |          `<leader>px`          |
+|                    检查插件更新                   | `N` |          `<leader>pc`          |
+|                     触发nvim-tree                      | `N` |            `<C-n>`             |
+|                    刷新nvim-tree                      | `N` |          `<leader>nr`          |
+|                      触发撤销列表                      | `N` |          `<leader>u`           |
+|                       **终端**                        |     |                                |
+|                触发垂直命令行终端                   | `N` |        `<A-\>`/`<F5>`          |
+|                触发水平命令行终端                 | `N` |            `<C-\>`             |
+|                 触发悬浮命令行终端                 | `N` |            `<A-d>`             |
+|                       离开命令行终端                       | `I` |            `<C-d>`             |
+|                   **缓存导航**                   |     |                                |
 |               pick buffer `n`(`n`means No)                | `N` |            `<A-n>`             |
 |                       right buffer                        | `N` |            `<A-j>`             |
 |                        left buffer                        | `N` |            `<A-k>`             |
 |               move current buffer to right                | `N` |           `<A-S-j>`            |
 |                move current buffer to left                | `N` |           `<A-S-k>`            |
-|                   close current buffer                    | `N` |            `<A-q>`             |
-|                   close current window                    | `N` |           `<A-S-q>`            |
+|                   关闭当前缓存                    | `N` |            `<A-q>`             |
+|                   关闭当前窗口                    | `N` |           `<A-S-q>`            |
 |                  split buffer vertically                  | `N` |            `<C-w>v`            |
 |                 split buffer horizontally                 | `N` |            `<C-w>s`            |
 |                       navigate down                       | `N` |            `<C-j>`             |
 |                        navigate up                        | `N` |            `<C-k>`             |
 |                       navigate left                       | `N` |            `<C-h>`             |
 |                      navigate right                       | `N` |            `<C-l>`             |
-|               **Operaions in `nvim-tree`**                |     |                                |
-|                         new file                          | `N` |              `a`               |
-|                   remove file/directory                   | `N` |              `d`               |
-|                   rename file/directory                   | `N` |              `r`               |
-|                      open directory                       | `N` |          `o`/`Enter`           |
-|                      close directory                      | `N` |        `o`/`Backspace`         |
-|                       copy filename                       | `N` |              `y`               |
-|                    copy relative path                     | `N` |              `Y`               |
-|                    copy absolute path                     | `N` |              `gy`              |
+|               **Operaions in `nvim-tree`**                |     |             `<C-n>`                   |
+|                         创建新文件                          | `N` |              `a`               |
+|                   移除文件/目录名                   | `N` |              `d`               |
+|                   重命名文件/目录名                   | `N` |              `r`               |
+|                      打开当前目录                       | `N` |          `o`/`Enter`           |
+|                      关闭当前目录                      | `N` |        `o`/`Backspace`         |
+|                       拷贝文件名                       | `N` |              `y`               |
+|                    拷贝相对路径                     | `N` |              `Y`               |
+|                    拷贝绝对路径                     | `N` |              `gy`              |
 |           toggle file/directory begin with dot            | `N` |              `H`               |
 |   toggle hidden file/directory configured in nvim-tree    | `N` |              `I`               |
 |                 **Telescope Operations**                  |     |                                |
-
-|               find file in recently opened                | `N` |          `<leader>fr`          |
-|             find keyword in current project               | `N` |          `<leader>fw`          |
-|               find file in current project                | `N` |          `<leader>ff`          |
-|               find buffer in opened buffers               | `N` |          `<leader>fb`          |
+|               在最近打开过的文件中查找                | `N` |          `<leader>fr`          |
+|             在当前项目中查找关键字               | `N` |          `<leader>fw`          |
+|               在当前项目找文件                | `N` |          `<leader>ff`          |
+|               在打开的缓存文件中我查找找缓存文件               | `N` |          `<leader>fb`          |
 |       search for the string under cursor in cwd           | `N` |          `<leader>fs`          |
 |                search for recorded sessions               | `N` |          `<leader>fd`          |
-|                   find file in history                    | `N` |          `<leader>fe`          |
+|                   在历史中查找文件                    | `N` |          `<leader>fe`          |
 |            find directory recorded by `zoxide`            | `N` |          `<leader>fz`          |
-|                       find project                        | `N` |          `<leader>fp`          |
+|                       查找项目                        | `N` |          `<leader>fp`          |
 |               **Vanilla vim operations**                  |     |                                |
 |                    escape insert mode                     | `I` |              `jk`              |
 |           \[fold current\]/\[unfold collapsed\] block     | `I` |            `<S-Tab>`           |
 |             **Lsp operations by `lspsaga.nvim`**          |     |                                |
 |                     show code action                      | `N` |              `ga`              |
-|                    preview definition                     | `N` |              `gd`              |
-|                    jump to definition                     | `N` |              `gD`              |
-|                   toggle tagbar(outline)                  | `N` |              `go`              |
+|                    预览定义                     | `N` |              `gd`              |
+|                    跳转定义                     | `N` |              `gD`              |
+|                   触发tagbar(outline)                  | `N` |              `go`              |
 |                 lsp rename in current file                | `N` |              `gr`              |
 |                  rename in current project                | `N` |              `gR`              |
 |                    show signature help                    | `N` |              `gs`              |
@@ -127,9 +126,9 @@ For `macOS` users, please refer to [this issue](https://github.com/Robin329/nvim
 |                 toggle one line's comment                 | `N` |             `gcc`              |
 |              toggle selected lines' comment               | `V` |              `gc`              |
 |                   **Markdown preview**                    |     |                                |
-|                  toggle MarkdownPreView                   | `N` |            `<F12>`             |
+|                  触发MarkDown预览                   | `N` |            `<F12>`             |
 |                  **Session management**                   |     |                                |
-|                 Save the current session                  | `N` |          `<leader>ss`          |
+|                 保存当前会话                  | `N` |          `<leader>ss`          |
 |   Load the session for the current dir (and git branch)   | `N` |          `<leader>sl`          |
 |                Delete the current session                 | `N` |          `<leader>sd`          |
 |   **Debug mode(supports c&cpp&rust&golang&python now)**   |     |                                |
@@ -173,7 +172,9 @@ For `macOS` users, please refer to [this issue](https://github.com/Robin329/nvim
 |              Open current crate's documentation           | `N` |          `<leader>cD`          |
 |             Browse current crate on `crates.io`           | `N` |          `<leader>cC`          |
 
+
 - English
+
 
 |                          Effect                           | Mode |            Shortcut           |
 | :-------------------------------------------------------: |:-:  | :----------------------------: |
