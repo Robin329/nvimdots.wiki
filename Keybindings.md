@@ -51,6 +51,9 @@ For `macOS` users, please refer to [this issue](https://github.com/Robin329/nvim
 |                    拷贝绝对路径                     | `N` |              `gy`              |
 |           toggle file/directory begin with dot            | `N` |              `H`               |
 |   toggle hidden file/directory configured in nvim-tree    | `N` |              `I`               |
+|                  **Window operation**                     |     |                                |
+|                         垂直方向减少 5pixel               |   `N`  |            `A-[`                    |
+|                         垂直方向增加 5pixel               |  `N`   |            `A-]`                    |
 |                 **Telescope Operations**                  |     |                                |
 |               在最近打开过的文件中查找                | `N` |          `<leader>fr`          |
 |             在当前项目中查找关键字               | `N` |          `<leader>fw`          |

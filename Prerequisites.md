@@ -85,7 +85,7 @@ npm i -g vscode-html-languageserver-bin
 
 - For [nvim-treesitter](https://github.com/nvim-treesitter/nvim-treesitter#supported-languages), ensure installed parsers are configured at `lua/modules/editor/config.lua/config.nvim_treesitter()`, you can add or remove parsers on your own demand.
 
-All of format/lint tools is configured [here](https://github.com/Robin329/nvimdots/blob/main/lua/modules/configs/completion/lsp.lua#L127).
+All of format/lint tools is configured [here](https://github.com/ayamir/nvimdots/blob/main/lua/modules/configs/completion/lsp.lua#L127).
 You can use `:MasonInstall` to install them easily.
 
 + `:MasonInstall vint` for `vimscript`
