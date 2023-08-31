@@ -125,6 +125,7 @@ For `macOS` users, please refer to [this issue](https://github.com/Robin329/nvim
 |                   prev unstage git hunk                   | `N` |              `[g`              |
 |                   next code diagnostics                   | `N` |              `g]`              |
 |                   prev code diagnostics                   | `N` |              `g[`              |
+|                   正常模式左/下/右/上移动[num]行           | `N` |              `[num] h/j/k/l`      |
 |                     **Code comment**                      |     |                                |
 |                 toggle one line's comment                 | `N` |             `gcc`              |
 |              toggle selected lines' comment               | `V` |              `gc`              |
