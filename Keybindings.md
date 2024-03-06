@@ -229,6 +229,7 @@ For `macOS` users, please refer to [this issue](https://github.com/Robin329/nvim
 |                   find file in history                    | `N` |          `<leader>fe`          |
 |            find directory recorded by `zoxide`            | `N` |          `<leader>fz`          |
 |                       find project                        | `N` |          `<leader>fp`          |
+|            toggle symbols outline in Telescope            | `N` |             `gto`              |
 |               **Vanilla vim operations**                  |     |                                |
 |                    escape insert mode                     | `I` |              `jk`              |
 |           \[fold current\]/\[unfold collapsed\] block     | `I` |            `<S-Tab>`           |
@@ -236,22 +237,22 @@ For `macOS` users, please refer to [this issue](https://github.com/Robin329/nvim
 |                     show code action                      | `N` |              `ga`              |
 |                    preview definition                     | `N` |              `gd`              |
 |                    jump to definition                     | `N` |              `gD`              |
-|                   toggle tagbar(outline)                  | `N` |              `go`              |
+|                  toggle tagbar (outline)                  | `N` |              `go`              |
 |                 lsp rename in current file                | `N` |              `gr`              |
 |                  rename in current project                | `N` |              `gR`              |
 |                    show signature help                    | `N` |              `gs`              |
 | show current function/variable's definition or references | `N` |              `gh`              |
-|       request incoming calls from the language server     | `N` |          `<leader>ci`          |
-|       request outgoing calls from the language server     | `N` |          `<leader>co`          |
+|       request incoming calls from the language server     | `N` |              `gci`             |
+|       request outgoing calls from the language server     | `N` |              `gco`             |
 |                      show hover doc                       | `N` |              `K`               |
-|            code diagnostics of the current line           | `N` |          `<leader>ld`          |
+|            code diagnostics of the current line           | `N` |          `<leader>lx`          |
 |             **Lsp operations by`trouble.nvim`**           |     |                                |
 |                  toggle last diagnostics                  | `N` |              `gt`              |
-|                   toggle lsp references                   | `N` |          `<leader>tr`          |
-|              toggle lsp document diagnostics              | `N` |          `<leader>td`          |
-|             toggle lsp workspace diagnostics              | `N` |          `<leader>tw`          |
-|                   toggle code quickfix                    | `N` |          `<leader>tq`          |
-|                    toggle code loclist                    | `N` |          `<leader>tl`          |
+|                   toggle lsp references                   | `N` |          `<leader>ll`          |
+|              toggle lsp document diagnostics              | `N` |          `<leader>ld`          |
+|             toggle lsp workspace diagnostics              | `N` |          `<leader>lw`          |
+|                   toggle code quickfix                    | `N` |          `<leader>lq`          |
+|                    toggle code loclist                    | `N` |          `<leader>lL`          |
 |                    **Code completion**                    |     |                                |
 |                      next candidate                       | `I` |         `<Tab>`/`<C-n>`        |
 |                      prev candidate                       | `I` |        `<S-Tab>`/`<C-p>`       |
@@ -277,7 +278,7 @@ For `macOS` users, please refer to [this issue](https://github.com/Robin329/nvim
 |                     jump to one line                      | `N` |    `<leader>j`/`<leader>k`     |
 |                       find one word                       | `N` |          `<leader>w`           |
 |                    find one character                     | `N` |          `<leader>c`           |
-|             find two characters below cursor              | `N` |          `<leader>cc`          |
+|             find two characters below cursor              | `N` |          `<leader>C`           |
 |             find one character`x` in front of cursor      | `N` |              `Fx`              |
 |            find one character`x` behind cursor            | `N` |              `fx`              |
 |           find next character`x` follow direction         | `N` |              `;`               |
@@ -312,16 +313,16 @@ For `macOS` users, please refer to [this issue](https://github.com/Robin329/nvim
 |            Debug set breakpoint with condition            | `N` |          `<leader>db`          |
 |            Debug set breakpoint with condition            | `N` |          `<leader>db`          |
 |                    **Git management**                     |     |                                |
-|           open `lazygit` in current directory             | `N` |          `<leader>g`           |
-|                    Enter vim-fugitive                     | `N` |          `<leader>G`           |
-|                    Enter git diff view                    | `N` |          `<leader>D`           |
-|                    Close git diff view                    | `N` |       `<leader><leader>D`      |
-|                        Stage hunk                         | `N`/`V` |      `<leader>hs`          |
-|                        Reset hunk                         | `N`/`V` |      `<leader>hr`          |
-|                      Undo stage hunk                      | `N` |          `<leader>hu`          |
-|                       Reset buffer                        | `N` |          `<leader>hR`          |
-|                       Preview hunk                        | `N` |          `<leader>hp`          |
-|                        Blame hunk                         | `N` |          `<leader>hb`          |
+|           open `lazygit` in current directory             | `N` |          `<leader>gg`          |
+|                    Enter vim-fugitive                     | `N` |          `<leader>gG`          |
+|                    Enter git diff view                    | `N` |          `<leader>gd`          |
+|                    Close git diff view                    | `N` |          `<leader>gD`          |
+|                        Stage hunk                         | `N`/`V` |      `<leader>gs`          |
+|                        Reset hunk                         | `N`/`V` |      `<leader>gr`          |
+|                      Undo stage hunk                      | `N` |          `<leader>gu`          |
+|                       Reset buffer                        | `N` |          `<leader>gR`          |
+|                       Preview hunk                        | `N` |          `<leader>gp`          |
+|                        Blame hunk                         | `N` |          `<leader>gb`          |
 |  **crates.io support _(Only available in `Cargo.toml`)_** |     |                                |
 |                   Toggle spec activities                  | `N` |          `<leader>ct`          |
 |                     Reload crate specs                    | `N` |          `<leader>cr`          |
